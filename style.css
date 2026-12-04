@@ -194,9 +194,9 @@ summary{cursor:pointer;font-weight:650}
 .module-link:hover .module-action,.module-link:focus-visible .module-action{background:#f5f5f5;color:#070707;border-color:#f5f5f5}
 .module-copy{position:relative;z-index:1}
 .module-art{position:absolute;pointer-events:none;inset:0;filter:grayscale(1);background:linear-gradient(112deg,#111111fc 0%,#111111d4 33%,#11111104 79%),var(--module-image) center/cover}
-.module-rule{--module-image:url("assets/module-rule.jpg")}
-.module-case{--module-image:url("assets/module-case.jpg")}
-.module-decision{--module-image:url("assets/module-decision.jpg")}
+.module-rule{--module-image:url("module-rule.jpg")}
+.module-case{--module-image:url("module-case.jpg")}
+.module-decision{--module-image:url("module-decision.jpg")}
 .process-strip{margin:10px 0 26px;padding:10px 0 12px;border-block:1px solid var(--line)}
 .process-header{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .process-header h2{font-size:.86rem;color:var(--muted)}
