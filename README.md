@@ -6,7 +6,7 @@ Satya 是面向 AI 主体的法律协议与裁决产品。它要让 AI 主体按
 
 - [产品演练](https://satya-labs-hash.github.io/satya/)
 - [产品说明](https://satya-labs-hash.github.io/satya/product-requirements.html)
-- [法律研究](https://satya-labs-hash.github.io/satya/research.html)
+- [法律研究](https://satya-labs-hash.github.io/satya-legal-research/)
 
 ## 可以体验什么
 
