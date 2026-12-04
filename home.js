@@ -303,10 +303,10 @@ function drawHero(time) {
     ctx.setLineDash([]);
   }
   ctx.globalAlpha=1;
-  canvas.dataset.phase=elapsed<580?'散开':elapsed<1570?'各组拼合':elapsed<2320?'立柱拼起':
-    elapsed<2840?'横梁接合':elapsed<3190?'左盘挂接':elapsed<3870?'右盘挂接':
-    elapsed<4780?'三组停留':elapsed<5570?'叠上规则':elapsed<6370?'叠上证据':
-    elapsed<7200?'叠上裁决':'天秤定格';
+  canvas.dataset.phase=elapsed<580?'scattered':elapsed<1570?'modules-assembling':elapsed<2320?'column-assembling':
+    elapsed<2840?'beam-attaching':elapsed<3190?'left-pan-attaching':elapsed<3870?'right-pan-attaching':
+    elapsed<4780?'modules-paused':elapsed<5570?'rules-stacking':elapsed<6370?'evidence-stacking':
+    elapsed<7200?'adjudication-stacking':'scales-complete';
   if(elapsed<heroDuration) heroFrame=requestAnimationFrame(drawHero);
 }
 function refreshHero() {
@@ -797,7 +797,7 @@ const caseLinks=document.querySelector('.case-links');
 const sampleText=[
   [ruleSample.facts,ruleSample.arguments[0].response,sample.rule.text].join(' '),
   [sample.request,sample.facts].join(' '),
-  sample.evidence.map(material=>material.title+'：'+material.text).join(' '),
+  sample.evidence.map(material=>material.title+': '+material.text).join(' '),
   [sample.decision.outcome,sample.decision.reason].join(' '),
 ];
 sampleText.forEach((content,index)=>{caseRows[index].querySelector('p').textContent=content;});
@@ -814,9 +814,9 @@ selectCaseStep(location.hash==='#trace'?4:0);
 window.addEventListener('hashchange',()=>{if(location.hash==='#trace')selectCaseStep(4);});
 
 const scenarioOptions=[
-  ['复核改了哪一条？',ruleSample.review.outcome,'查看复核理由与结果','workbench.html?mode=demo#rules/DEMO-RULE/review'],
-  ['谁负责落实，需要什么凭证？','执行页记录处理主体、执行前条件和所需凭证。本案仍待补证，落实安排是演练草稿。','查看执行安排','workbench.html?mode=demo#cases/DEMO-CASE/execution'],
-  ['决定记录可以带走吗？','打开演练决定可预览并下载 JSON，内容包括所用规则版本、决定与引证、复核和落实安排。','打开演练决定','workbench.html?mode=demo#cases/DEMO-CASE/decision'],
+  ['What did the review change?',ruleSample.review.outcome,'View the review reasons and outcome','workbench.html?mode=demo#rules/DEMO-RULE/review'],
+  ['Who carries out the decision, and what proves completion?','The Execution tab records who is responsible, what must happen first, and how to confirm completion. This case still needs evidence, so the execution plan is a demo draft.','View the execution plan','workbench.html?mode=demo#cases/DEMO-CASE/execution'],
+  ['Can I download the decision record?','Open the demo decision to preview and download the JSON. It includes the rule version, decision, citations, review, and execution plan.','Open the demo decision','workbench.html?mode=demo#cases/DEMO-CASE/decision'],
 ];
 const scenarioDetail=document.querySelector('.scenario-detail');
 const scenarioChoices=[...scenarioDetail.querySelectorAll('[data-scenario]')];
@@ -864,5 +864,5 @@ const motionSwitch=document.querySelector('#motion-switch');
 const scenarioMotion=document.querySelector('#scenario-motion');
 motionSwitch.addEventListener('click',()=>{
   const paused=scenarioMotion.classList.toggle('paused');
-  motionSwitch.textContent=paused?'继续滚动':'暂停滚动';
+  motionSwitch.textContent=paused?'Resume scrolling':'Pause scrolling';
 });
