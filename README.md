@@ -1,29 +1,18 @@
-# Satya ｜ 面向 AI Native 的立法与裁决协议
+# Satya ｜ 面向 AI Native 的立法研究与裁决模型
 
-Satya 是面向 AI 主体（AI Entities）的法律协议与裁决产品：由同一个裁决模型贯穿**规则形成（Rulemaking）**、**争议裁决（Adjudication）**与**规则修订（Rule Revision）**，让 AI 主体在明确的制度授权范围内清楚规则是什么、判断依据来自哪条原文与哪些事实，以及错误如何被复核与纠正。
+本仓库包含 Satya 的 **AI Native 法律研究** 与 **Satya-0 自主裁决模型**（Satya-0.1 至 Satya-0.7b）完整研发代码、评测数据与复现文档。
 
-## 公开入口（GitHub Pages）
+## 在线阅读
 
-- [产品演练首页](https://satya-labs-hash.github.io/satya/)
-- [规则与争议工作台](https://satya-labs-hash.github.io/satya/workbench.html)
-- [法条修订回放与引用检查](https://satya-labs-hash.github.io/satya/amendment-review.html)
-- [产品说明](https://satya-labs-hash.github.io/satya/product-requirements.html)
 - [AI Native 法律研究](https://satya-labs-hash.github.io/satya/research.html)（含 [前沿立法研究](https://satya-labs-hash.github.io/satya/research.html#topic-3)）
 
 ## 仓库结构
 
-### 1. 协议交互演示与静态站点
-- [`index.html`](index.html)：协议首页与核心机制演示
-- [`workbench.html`](workbench.html)：规则库、争议档案、裁决与复核工作台
-- [`amendment-review.html`](amendment-review.html)：法条修订回放与确定性引用检查演示
-- [`research.html`](research.html)：AI Native 法律研究（按法律边界、前沿立法、争议裁决与原始材料整理）
-- [`product-requirements.html`](product-requirements.html)：产品说明与能力边界
-- [`build.py`](build.py) / [`dist/`](dist/)：公开演示构建脚本与静态产物（运行 `python3 build.py` 重新生成）
-
-### 2. 协议设计与研究文档
+### 1. AI Native 法律研究与立法复用方案
+- [`research.html`](research.html)：按法律边界、前沿立法、争议裁决与原始材料整理的 AI Native 法律研究页
 - [`立法模型复用方案.md`](立法模型复用方案.md)：Satya 立法模型与 Lexifina（`lean-us-law`）复用及验证方案
 
-### 3. Satya-0 自主裁决模型研发记录（`model-training/`）
+### 2. Satya-0 自主裁决模型研发记录（`model-training/`）
 从随机参数与自建分词器出发，在 Apple MLX 上逐轮训练并封存盲测的英文法条阅读与主体/资格判断实验：
 
 | 版本 | 研发重点 | 关键进展 | 详细报告 |
@@ -39,4 +28,4 @@ Satya 是面向 AI 主体（AI Entities）的法律协议与裁决产品：由�
 
 ## 适用范围声明
 
-当前 Satya 演示与 Satya-0 系列实验模型均为研发原型，测试限于给定英文短段落与演示数据，未经独立法律专家复核，不构成真实法律意见，也不用于真实司法或商业争议裁决。
+当前 Satya-0 系列实验模型均为研发原型，测试限于给定英文短段落，未经独立法律专家复核，不构成真实法律意见，也不用于真实司法或商业争议裁决。

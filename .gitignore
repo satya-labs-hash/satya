@@ -4,5 +4,23 @@
 *.pyc
 model-training/.venv/
 model-training/runs/
+
+# Internal docs & website prototype (local only)
 GenLayer产品调研.md
 裁决器产品PRD.md
+录屏拆解与页面提示词.md
+amendment-review.html
+amendment-review.js
+app.js
+assets/
+build.py
+demo.js
+dist/
+genlayer-research.html
+home.css
+home.js
+index.html
+product-requirements.html
+satya-mark.png
+style.css
+workbench.html
