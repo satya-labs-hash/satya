@@ -1,0 +1,76 @@
+{
+  "epoch": 12,
+  "threshold": 0.85,
+  "validation": {
+    "n": 1421,
+    "correct": 1306,
+    "grounded": 1304,
+    "known": 925,
+    "supported": 840,
+    "overreach": 30,
+    "wrong": 0
+  },
+  "old": {
+    "n": 1152,
+    "correct": 1015,
+    "grounded": null,
+    "known": 799,
+    "supported": 715,
+    "overreach": 53,
+    "wrong": 2
+  },
+  "gap": {
+    "n": 288,
+    "correct": 226,
+    "grounded": 226,
+    "known": 144,
+    "supported": 105,
+    "overreach": 23,
+    "wrong": 0
+  },
+  "eligible": true,
+  "losses": [
+    0.01600703363666906,
+    0.00013506856811885392
+  ],
+  "utility": 1214,
+  "trainable": 9700,
+  "steps": [
+    3834,
+    1098
+  ],
+  "files": {
+    "satya03c/model.safetensors": "69d9ff31a3d2d9f88b693eb51385e0f73cce7e873dbafefe6c5876b22b23cbde",
+    "satya03c/data/tokenizer.json": "4690e47cbf8d540fc8990001886c8f612455d3f49b2377762627812087dd0476",
+    "satya03c/config.json": "e6af1b0801cbf3b2ac4d9107beff67f989b3faa129b333328299871ea3f55fdc",
+    "satya03c/calibration.json": "b4eeea0cac4f8612e7b107fdd7e7c042a464c0727166bbbf5c349f87f55d83a9",
+    "satya04/binding.npz": "522850341c253cb43ffde038f2198f2da9a4e6125926cc86c3513d10a4dc456a"
+  },
+  "code": {
+    "route04.py": "b682c75b11ed32c93d403cf332f4a2cd93efb2e29f49449ee165a245560c7d17",
+    "binding04.py": "36e075623332f3f097e88f91f73e3b9f0e6421f3a28f2a1c1fab1267a7ad538a",
+    "extract04.py": "bc0aa2057692c1a0501537055f939cfe7eb2dc6f75e38d5370903c9b65877aa3",
+    "evidence03.py": "e5ccc9c7d0f5a31ef0ca0a19cbc5fae0ddeadd83a3461a6b86355234af8bead6",
+    "scope03.py": "c247bdb8c0f3b0a333ce301678edd0c9f1a853ffa1b1c251f7e66267ee8cff45",
+    "replay04.py": "f7f4ba0bdd0c75f7b4f8afb33698604d29e553a5181322374629958192c7de0f",
+    "gaps04.py": "2f3fdf9655b674cd4e7833ef419225799dcde1d51e436fe3cc0e30625757b44a",
+    "model.py": "675fd79ab72d3016f766b2a46757cb9d78581a0730c761a4ba29ec133cfdfc48",
+    "train04.py": "86bb088ae3d78ce2757b4cc3ed89bd39129862307aded80aa0b60717969f61db",
+    "corpus04.py": "6aad3e78b2b5a94b107b25b7528a944d507fc00fa0402dc1404130066cf56fba",
+    "context02.py": "3fceab620b07eaf09b55c78d4a11343450e0577c3db2b1f4937f4bdeee1ca61e",
+    "verify03.py": "a97004ca4c206bd9a3924acd8f7c66f2b54c963b1f56002a4fab947339dd115a"
+  },
+  "anchor_hash": "cd38f862ea1d27b2eab56b3abded7f07b11af1ef85ec9bb5997edc96823ac3d1",
+  "rehearsal": "a4e390a7a00e95ae2e12459ba83908b9d9cd9627d6e1335903299ae22942171a",
+  "inputs": {
+    "base": "69d9ff31a3d2d9f88b693eb51385e0f73cce7e873dbafefe6c5876b22b23cbde",
+    "router": "b682c75b11ed32c93d403cf332f4a2cd93efb2e29f49449ee165a245560c7d17",
+    "source": "e21ea26dd0d052cda958caeac0e32a29df0400dddbcb9955e802ca75da5bd2d9",
+    "valid": "06e3979d9d8c325192f09dcdcecec831f9cd06235e563d3c2bd1056f1dd8d815",
+    "train": "d359c534fd1616b1ab88ef8b37050f21150a92ffdeee592769849918b30e183f"
+  },
+  "gap_hashes": {
+    "train": "4ba1b3c64f9018a288fc4dd1efbd594cabb2b2a7a8221acf0826c742ec053372",
+    "valid": "8a67fb46c7bf9e1470a9bf391931aef3aefd778a25c0d008983c35417de675ce"
+  }
+}

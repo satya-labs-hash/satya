@@ -1,0 +1,21 @@
+{"epoch": 1, "step": 66, "total": 1188, "scope_loss": 0.9121, "elapsed": 9.3}
+{"epoch": 1, "step": 132, "total": 1188, "scope_loss": 0.29316, "elapsed": 18.2}
+{"epoch": 1, "step": 198, "total": 1188, "scope_loss": 0.25743, "elapsed": 26.7}
+{"epoch": 1, "step": 264, "total": 1188, "scope_loss": 0.18239, "elapsed": 35.6}
+{"epoch": 1, "step": 330, "total": 1188, "scope_loss": 0.20261, "elapsed": 44.3}
+{"epoch": 1, "step": 396, "total": 1188, "scope_loss": 0.14078, "elapsed": 53.3}
+{"epoch": 1, "valid": {"known": 799, "unknown": 353, "correct_known": 630, "wrong_known": 1, "missed": 168, "false_claim": 17, "correct": 966, "total": 1152, "threshold": 0.9, "utility": 576, "coverage": 0.7897371714643304}, "selected": 1}
+{"epoch": 2, "step": 462, "total": 1188, "scope_loss": 0.14292, "elapsed": 9.9}
+{"epoch": 2, "step": 528, "total": 1188, "scope_loss": 0.11321, "elapsed": 18.7}
+{"epoch": 2, "step": 594, "total": 1188, "scope_loss": 0.07934, "elapsed": 27.8}
+{"epoch": 2, "step": 660, "total": 1188, "scope_loss": 0.06957, "elapsed": 38.8}
+{"epoch": 2, "step": 726, "total": 1188, "scope_loss": 0.08815, "elapsed": 48.0}
+{"epoch": 2, "step": 792, "total": 1188, "scope_loss": 0.05989, "elapsed": 56.8}
+{"epoch": 2, "valid": {"known": 799, "unknown": 353, "correct_known": 663, "wrong_known": 0, "missed": 136, "false_claim": 19, "correct": 997, "total": 1152, "threshold": 0.9, "utility": 606, "coverage": 0.8297872340425532}, "selected": 2}
+{"epoch": 3, "step": 858, "total": 1188, "scope_loss": 0.06259, "elapsed": 9.4}
+{"epoch": 3, "step": 924, "total": 1188, "scope_loss": 0.05069, "elapsed": 19.3}
+{"epoch": 3, "step": 990, "total": 1188, "scope_loss": 0.0771, "elapsed": 29.6}
+{"epoch": 3, "step": 1056, "total": 1188, "scope_loss": 0.04053, "elapsed": 38.3}
+{"epoch": 3, "step": 1122, "total": 1188, "scope_loss": 0.0327, "elapsed": 48.3}
+{"epoch": 3, "step": 1188, "total": 1188, "scope_loss": 0.04574, "elapsed": 57.3}
+{"epoch": 3, "valid": {"known": 799, "unknown": 353, "correct_known": 659, "wrong_known": 1, "missed": 139, "false_claim": 17, "correct": 995, "total": 1152, "threshold": 0.98, "utility": 605, "coverage": 0.8260325406758449}, "selected": 2}

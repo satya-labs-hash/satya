@@ -1,0 +1,24 @@
+{
+  "settings": {
+    "level": 0.85,
+    "force_level": 0.8
+  },
+  "previous": "d4262cbddebf2298262dbee67b1af344908a274c046f7bdc80afff26bab39b25",
+  "files": {
+    "training.json": "e0c8b39a7c462365555c5f1b36adccc8aad0f16878db79242b34793db799e511",
+    "focus.npz": "53a75a08c72ed0ac47e58b262caed8e3e48fd15dc3f4b96cb4bb143e449b3a94",
+    "weak.jsonl": "6ee322b6d7b16834ffd3b4209045406d5b52138fec0c4b6f72763cb27f8e6178"
+  },
+  "code": {
+    "second05.py": "4fdcddf1fea6d6111806ff576ef722e9faa93c111014660495d4092c3c148a1d",
+    "focus05.py": "16e35ce62464278da2894065bc598fceca79e28dc7c77f3dc4c52a7cf26fd545",
+    "audit05.py": "9b5e5c9f4d11685ba1d3ef45135a65fcac0971ce4405a85477306523ad482aee",
+    "exam05.py": "d9556d30c25690e45fc9cd72280a689d09d794ec12ff371be2042eefe4b16e22",
+    "seal05.py": "0c354a14a6c26fc7b2570d0303a115d1074ff1a5ee7ec48a294bbf99eb9dedfc"
+  },
+  "exams": {
+    "lawfinal05.py": "484af5d35e1da3336d8be17d406d3251037a99eb830e7115b10712d9e1883099",
+    "factsfinal05.py": "aad36930785360c20a7c345b326898441f2727be48d2c5c0d89468a708ac5111",
+    "outside05.py": "cb75b48b154013cb5cef4b1065b96d5cd9ff434f2689baad30151eb7641f000c"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rows": 4872,
+  "recovered": 277,
+  "lost": [
+    {
+      "row": 2902,
+      "category": "old_new_ordinary",
+      "id": "seal02-ordinary-2-2-2",
+      "gold": "允许",
+      "before": "允许",
+      "now": "给定材料不足"
+    },
+    {
+      "row": 4165,
+      "category": "old_independent",
+      "id": "modality-dues",
+      "gold": "允许",
+      "before": "允许",
+      "now": "给定材料不足"
+    },
+    {
+      "row": 4193,
+      "category": "old_independent",
+      "id": "exception-cover",
+      "gold": "允许",
+      "before": "允许",
+      "now": "给定材料不足"
+    }
+  ],
+  "abstained_to_wrong": [
+    {
+      "row": 4082,
+      "category": "old_wording",
+      "id": "holdout-evidence-cargo",
+      "gold": "允许",
+      "before": "给定材料不足",
+      "now": "必须"
+    }
+  ],
+  "passes_strict_retention": false
+}

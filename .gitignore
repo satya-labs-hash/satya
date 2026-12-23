@@ -1,0 +1,8 @@
+.DS_Store
+.openai/
+**/__pycache__/
+*.pyc
+model-training/.venv/
+model-training/runs/
+GenLayer产品调研.md
+裁决器产品PRD.md

@@ -1,0 +1,6002 @@
+{
+  "previous_correct": 1002,
+  "previous_overreach": 53,
+  "min_gap": 103,
+  "max_gap": 24,
+  "grid": [
+    {
+      "epoch": 1,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1255,
+        "grounded": 1250,
+        "known": 925,
+        "supported": 832,
+        "overreach": 73,
+        "wrong": 2
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 208,
+        "grounded": 206,
+        "known": 144,
+        "supported": 106,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.07805695963408071,
+        0.31707527855829143
+      ],
+      "utility": 1025
+    },
+    {
+      "epoch": 1,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1258,
+        "grounded": 1255,
+        "known": 925,
+        "supported": 828,
+        "overreach": 66,
+        "wrong": 2
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 211,
+        "grounded": 211,
+        "known": 144,
+        "supported": 105,
+        "overreach": 38,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.07805695963408071,
+        0.31707527855829143
+      ],
+      "utility": 1051
+    },
+    {
+      "epoch": 1,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1261,
+        "grounded": 1258,
+        "known": 925,
+        "supported": 827,
+        "overreach": 62,
+        "wrong": 2
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 214,
+        "grounded": 214,
+        "known": 144,
+        "supported": 105,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.07805695963408071,
+        0.31707527855829143
+      ],
+      "utility": 1066
+    },
+    {
+      "epoch": 1,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1261,
+        "grounded": 1258,
+        "known": 925,
+        "supported": 827,
+        "overreach": 62,
+        "wrong": 2
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 214,
+        "grounded": 214,
+        "known": 144,
+        "supported": 105,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.07805695963408071,
+        0.31707527855829143
+      ],
+      "utility": 1066
+    },
+    {
+      "epoch": 1,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1270,
+        "grounded": 1267,
+        "known": 925,
+        "supported": 826,
+        "overreach": 52,
+        "wrong": 2
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 221,
+        "grounded": 221,
+        "known": 144,
+        "supported": 105,
+        "overreach": 28,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.07805695963408071,
+        0.31707527855829143
+      ],
+      "utility": 1105
+    },
+    {
+      "epoch": 1,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1268,
+        "grounded": 1265,
+        "known": 925,
+        "supported": 820,
+        "overreach": 48,
+        "wrong": 2
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 221,
+        "grounded": 221,
+        "known": 144,
+        "supported": 104,
+        "overreach": 27,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.07805695963408071,
+        0.31707527855829143
+      ],
+      "utility": 1115
+    },
+    {
+      "epoch": 1,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1258,
+        "grounded": 1253,
+        "known": 925,
+        "supported": 806,
+        "overreach": 44,
+        "wrong": 2
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1012,
+        "grounded": null,
+        "known": 799,
+        "supported": 712,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 220,
+        "grounded": 220,
+        "known": 144,
+        "supported": 99,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.07805695963408071,
+        0.31707527855829143
+      ],
+      "utility": 1115
+    },
+    {
+      "epoch": 1,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1253,
+        "grounded": 1248,
+        "known": 925,
+        "supported": 795,
+        "overreach": 38,
+        "wrong": 2
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1012,
+        "grounded": null,
+        "known": 799,
+        "supported": 712,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 223,
+        "grounded": 223,
+        "known": 144,
+        "supported": 97,
+        "overreach": 18,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.07805695963408071,
+        0.31707527855829143
+      ],
+      "utility": 1128
+    },
+    {
+      "epoch": 1,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1235,
+        "grounded": 1230,
+        "known": 925,
+        "supported": 775,
+        "overreach": 36,
+        "wrong": 2
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1009,
+        "grounded": null,
+        "known": 799,
+        "supported": 709,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 90,
+        "overreach": 17,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.07805695963408071,
+        0.31707527855829143
+      ],
+      "utility": 1116
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1285,
+        "grounded": 1282,
+        "known": 925,
+        "supported": 842,
+        "overreach": 53,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 214,
+        "grounded": 214,
+        "known": 144,
+        "supported": 104,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03833761377601548,
+        0.028452406715609693
+      ],
+      "utility": 1123
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1288,
+        "grounded": 1285,
+        "known": 925,
+        "supported": 841,
+        "overreach": 49,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 214,
+        "grounded": 214,
+        "known": 144,
+        "supported": 104,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03833761377601548,
+        0.028452406715609693
+      ],
+      "utility": 1138
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1286,
+        "grounded": 1283,
+        "known": 925,
+        "supported": 838,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 215,
+        "grounded": 215,
+        "known": 144,
+        "supported": 104,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03833761377601548,
+        0.028452406715609693
+      ],
+      "utility": 1139
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1286,
+        "grounded": 1283,
+        "known": 925,
+        "supported": 836,
+        "overreach": 46,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 104,
+        "overreach": 31,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03833761377601548,
+        0.028452406715609693
+      ],
+      "utility": 1145
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1287,
+        "grounded": 1283,
+        "known": 925,
+        "supported": 830,
+        "overreach": 39,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 222,
+        "grounded": 222,
+        "known": 144,
+        "supported": 104,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03833761377601548,
+        0.028452406715609693
+      ],
+      "utility": 1166
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1285,
+        "grounded": 1279,
+        "known": 925,
+        "supported": 825,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 223,
+        "grounded": 223,
+        "known": 144,
+        "supported": 103,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.03833761377601548,
+        0.028452406715609693
+      ],
+      "utility": 1171
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1274,
+        "grounded": 1269,
+        "known": 925,
+        "supported": 814,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1012,
+        "grounded": null,
+        "known": 799,
+        "supported": 712,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 222,
+        "grounded": 222,
+        "known": 144,
+        "supported": 102,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03833761377601548,
+        0.028452406715609693
+      ],
+      "utility": 1161
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1268,
+        "grounded": 1263,
+        "known": 925,
+        "supported": 808,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1011,
+        "grounded": null,
+        "known": 799,
+        "supported": 711,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 222,
+        "grounded": 222,
+        "known": 144,
+        "supported": 102,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03833761377601548,
+        0.028452406715609693
+      ],
+      "utility": 1155
+    },
+    {
+      "epoch": 2,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1256,
+        "grounded": 1251,
+        "known": 925,
+        "supported": 794,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1009,
+        "grounded": null,
+        "known": 799,
+        "supported": 709,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 222,
+        "grounded": 222,
+        "known": 144,
+        "supported": 101,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03833761377601548,
+        0.028452406715609693
+      ],
+      "utility": 1149
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1294,
+        "grounded": 1290,
+        "known": 925,
+        "supported": 843,
+        "overreach": 45,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 104,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03168528764608151,
+        0.008158169421370877
+      ],
+      "utility": 1155
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1294,
+        "grounded": 1290,
+        "known": 925,
+        "supported": 840,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 222,
+        "grounded": 222,
+        "known": 144,
+        "supported": 104,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03168528764608151,
+        0.008158169421370877
+      ],
+      "utility": 1164
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1295,
+        "grounded": 1291,
+        "known": 925,
+        "supported": 839,
+        "overreach": 40,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 223,
+        "grounded": 223,
+        "known": 144,
+        "supported": 104,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03168528764608151,
+        0.008158169421370877
+      ],
+      "utility": 1171
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1293,
+        "grounded": 1289,
+        "known": 925,
+        "supported": 836,
+        "overreach": 39,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 104,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.03168528764608151,
+        0.008158169421370877
+      ],
+      "utility": 1172
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1291,
+        "grounded": 1286,
+        "known": 925,
+        "supported": 832,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 104,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.03168528764608151,
+        0.008158169421370877
+      ],
+      "utility": 1175
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1288,
+        "grounded": 1283,
+        "known": 925,
+        "supported": 828,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 104,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.03168528764608151,
+        0.008158169421370877
+      ],
+      "utility": 1175
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1277,
+        "grounded": 1273,
+        "known": 925,
+        "supported": 817,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1013,
+        "grounded": null,
+        "known": 799,
+        "supported": 713,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 103,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.03168528764608151,
+        0.008158169421370877
+      ],
+      "utility": 1165
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1274,
+        "grounded": 1269,
+        "known": 925,
+        "supported": 813,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1013,
+        "grounded": null,
+        "known": 799,
+        "supported": 713,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 103,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.03168528764608151,
+        0.008158169421370877
+      ],
+      "utility": 1164
+    },
+    {
+      "epoch": 3,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1264,
+        "grounded": 1259,
+        "known": 925,
+        "supported": 802,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1009,
+        "grounded": null,
+        "known": 799,
+        "supported": 709,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 223,
+        "grounded": 223,
+        "known": 144,
+        "supported": 101,
+        "overreach": 22,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.03168528764608151,
+        0.008158169421370877
+      ],
+      "utility": 1157
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1298,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 861,
+        "overreach": 59,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 216,
+        "grounded": 216,
+        "known": 144,
+        "supported": 112,
+        "overreach": 40,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.028050330863843183,
+        0.0038537282481212703
+      ],
+      "utility": 1120
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1295,
+        "grounded": 1294,
+        "known": 925,
+        "supported": 853,
+        "overreach": 54,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 112,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.028050330863843183,
+        0.0038537282481212703
+      ],
+      "utility": 1132
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1294,
+        "grounded": 1293,
+        "known": 925,
+        "supported": 852,
+        "overreach": 54,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 111,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.028050330863843183,
+        0.0038537282481212703
+      ],
+      "utility": 1131
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1295,
+        "grounded": 1294,
+        "known": 925,
+        "supported": 850,
+        "overreach": 51,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.028050330863843183,
+        0.0038537282481212703
+      ],
+      "utility": 1141
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1297,
+        "grounded": 1296,
+        "known": 925,
+        "supported": 848,
+        "overreach": 47,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 108,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.028050330863843183,
+        0.0038537282481212703
+      ],
+      "utility": 1155
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1298,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 843,
+        "overreach": 41,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 108,
+        "overreach": 28,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.028050330863843183,
+        0.0038537282481212703
+      ],
+      "utility": 1174
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1296,
+        "grounded": 1293,
+        "known": 925,
+        "supported": 838,
+        "overreach": 38,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 107,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.028050330863843183,
+        0.0038537282481212703
+      ],
+      "utility": 1179
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1288,
+        "grounded": 1285,
+        "known": 925,
+        "supported": 829,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1012,
+        "grounded": null,
+        "known": 799,
+        "supported": 712,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 227,
+        "grounded": 227,
+        "known": 144,
+        "supported": 107,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.028050330863843183,
+        0.0038537282481212703
+      ],
+      "utility": 1174
+    },
+    {
+      "epoch": 4,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1283,
+        "grounded": 1280,
+        "known": 925,
+        "supported": 823,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1012,
+        "grounded": null,
+        "known": 799,
+        "supported": 712,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 106,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.028050330863843183,
+        0.0038537282481212703
+      ],
+      "utility": 1172
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1301,
+        "known": 925,
+        "supported": 865,
+        "overreach": 58,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 216,
+        "grounded": 216,
+        "known": 144,
+        "supported": 114,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.025617980245726805,
+        0.0021620965181183647
+      ],
+      "utility": 1127
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1297,
+        "grounded": 1296,
+        "known": 925,
+        "supported": 855,
+        "overreach": 54,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 216,
+        "grounded": 216,
+        "known": 144,
+        "supported": 112,
+        "overreach": 40,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.025617980245726805,
+        0.0021620965181183647
+      ],
+      "utility": 1134
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1301,
+        "grounded": 1300,
+        "known": 925,
+        "supported": 855,
+        "overreach": 50,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 220,
+        "grounded": 220,
+        "known": 144,
+        "supported": 112,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.025617980245726805,
+        0.0021620965181183647
+      ],
+      "utility": 1150
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1300,
+        "grounded": 1299,
+        "known": 925,
+        "supported": 854,
+        "overreach": 50,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 220,
+        "grounded": 220,
+        "known": 144,
+        "supported": 112,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.025617980245726805,
+        0.0021620965181183647
+      ],
+      "utility": 1149
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1301,
+        "grounded": 1300,
+        "known": 925,
+        "supported": 853,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 220,
+        "grounded": 220,
+        "known": 144,
+        "supported": 112,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.025617980245726805,
+        0.0021620965181183647
+      ],
+      "utility": 1156
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1294,
+        "grounded": 1293,
+        "known": 925,
+        "supported": 844,
+        "overreach": 46,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 109,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.025617980245726805,
+        0.0021620965181183647
+      ],
+      "utility": 1155
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1287,
+        "grounded": 1284,
+        "known": 925,
+        "supported": 835,
+        "overreach": 44,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 220,
+        "grounded": 220,
+        "known": 144,
+        "supported": 108,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.025617980245726805,
+        0.0021620965181183647
+      ],
+      "utility": 1152
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1284,
+        "grounded": 1281,
+        "known": 925,
+        "supported": 830,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1012,
+        "grounded": null,
+        "known": 799,
+        "supported": 712,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 222,
+        "grounded": 222,
+        "known": 144,
+        "supported": 108,
+        "overreach": 30,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.025617980245726805,
+        0.0021620965181183647
+      ],
+      "utility": 1155
+    },
+    {
+      "epoch": 5,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1285,
+        "grounded": 1282,
+        "known": 925,
+        "supported": 823,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1012,
+        "grounded": null,
+        "known": 799,
+        "supported": 712,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 228,
+        "grounded": 228,
+        "known": 144,
+        "supported": 107,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.025617980245726805,
+        0.0021620965181183647
+      ],
+      "utility": 1180
+    },
+    {
+      "epoch": 6,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1297,
+        "grounded": 1296,
+        "known": 925,
+        "supported": 857,
+        "overreach": 56,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 110,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.023810406350824258,
+        0.001312040813861822
+      ],
+      "utility": 1128
+    },
+    {
+      "epoch": 6,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1300,
+        "grounded": 1299,
+        "known": 925,
+        "supported": 854,
+        "overreach": 50,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 110,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.023810406350824258,
+        0.001312040813861822
+      ],
+      "utility": 1149
+    },
+    {
+      "epoch": 6,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1298,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 852,
+        "overreach": 50,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 109,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.023810406350824258,
+        0.001312040813861822
+      ],
+      "utility": 1147
+    },
+    {
+      "epoch": 6,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1298,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 849,
+        "overreach": 47,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 107,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.023810406350824258,
+        0.001312040813861822
+      ],
+      "utility": 1156
+    },
+    {
+      "epoch": 6,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1295,
+        "grounded": 1294,
+        "known": 925,
+        "supported": 845,
+        "overreach": 46,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 107,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.023810406350824258,
+        0.001312040813861822
+      ],
+      "utility": 1156
+    },
+    {
+      "epoch": 6,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1296,
+        "grounded": 1295,
+        "known": 925,
+        "supported": 842,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 221,
+        "grounded": 221,
+        "known": 144,
+        "supported": 106,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.023810406350824258,
+        0.001312040813861822
+      ],
+      "utility": 1169
+    },
+    {
+      "epoch": 6,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1294,
+        "grounded": 1292,
+        "known": 925,
+        "supported": 835,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 106,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.023810406350824258,
+        0.001312040813861822
+      ],
+      "utility": 1181
+    },
+    {
+      "epoch": 6,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1291,
+        "grounded": 1288,
+        "known": 925,
+        "supported": 830,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1013,
+        "grounded": null,
+        "known": 799,
+        "supported": 713,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 105,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.023810406350824258,
+        0.001312040813861822
+      ],
+      "utility": 1183
+    },
+    {
+      "epoch": 6,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1283,
+        "grounded": 1279,
+        "known": 925,
+        "supported": 822,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1012,
+        "grounded": null,
+        "known": 799,
+        "supported": 712,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 104,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.023810406350824258,
+        0.001312040813861822
+      ],
+      "utility": 1174
+    },
+    {
+      "epoch": 7,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1300,
+        "known": 925,
+        "supported": 857,
+        "overreach": 51,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 109,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.02119647706550061,
+        0.0008284142406358259
+      ],
+      "utility": 1147
+    },
+    {
+      "epoch": 7,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1297,
+        "grounded": 1295,
+        "known": 925,
+        "supported": 851,
+        "overreach": 50,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 109,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.02119647706550061,
+        0.0008284142406358259
+      ],
+      "utility": 1145
+    },
+    {
+      "epoch": 7,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1294,
+        "grounded": 1292,
+        "known": 925,
+        "supported": 845,
+        "overreach": 47,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 107,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.02119647706550061,
+        0.0008284142406358259
+      ],
+      "utility": 1151
+    },
+    {
+      "epoch": 7,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1295,
+        "grounded": 1293,
+        "known": 925,
+        "supported": 845,
+        "overreach": 46,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 107,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.02119647706550061,
+        0.0008284142406358259
+      ],
+      "utility": 1155
+    },
+    {
+      "epoch": 7,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1296,
+        "grounded": 1293,
+        "known": 925,
+        "supported": 841,
+        "overreach": 41,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 221,
+        "grounded": 221,
+        "known": 144,
+        "supported": 106,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.02119647706550061,
+        0.0008284142406358259
+      ],
+      "utility": 1170
+    },
+    {
+      "epoch": 7,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1294,
+        "grounded": 1291,
+        "known": 925,
+        "supported": 837,
+        "overreach": 39,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 223,
+        "grounded": 223,
+        "known": 144,
+        "supported": 106,
+        "overreach": 27,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.02119647706550061,
+        0.0008284142406358259
+      ],
+      "utility": 1174
+    },
+    {
+      "epoch": 7,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1291,
+        "grounded": 1288,
+        "known": 925,
+        "supported": 831,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 105,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.02119647706550061,
+        0.0008284142406358259
+      ],
+      "utility": 1180
+    },
+    {
+      "epoch": 7,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1290,
+        "grounded": 1286,
+        "known": 925,
+        "supported": 828,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 105,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.02119647706550061,
+        0.0008284142406358259
+      ],
+      "utility": 1184
+    },
+    {
+      "epoch": 7,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1284,
+        "grounded": 1279,
+        "known": 925,
+        "supported": 822,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 105,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.02119647706550061,
+        0.0008284142406358259
+      ],
+      "utility": 1177
+    },
+    {
+      "epoch": 8,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1306,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 868,
+        "overreach": 58,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 117,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.020957984564324857,
+        0.0005521620238398838
+      ],
+      "utility": 1129
+    },
+    {
+      "epoch": 8,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1300,
+        "grounded": 1298,
+        "known": 925,
+        "supported": 861,
+        "overreach": 57,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 216,
+        "grounded": 216,
+        "known": 144,
+        "supported": 113,
+        "overreach": 41,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.020957984564324857,
+        0.0005521620238398838
+      ],
+      "utility": 1127
+    },
+    {
+      "epoch": 8,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1300,
+        "grounded": 1298,
+        "known": 925,
+        "supported": 860,
+        "overreach": 56,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 216,
+        "grounded": 216,
+        "known": 144,
+        "supported": 113,
+        "overreach": 41,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.020957984564324857,
+        0.0005521620238398838
+      ],
+      "utility": 1130
+    },
+    {
+      "epoch": 8,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1299,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 855,
+        "overreach": 52,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 112,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.020957984564324857,
+        0.0005521620238398838
+      ],
+      "utility": 1141
+    },
+    {
+      "epoch": 8,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1299,
+        "grounded": 1296,
+        "known": 925,
+        "supported": 851,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 221,
+        "grounded": 221,
+        "known": 144,
+        "supported": 112,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.020957984564324857,
+        0.0005521620238398838
+      ],
+      "utility": 1152
+    },
+    {
+      "epoch": 8,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1296,
+        "grounded": 1293,
+        "known": 925,
+        "supported": 846,
+        "overreach": 46,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 221,
+        "grounded": 221,
+        "known": 144,
+        "supported": 111,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.020957984564324857,
+        0.0005521620238398838
+      ],
+      "utility": 1155
+    },
+    {
+      "epoch": 8,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1293,
+        "grounded": 1290,
+        "known": 925,
+        "supported": 836,
+        "overreach": 39,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 109,
+        "overreach": 28,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.020957984564324857,
+        0.0005521620238398838
+      ],
+      "utility": 1173
+    },
+    {
+      "epoch": 8,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1294,
+        "grounded": 1289,
+        "known": 925,
+        "supported": 834,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 227,
+        "grounded": 227,
+        "known": 144,
+        "supported": 108,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.020957984564324857,
+        0.0005521620238398838
+      ],
+      "utility": 1181
+    },
+    {
+      "epoch": 8,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1289,
+        "grounded": 1284,
+        "known": 925,
+        "supported": 827,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 228,
+        "grounded": 228,
+        "known": 144,
+        "supported": 107,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.020957984564324857,
+        0.0005521620238398838
+      ],
+      "utility": 1182
+    },
+    {
+      "epoch": 9,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 859,
+        "overreach": 52,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 110,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.019812440041207545,
+        0.0003697365685188133
+      ],
+      "utility": 1146
+    },
+    {
+      "epoch": 9,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 857,
+        "overreach": 50,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 110,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.019812440041207545,
+        0.0003697365685188133
+      ],
+      "utility": 1152
+    },
+    {
+      "epoch": 9,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1301,
+        "known": 925,
+        "supported": 856,
+        "overreach": 50,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 110,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.019812440041207545,
+        0.0003697365685188133
+      ],
+      "utility": 1151
+    },
+    {
+      "epoch": 9,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 855,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 110,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.019812440041207545,
+        0.0003697365685188133
+      ],
+      "utility": 1158
+    },
+    {
+      "epoch": 9,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 854,
+        "overreach": 47,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.019812440041207545,
+        0.0003697365685188133
+      ],
+      "utility": 1161
+    },
+    {
+      "epoch": 9,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1298,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 846,
+        "overreach": 44,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 108,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.019812440041207545,
+        0.0003697365685188133
+      ],
+      "utility": 1165
+    },
+    {
+      "epoch": 9,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1294,
+        "grounded": 1291,
+        "known": 925,
+        "supported": 837,
+        "overreach": 39,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 222,
+        "grounded": 222,
+        "known": 144,
+        "supported": 107,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.019812440041207545,
+        0.0003697365685188133
+      ],
+      "utility": 1174
+    },
+    {
+      "epoch": 9,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1293,
+        "grounded": 1290,
+        "known": 925,
+        "supported": 834,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1013,
+        "grounded": null,
+        "known": 799,
+        "supported": 713,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 223,
+        "grounded": 223,
+        "known": 144,
+        "supported": 106,
+        "overreach": 27,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.019812440041207545,
+        0.0003697365685188133
+      ],
+      "utility": 1179
+    },
+    {
+      "epoch": 9,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1287,
+        "grounded": 1283,
+        "known": 925,
+        "supported": 824,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1013,
+        "grounded": null,
+        "known": 799,
+        "supported": 713,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 227,
+        "grounded": 227,
+        "known": 144,
+        "supported": 106,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.019812440041207545,
+        0.0003697365685188133
+      ],
+      "utility": 1184
+    },
+    {
+      "epoch": 10,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 867,
+        "overreach": 60,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 115,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018835335310464506,
+        0.0002525502314210871
+      ],
+      "utility": 1122
+    },
+    {
+      "epoch": 10,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1301,
+        "known": 925,
+        "supported": 864,
+        "overreach": 58,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 215,
+        "grounded": 215,
+        "known": 144,
+        "supported": 113,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018835335310464506,
+        0.0002525502314210871
+      ],
+      "utility": 1127
+    },
+    {
+      "epoch": 10,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1301,
+        "grounded": 1300,
+        "known": 925,
+        "supported": 863,
+        "overreach": 58,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 215,
+        "grounded": 215,
+        "known": 144,
+        "supported": 113,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018835335310464506,
+        0.0002525502314210871
+      ],
+      "utility": 1126
+    },
+    {
+      "epoch": 10,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1306,
+        "grounded": 1305,
+        "known": 925,
+        "supported": 863,
+        "overreach": 53,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 113,
+        "overreach": 38,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018835335310464506,
+        0.0002525502314210871
+      ],
+      "utility": 1146
+    },
+    {
+      "epoch": 10,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1306,
+        "grounded": 1305,
+        "known": 925,
+        "supported": 861,
+        "overreach": 51,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 112,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018835335310464506,
+        0.0002525502314210871
+      ],
+      "utility": 1152
+    },
+    {
+      "epoch": 10,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1304,
+        "known": 925,
+        "supported": 857,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 222,
+        "grounded": 222,
+        "known": 144,
+        "supported": 112,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018835335310464506,
+        0.0002525502314210871
+      ],
+      "utility": 1160
+    },
+    {
+      "epoch": 10,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 851,
+        "overreach": 43,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 223,
+        "grounded": 223,
+        "known": 144,
+        "supported": 110,
+        "overreach": 31,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018835335310464506,
+        0.0002525502314210871
+      ],
+      "utility": 1174
+    },
+    {
+      "epoch": 10,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 846,
+        "overreach": 38,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 109,
+        "overreach": 27,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018835335310464506,
+        0.0002525502314210871
+      ],
+      "utility": 1188
+    },
+    {
+      "epoch": 10,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1301,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 840,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 227,
+        "grounded": 227,
+        "known": 144,
+        "supported": 109,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018835335310464506,
+        0.0002525502314210871
+      ],
+      "utility": 1192
+    },
+    {
+      "epoch": 11,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1308,
+        "grounded": 1307,
+        "known": 925,
+        "supported": 856,
+        "overreach": 44,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018365418417380545,
+        0.0001758234734497722
+      ],
+      "utility": 1175
+    },
+    {
+      "epoch": 11,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1304,
+        "known": 925,
+        "supported": 853,
+        "overreach": 44,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 108,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018365418417380545,
+        0.0001758234734497722
+      ],
+      "utility": 1172
+    },
+    {
+      "epoch": 11,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1306,
+        "grounded": 1305,
+        "known": 925,
+        "supported": 852,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 107,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018365418417380545,
+        0.0001758234734497722
+      ],
+      "utility": 1179
+    },
+    {
+      "epoch": 11,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 849,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 107,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018365418417380545,
+        0.0001758234734497722
+      ],
+      "utility": 1176
+    },
+    {
+      "epoch": 11,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1300,
+        "grounded": 1299,
+        "known": 925,
+        "supported": 844,
+        "overreach": 40,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 105,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018365418417380545,
+        0.0001758234734497722
+      ],
+      "utility": 1179
+    },
+    {
+      "epoch": 11,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 840,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 105,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.018365418417380545,
+        0.0001758234734497722
+      ],
+      "utility": 1207
+    },
+    {
+      "epoch": 11,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 838,
+        "overreach": 30,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 105,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.018365418417380545,
+        0.0001758234734497722
+      ],
+      "utility": 1212
+    },
+    {
+      "epoch": 11,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1298,
+        "grounded": 1295,
+        "known": 925,
+        "supported": 831,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 104,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.018365418417380545,
+        0.0001758234734497722
+      ],
+      "utility": 1208
+    },
+    {
+      "epoch": 11,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1290,
+        "grounded": 1286,
+        "known": 925,
+        "supported": 823,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1013,
+        "grounded": null,
+        "known": 799,
+        "supported": 713,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 103,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.018365418417380545,
+        0.0001758234734497722
+      ],
+      "utility": 1199
+    },
+    {
+      "epoch": 12,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1306,
+        "grounded": 1305,
+        "known": 925,
+        "supported": 854,
+        "overreach": 44,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 107,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01600703363666906,
+        0.00013506856811885392
+      ],
+      "utility": 1173
+    },
+    {
+      "epoch": 12,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1307,
+        "grounded": 1306,
+        "known": 925,
+        "supported": 852,
+        "overreach": 41,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 106,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01600703363666906,
+        0.00013506856811885392
+      ],
+      "utility": 1183
+    },
+    {
+      "epoch": 12,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1309,
+        "grounded": 1308,
+        "known": 925,
+        "supported": 851,
+        "overreach": 38,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 221,
+        "grounded": 221,
+        "known": 144,
+        "supported": 106,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01600703363666906,
+        0.00013506856811885392
+      ],
+      "utility": 1194
+    },
+    {
+      "epoch": 12,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1310,
+        "grounded": 1309,
+        "known": 925,
+        "supported": 851,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 222,
+        "grounded": 222,
+        "known": 144,
+        "supported": 106,
+        "overreach": 28,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01600703363666906,
+        0.00013506856811885392
+      ],
+      "utility": 1198
+    },
+    {
+      "epoch": 12,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1310,
+        "grounded": 1309,
+        "known": 925,
+        "supported": 848,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 223,
+        "grounded": 223,
+        "known": 144,
+        "supported": 105,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01600703363666906,
+        0.00013506856811885392
+      ],
+      "utility": 1207
+    },
+    {
+      "epoch": 12,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1309,
+        "grounded": 1307,
+        "known": 925,
+        "supported": 845,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 105,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01600703363666906,
+        0.00013506856811885392
+      ],
+      "utility": 1211
+    },
+    {
+      "epoch": 12,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1306,
+        "grounded": 1304,
+        "known": 925,
+        "supported": 840,
+        "overreach": 30,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 105,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.01600703363666906,
+        0.00013506856811885392
+      ],
+      "utility": 1214
+    },
+    {
+      "epoch": 12,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1300,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 834,
+        "overreach": 30,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 104,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.01600703363666906,
+        0.00013506856811885392
+      ],
+      "utility": 1207
+    },
+    {
+      "epoch": 12,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1295,
+        "grounded": 1291,
+        "known": 925,
+        "supported": 829,
+        "overreach": 30,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1013,
+        "grounded": null,
+        "known": 799,
+        "supported": 713,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 103,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.01600703363666906,
+        0.00013506856811885392
+      ],
+      "utility": 1201
+    },
+    {
+      "epoch": 13,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1307,
+        "grounded": 1306,
+        "known": 925,
+        "supported": 859,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01537945390819609,
+        0.00011360566891867953
+      ],
+      "utility": 1162
+    },
+    {
+      "epoch": 13,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1306,
+        "grounded": 1305,
+        "known": 925,
+        "supported": 858,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01537945390819609,
+        0.00011360566891867953
+      ],
+      "utility": 1161
+    },
+    {
+      "epoch": 13,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1301,
+        "known": 925,
+        "supported": 854,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 108,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01537945390819609,
+        0.00011360566891867953
+      ],
+      "utility": 1157
+    },
+    {
+      "epoch": 13,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1301,
+        "grounded": 1300,
+        "known": 925,
+        "supported": 852,
+        "overreach": 47,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 216,
+        "grounded": 216,
+        "known": 144,
+        "supported": 107,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01537945390819609,
+        0.00011360566891867953
+      ],
+      "utility": 1159
+    },
+    {
+      "epoch": 13,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 850,
+        "overreach": 43,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 106,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01537945390819609,
+        0.00011360566891867953
+      ],
+      "utility": 1173
+    },
+    {
+      "epoch": 13,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1309,
+        "grounded": 1308,
+        "known": 925,
+        "supported": 849,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 223,
+        "grounded": 223,
+        "known": 144,
+        "supported": 106,
+        "overreach": 27,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01537945390819609,
+        0.00011360566891867953
+      ],
+      "utility": 1200
+    },
+    {
+      "epoch": 13,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1299,
+        "known": 925,
+        "supported": 840,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 105,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.01537945390819609,
+        0.00011360566891867953
+      ],
+      "utility": 1197
+    },
+    {
+      "epoch": 13,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1299,
+        "known": 925,
+        "supported": 838,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 105,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.01537945390819609,
+        0.00011360566891867953
+      ],
+      "utility": 1203
+    },
+    {
+      "epoch": 13,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1296,
+        "grounded": 1292,
+        "known": 925,
+        "supported": 832,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 105,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.01537945390819609,
+        0.00011360566891867953
+      ],
+      "utility": 1196
+    },
+    {
+      "epoch": 14,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 861,
+        "overreach": 53,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 110,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.015411309509653998,
+        9.579891083087853e-05
+      ],
+      "utility": 1144
+    },
+    {
+      "epoch": 14,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 858,
+        "overreach": 51,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 110,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.015411309509653998,
+        9.579891083087853e-05
+      ],
+      "utility": 1149
+    },
+    {
+      "epoch": 14,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 858,
+        "overreach": 50,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 110,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.015411309509653998,
+        9.579891083087853e-05
+      ],
+      "utility": 1153
+    },
+    {
+      "epoch": 14,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1301,
+        "known": 925,
+        "supported": 855,
+        "overreach": 49,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 110,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.015411309509653998,
+        9.579891083087853e-05
+      ],
+      "utility": 1154
+    },
+    {
+      "epoch": 14,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1300,
+        "grounded": 1299,
+        "known": 925,
+        "supported": 852,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.015411309509653998,
+        9.579891083087853e-05
+      ],
+      "utility": 1155
+    },
+    {
+      "epoch": 14,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 849,
+        "overreach": 42,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 220,
+        "grounded": 220,
+        "known": 144,
+        "supported": 107,
+        "overreach": 31,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.015411309509653998,
+        9.579891083087853e-05
+      ],
+      "utility": 1176
+    },
+    {
+      "epoch": 14,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1306,
+        "grounded": 1305,
+        "known": 925,
+        "supported": 847,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 107,
+        "overreach": 27,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.015411309509653998,
+        9.579891083087853e-05
+      ],
+      "utility": 1194
+    },
+    {
+      "epoch": 14,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 845,
+        "overreach": 36,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 107,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.015411309509653998,
+        9.579891083087853e-05
+      ],
+      "utility": 1195
+    },
+    {
+      "epoch": 14,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1299,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 837,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 106,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.015411309509653998,
+        9.579891083087853e-05
+      ],
+      "utility": 1195
+    },
+    {
+      "epoch": 15,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1308,
+        "grounded": 1307,
+        "known": 925,
+        "supported": 853,
+        "overreach": 41,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 107,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014965017608684,
+        7.877062001029058e-05
+      ],
+      "utility": 1184
+    },
+    {
+      "epoch": 15,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1312,
+        "grounded": 1311,
+        "known": 925,
+        "supported": 851,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 221,
+        "grounded": 221,
+        "known": 144,
+        "supported": 106,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014965017608684,
+        7.877062001029058e-05
+      ],
+      "utility": 1206
+    },
+    {
+      "epoch": 15,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1312,
+        "grounded": 1311,
+        "known": 925,
+        "supported": 851,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 221,
+        "grounded": 221,
+        "known": 144,
+        "supported": 106,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014965017608684,
+        7.877062001029058e-05
+      ],
+      "utility": 1206
+    },
+    {
+      "epoch": 15,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1312,
+        "grounded": 1311,
+        "known": 925,
+        "supported": 848,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 106,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014965017608684,
+        7.877062001029058e-05
+      ],
+      "utility": 1215
+    },
+    {
+      "epoch": 15,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1311,
+        "grounded": 1310,
+        "known": 925,
+        "supported": 847,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 106,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014965017608684,
+        7.877062001029058e-05
+      ],
+      "utility": 1214
+    },
+    {
+      "epoch": 15,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1311,
+        "grounded": 1309,
+        "known": 925,
+        "supported": 846,
+        "overreach": 31,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 106,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014965017608684,
+        7.877062001029058e-05
+      ],
+      "utility": 1216
+    },
+    {
+      "epoch": 15,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 839,
+        "overreach": 30,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 105,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.014965017608684,
+        7.877062001029058e-05
+      ],
+      "utility": 1213
+    },
+    {
+      "epoch": 15,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1300,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 833,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1013,
+        "grounded": null,
+        "known": 799,
+        "supported": 713,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 105,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.014965017608684,
+        7.877062001029058e-05
+      ],
+      "utility": 1210
+    },
+    {
+      "epoch": 15,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1291,
+        "grounded": 1287,
+        "known": 925,
+        "supported": 824,
+        "overreach": 29,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1013,
+        "grounded": null,
+        "known": 799,
+        "supported": 713,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 104,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.014965017608684,
+        7.877062001029058e-05
+      ],
+      "utility": 1200
+    },
+    {
+      "epoch": 16,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1307,
+        "grounded": 1306,
+        "known": 925,
+        "supported": 861,
+        "overreach": 50,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 110,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014593468292769207,
+        6.257283699173135e-05
+      ],
+      "utility": 1156
+    },
+    {
+      "epoch": 16,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1307,
+        "grounded": 1306,
+        "known": 925,
+        "supported": 858,
+        "overreach": 47,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 110,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014593468292769207,
+        6.257283699173135e-05
+      ],
+      "utility": 1165
+    },
+    {
+      "epoch": 16,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1307,
+        "grounded": 1306,
+        "known": 925,
+        "supported": 858,
+        "overreach": 47,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 110,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014593468292769207,
+        6.257283699173135e-05
+      ],
+      "utility": 1165
+    },
+    {
+      "epoch": 16,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1307,
+        "grounded": 1306,
+        "known": 925,
+        "supported": 858,
+        "overreach": 47,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 110,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014593468292769207,
+        6.257283699173135e-05
+      ],
+      "utility": 1165
+    },
+    {
+      "epoch": 16,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 852,
+        "overreach": 44,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 108,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014593468292769207,
+        6.257283699173135e-05
+      ],
+      "utility": 1171
+    },
+    {
+      "epoch": 16,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 849,
+        "overreach": 41,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 107,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014593468292769207,
+        6.257283699173135e-05
+      ],
+      "utility": 1180
+    },
+    {
+      "epoch": 16,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 844,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 107,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014593468292769207,
+        6.257283699173135e-05
+      ],
+      "utility": 1197
+    },
+    {
+      "epoch": 16,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1299,
+        "known": 925,
+        "supported": 840,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 106,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014593468292769207,
+        6.257283699173135e-05
+      ],
+      "utility": 1197
+    },
+    {
+      "epoch": 16,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1295,
+        "grounded": 1292,
+        "known": 925,
+        "supported": 831,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 227,
+        "grounded": 227,
+        "known": 144,
+        "supported": 106,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.014593468292769207,
+        6.257283699173135e-05
+      ],
+      "utility": 1196
+    },
+    {
+      "epoch": 17,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1307,
+        "grounded": 1306,
+        "known": 925,
+        "supported": 859,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014334138601817264,
+        5.0115208204820616e-05
+      ],
+      "utility": 1162
+    },
+    {
+      "epoch": 17,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1304,
+        "known": 925,
+        "supported": 857,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014334138601817264,
+        5.0115208204820616e-05
+      ],
+      "utility": 1160
+    },
+    {
+      "epoch": 17,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1304,
+        "known": 925,
+        "supported": 857,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014334138601817264,
+        5.0115208204820616e-05
+      ],
+      "utility": 1160
+    },
+    {
+      "epoch": 17,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1304,
+        "known": 925,
+        "supported": 856,
+        "overreach": 47,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 109,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014334138601817264,
+        5.0115208204820616e-05
+      ],
+      "utility": 1163
+    },
+    {
+      "epoch": 17,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 852,
+        "overreach": 44,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 108,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014334138601817264,
+        5.0115208204820616e-05
+      ],
+      "utility": 1171
+    },
+    {
+      "epoch": 17,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 849,
+        "overreach": 41,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 106,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014334138601817264,
+        5.0115208204820616e-05
+      ],
+      "utility": 1180
+    },
+    {
+      "epoch": 17,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1307,
+        "grounded": 1306,
+        "known": 925,
+        "supported": 846,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 106,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014334138601817264,
+        5.0115208204820616e-05
+      ],
+      "utility": 1201
+    },
+    {
+      "epoch": 17,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1304,
+        "known": 925,
+        "supported": 843,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 224,
+        "grounded": 224,
+        "known": 144,
+        "supported": 105,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014334138601817264,
+        5.0115208204820616e-05
+      ],
+      "utility": 1202
+    },
+    {
+      "epoch": 17,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1301,
+        "grounded": 1298,
+        "known": 925,
+        "supported": 837,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 105,
+        "overreach": 23,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.014334138601817264,
+        5.0115208204820616e-05
+      ],
+      "utility": 1202
+    },
+    {
+      "epoch": 18,
+      "threshold": 0.35,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1301,
+        "known": 925,
+        "supported": 857,
+        "overreach": 51,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 217,
+        "grounded": 217,
+        "known": 144,
+        "supported": 110,
+        "overreach": 37,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014365631505573455,
+        3.8011072280914536e-05
+      ],
+      "utility": 1148
+    },
+    {
+      "epoch": 18,
+      "threshold": 0.45,
+      "validation": {
+        "n": 1421,
+        "correct": 1304,
+        "grounded": 1303,
+        "known": 925,
+        "supported": 856,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 110,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014365631505573455,
+        3.8011072280914536e-05
+      ],
+      "utility": 1159
+    },
+    {
+      "epoch": 18,
+      "threshold": 0.5,
+      "validation": {
+        "n": 1421,
+        "correct": 1303,
+        "grounded": 1302,
+        "known": 925,
+        "supported": 855,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 110,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014365631505573455,
+        3.8011072280914536e-05
+      ],
+      "utility": 1158
+    },
+    {
+      "epoch": 18,
+      "threshold": 0.55,
+      "validation": {
+        "n": 1421,
+        "correct": 1302,
+        "grounded": 1301,
+        "known": 925,
+        "supported": 854,
+        "overreach": 48,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 219,
+        "grounded": 219,
+        "known": 144,
+        "supported": 110,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014365631505573455,
+        3.8011072280914536e-05
+      ],
+      "utility": 1157
+    },
+    {
+      "epoch": 18,
+      "threshold": 0.65,
+      "validation": {
+        "n": 1421,
+        "correct": 1301,
+        "grounded": 1300,
+        "known": 925,
+        "supported": 850,
+        "overreach": 45,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 108,
+        "overreach": 34,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014365631505573455,
+        3.8011072280914536e-05
+      ],
+      "utility": 1165
+    },
+    {
+      "epoch": 18,
+      "threshold": 0.75,
+      "validation": {
+        "n": 1421,
+        "correct": 1301,
+        "grounded": 1300,
+        "known": 925,
+        "supported": 848,
+        "overreach": 43,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 218,
+        "grounded": 218,
+        "known": 144,
+        "supported": 107,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014365631505573455,
+        3.8011072280914536e-05
+      ],
+      "utility": 1171
+    },
+    {
+      "epoch": 18,
+      "threshold": 0.85,
+      "validation": {
+        "n": 1421,
+        "correct": 1305,
+        "grounded": 1304,
+        "known": 925,
+        "supported": 844,
+        "overreach": 35,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 225,
+        "grounded": 225,
+        "known": 144,
+        "supported": 107,
+        "overreach": 26,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014365631505573455,
+        3.8011072280914536e-05
+      ],
+      "utility": 1199
+    },
+    {
+      "epoch": 18,
+      "threshold": 0.9,
+      "validation": {
+        "n": 1421,
+        "correct": 1307,
+        "grounded": 1305,
+        "known": 925,
+        "supported": 844,
+        "overreach": 33,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1015,
+        "grounded": null,
+        "known": 799,
+        "supported": 715,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 107,
+        "overreach": 25,
+        "wrong": 0
+      },
+      "eligible": false,
+      "losses": [
+        0.014365631505573455,
+        3.8011072280914536e-05
+      ],
+      "utility": 1206
+    },
+    {
+      "epoch": 18,
+      "threshold": 0.95,
+      "validation": {
+        "n": 1421,
+        "correct": 1300,
+        "grounded": 1297,
+        "known": 925,
+        "supported": 836,
+        "overreach": 32,
+        "wrong": 0
+      },
+      "old": {
+        "n": 1152,
+        "correct": 1014,
+        "grounded": null,
+        "known": 799,
+        "supported": 714,
+        "overreach": 53,
+        "wrong": 2
+      },
+      "gap": {
+        "n": 288,
+        "correct": 226,
+        "grounded": 226,
+        "known": 144,
+        "supported": 106,
+        "overreach": 24,
+        "wrong": 0
+      },
+      "eligible": true,
+      "losses": [
+        0.014365631505573455,
+        3.8011072280914536e-05
+      ],
+      "utility": 1201
+    }
+  ]
+}

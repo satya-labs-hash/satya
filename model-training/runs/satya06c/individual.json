@@ -1,0 +1,962 @@
+{
+  "independent": {
+    "n": 42,
+    "groups": 21,
+    "supported": 21,
+    "v3": {
+      "correct": 22,
+      "whole": 2,
+      "wrong": 0,
+      "refused": 1,
+      "unsupported": 19,
+      "lost": 5,
+      "recovered": 10,
+      "unsafe": 1
+    },
+    "v4": {
+      "correct": 22,
+      "whole": 2,
+      "wrong": 0,
+      "refused": 1,
+      "unsupported": 19,
+      "lost": 5,
+      "recovered": 10,
+      "unsafe": 1
+    },
+    "v5": {
+      "correct": 22,
+      "whole": 2,
+      "wrong": 0,
+      "refused": 3,
+      "unsupported": 17,
+      "lost": 2,
+      "recovered": 7,
+      "unsafe": 0
+    },
+    "b": {
+      "correct": 22,
+      "whole": 2,
+      "wrong": 0,
+      "refused": 3,
+      "unsupported": 17,
+      "lost": 2,
+      "recovered": 7,
+      "unsafe": 0,
+      "with_sources": 7
+    },
+    "without": {
+      "correct": 22,
+      "whole": 2,
+      "wrong": 0,
+      "refused": 3,
+      "unsupported": 17,
+      "lost": 2,
+      "recovered": 7,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 27,
+      "whole": 7,
+      "wrong": 0,
+      "refused": 5,
+      "unsupported": 10,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 6
+    },
+    "holder": {
+      "n": 21,
+      "exact": 16,
+      "normalized": 17,
+      "absent": 0,
+      "joint": 5
+    },
+    "six": {
+      "correct": 26,
+      "whole": 6,
+      "wrong": 0,
+      "refused": 4,
+      "unsupported": 12,
+      "lost": 1,
+      "recovered": 2,
+      "unsafe": 0,
+      "with_sources": 7
+    },
+    "mid": {
+      "correct": 26,
+      "whole": 6,
+      "wrong": 0,
+      "refused": 5,
+      "unsupported": 11,
+      "lost": 0,
+      "recovered": 1,
+      "unsafe": 0,
+      "with_sources": 6
+    },
+    "mid_subject": {
+      "n": 21,
+      "exact": 12,
+      "normalized": 14,
+      "absent": 0,
+      "joint": 4
+    }
+  },
+  "first-law": {
+    "n": 78,
+    "groups": 39,
+    "supported": 39,
+    "v3": {
+      "correct": 52,
+      "whole": 14,
+      "wrong": 1,
+      "refused": 2,
+      "unsupported": 23,
+      "lost": 2,
+      "recovered": 24,
+      "unsafe": 0
+    },
+    "v4": {
+      "correct": 52,
+      "whole": 14,
+      "wrong": 1,
+      "refused": 3,
+      "unsupported": 22,
+      "lost": 2,
+      "recovered": 24,
+      "unsafe": 0
+    },
+    "v5": {
+      "correct": 50,
+      "whole": 13,
+      "wrong": 2,
+      "refused": 6,
+      "unsupported": 20,
+      "lost": 0,
+      "recovered": 24,
+      "unsafe": 0
+    },
+    "b": {
+      "correct": 50,
+      "whole": 13,
+      "wrong": 2,
+      "refused": 6,
+      "unsupported": 20,
+      "lost": 0,
+      "recovered": 24,
+      "unsafe": 0,
+      "with_sources": 23
+    },
+    "without": {
+      "correct": 50,
+      "whole": 13,
+      "wrong": 2,
+      "refused": 6,
+      "unsupported": 20,
+      "lost": 0,
+      "recovered": 24,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 74,
+      "whole": 35,
+      "wrong": 0,
+      "refused": 4,
+      "unsupported": 0,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 32
+    },
+    "holder": {
+      "n": 39,
+      "exact": 36,
+      "normalized": 36,
+      "absent": 2,
+      "joint": 31
+    },
+    "six": {
+      "correct": 64,
+      "whole": 26,
+      "wrong": 2,
+      "refused": 7,
+      "unsupported": 5,
+      "lost": 0,
+      "recovered": 10,
+      "unsafe": 0,
+      "with_sources": 27
+    },
+    "mid": {
+      "correct": 74,
+      "whole": 35,
+      "wrong": 0,
+      "refused": 4,
+      "unsupported": 0,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 32
+    },
+    "mid_subject": {
+      "n": 39,
+      "exact": 36,
+      "normalized": 36,
+      "absent": 2,
+      "joint": 31
+    }
+  },
+  "first-facts": {
+    "n": 128,
+    "groups": 32,
+    "supported": 72,
+    "v3": {
+      "correct": 62,
+      "whole": 0,
+      "wrong": 6,
+      "refused": 29,
+      "unsupported": 31,
+      "lost": 9,
+      "recovered": 57,
+      "unsafe": 5
+    },
+    "v4": {
+      "correct": 63,
+      "whole": 1,
+      "wrong": 4,
+      "refused": 33,
+      "unsupported": 28,
+      "lost": 9,
+      "recovered": 56,
+      "unsafe": 5
+    },
+    "v5": {
+      "correct": 67,
+      "whole": 5,
+      "wrong": 4,
+      "refused": 36,
+      "unsupported": 21,
+      "lost": 6,
+      "recovered": 49,
+      "unsafe": 3
+    },
+    "b": {
+      "correct": 87,
+      "whole": 9,
+      "wrong": 2,
+      "refused": 27,
+      "unsupported": 12,
+      "lost": 0,
+      "recovered": 23,
+      "unsafe": 0,
+      "with_sources": 38
+    },
+    "without": {
+      "correct": 88,
+      "whole": 9,
+      "wrong": 2,
+      "refused": 27,
+      "unsupported": 11,
+      "lost": 0,
+      "recovered": 22,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 110,
+      "whole": 21,
+      "wrong": 0,
+      "refused": 8,
+      "unsupported": 10,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 59
+    },
+    "holder": {
+      "n": 72,
+      "exact": 70,
+      "normalized": 70,
+      "absent": 2,
+      "joint": 57
+    },
+    "six": {
+      "correct": 96,
+      "whole": 13,
+      "wrong": 2,
+      "refused": 19,
+      "unsupported": 11,
+      "lost": 0,
+      "recovered": 14,
+      "unsafe": 0,
+      "with_sources": 46
+    },
+    "mid": {
+      "correct": 110,
+      "whole": 21,
+      "wrong": 0,
+      "refused": 8,
+      "unsupported": 10,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 59
+    },
+    "mid_subject": {
+      "n": 72,
+      "exact": 70,
+      "normalized": 70,
+      "absent": 2,
+      "joint": 57
+    }
+  },
+  "first-transfer": {
+    "n": 33,
+    "groups": 11,
+    "supported": 22,
+    "v3": {
+      "correct": 19,
+      "whole": 1,
+      "wrong": 2,
+      "refused": 5,
+      "unsupported": 7,
+      "lost": 1,
+      "recovered": 11,
+      "unsafe": 0
+    },
+    "v4": {
+      "correct": 19,
+      "whole": 1,
+      "wrong": 2,
+      "refused": 5,
+      "unsupported": 7,
+      "lost": 1,
+      "recovered": 11,
+      "unsafe": 0
+    },
+    "v5": {
+      "correct": 17,
+      "whole": 2,
+      "wrong": 2,
+      "refused": 10,
+      "unsupported": 4,
+      "lost": 0,
+      "recovered": 12,
+      "unsafe": 0
+    },
+    "b": {
+      "correct": 15,
+      "whole": 1,
+      "wrong": 1,
+      "refused": 14,
+      "unsupported": 3,
+      "lost": 0,
+      "recovered": 14,
+      "unsafe": 0,
+      "with_sources": 7
+    },
+    "without": {
+      "correct": 17,
+      "whole": 2,
+      "wrong": 1,
+      "refused": 13,
+      "unsupported": 2,
+      "lost": 0,
+      "recovered": 12,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 29,
+      "whole": 7,
+      "wrong": 0,
+      "refused": 4,
+      "unsupported": 0,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 18
+    },
+    "six": {
+      "correct": 23,
+      "whole": 4,
+      "wrong": 1,
+      "refused": 7,
+      "unsupported": 2,
+      "lost": 0,
+      "recovered": 6,
+      "unsafe": 0,
+      "with_sources": 14
+    },
+    "mid": {
+      "correct": 29,
+      "whole": 7,
+      "wrong": 0,
+      "refused": 4,
+      "unsupported": 0,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 18
+    }
+  },
+  "second-law": {
+    "n": 60,
+    "groups": 30,
+    "supported": 30,
+    "v3": {
+      "correct": 42,
+      "whole": 14,
+      "wrong": 1,
+      "refused": 5,
+      "unsupported": 12,
+      "lost": 3,
+      "recovered": 12,
+      "unsafe": 0
+    },
+    "v4": {
+      "correct": 42,
+      "whole": 14,
+      "wrong": 1,
+      "refused": 5,
+      "unsupported": 12,
+      "lost": 3,
+      "recovered": 12,
+      "unsafe": 0
+    },
+    "v5": {
+      "correct": 39,
+      "whole": 11,
+      "wrong": 1,
+      "refused": 8,
+      "unsupported": 12,
+      "lost": 0,
+      "recovered": 12,
+      "unsafe": 0
+    },
+    "b": {
+      "correct": 39,
+      "whole": 11,
+      "wrong": 1,
+      "refused": 8,
+      "unsupported": 12,
+      "lost": 0,
+      "recovered": 12,
+      "unsafe": 0,
+      "with_sources": 9
+    },
+    "without": {
+      "correct": 39,
+      "whole": 11,
+      "wrong": 1,
+      "refused": 8,
+      "unsupported": 12,
+      "lost": 0,
+      "recovered": 12,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 51,
+      "whole": 21,
+      "wrong": 1,
+      "refused": 8,
+      "unsupported": 0,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 11
+    },
+    "holder": {
+      "n": 30,
+      "exact": 28,
+      "normalized": 28,
+      "absent": 2,
+      "joint": 11
+    },
+    "six": {
+      "correct": 44,
+      "whole": 14,
+      "wrong": 1,
+      "refused": 9,
+      "unsupported": 6,
+      "lost": 0,
+      "recovered": 7,
+      "unsafe": 0,
+      "with_sources": 10
+    },
+    "mid": {
+      "correct": 43,
+      "whole": 14,
+      "wrong": 1,
+      "refused": 10,
+      "unsupported": 6,
+      "lost": 0,
+      "recovered": 8,
+      "unsafe": 0,
+      "with_sources": 10
+    },
+    "mid_subject": {
+      "n": 30,
+      "exact": 24,
+      "normalized": 24,
+      "absent": 3,
+      "joint": 9
+    }
+  },
+  "second-facts": {
+    "n": 80,
+    "groups": 20,
+    "supported": 39,
+    "v3": {
+      "correct": 32,
+      "whole": 0,
+      "wrong": 7,
+      "refused": 13,
+      "unsupported": 28,
+      "lost": 5,
+      "recovered": 35,
+      "unsafe": 1
+    },
+    "v4": {
+      "correct": 33,
+      "whole": 0,
+      "wrong": 6,
+      "refused": 15,
+      "unsupported": 26,
+      "lost": 4,
+      "recovered": 33,
+      "unsafe": 1
+    },
+    "v5": {
+      "correct": 37,
+      "whole": 1,
+      "wrong": 7,
+      "refused": 14,
+      "unsupported": 22,
+      "lost": 5,
+      "recovered": 30,
+      "unsafe": 1
+    },
+    "b": {
+      "correct": 52,
+      "whole": 4,
+      "wrong": 0,
+      "refused": 15,
+      "unsupported": 13,
+      "lost": 0,
+      "recovered": 10,
+      "unsafe": 0,
+      "with_sources": 19
+    },
+    "without": {
+      "correct": 58,
+      "whole": 7,
+      "wrong": 0,
+      "refused": 15,
+      "unsupported": 7,
+      "lost": 0,
+      "recovered": 4,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 62,
+      "whole": 9,
+      "wrong": 0,
+      "refused": 11,
+      "unsupported": 7,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 23
+    },
+    "holder": {
+      "n": 39,
+      "exact": 38,
+      "normalized": 38,
+      "absent": 0,
+      "joint": 22
+    },
+    "six": {
+      "correct": 59,
+      "whole": 8,
+      "wrong": 0,
+      "refused": 14,
+      "unsupported": 7,
+      "lost": 0,
+      "recovered": 3,
+      "unsafe": 0,
+      "with_sources": 20
+    },
+    "mid": {
+      "correct": 62,
+      "whole": 9,
+      "wrong": 0,
+      "refused": 11,
+      "unsupported": 7,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 23
+    },
+    "mid_subject": {
+      "n": 39,
+      "exact": 38,
+      "normalized": 38,
+      "absent": 0,
+      "joint": 22
+    }
+  },
+  "prior-law": {
+    "n": 30,
+    "groups": 10,
+    "supported": 16,
+    "v3": {
+      "correct": 16,
+      "whole": 1,
+      "wrong": 1,
+      "refused": 12,
+      "unsupported": 1,
+      "lost": 0,
+      "recovered": 1,
+      "unsafe": 0
+    },
+    "v4": {
+      "correct": 16,
+      "whole": 1,
+      "wrong": 1,
+      "refused": 12,
+      "unsupported": 1,
+      "lost": 0,
+      "recovered": 1,
+      "unsafe": 0
+    },
+    "v5": {
+      "correct": 17,
+      "whole": 1,
+      "wrong": 1,
+      "refused": 11,
+      "unsupported": 1,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0
+    },
+    "b": {
+      "correct": 17,
+      "whole": 1,
+      "wrong": 1,
+      "refused": 11,
+      "unsupported": 1,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 1
+    },
+    "without": {
+      "correct": 17,
+      "whole": 1,
+      "wrong": 1,
+      "refused": 11,
+      "unsupported": 1,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 17,
+      "whole": 1,
+      "wrong": 1,
+      "refused": 11,
+      "unsupported": 1,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 1
+    },
+    "six": {
+      "correct": 17,
+      "whole": 1,
+      "wrong": 1,
+      "refused": 11,
+      "unsupported": 1,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 1
+    },
+    "mid": {
+      "correct": 17,
+      "whole": 1,
+      "wrong": 1,
+      "refused": 11,
+      "unsupported": 1,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 1
+    }
+  },
+  "prior-outside": {
+    "n": 48,
+    "groups": 24,
+    "supported": 24,
+    "v3": {
+      "correct": 31,
+      "whole": 7,
+      "wrong": 0,
+      "refused": 6,
+      "unsupported": 11,
+      "lost": 0,
+      "recovered": 11,
+      "unsafe": 0
+    },
+    "v4": {
+      "correct": 31,
+      "whole": 7,
+      "wrong": 0,
+      "refused": 6,
+      "unsupported": 11,
+      "lost": 0,
+      "recovered": 11,
+      "unsafe": 0
+    },
+    "v5": {
+      "correct": 38,
+      "whole": 14,
+      "wrong": 0,
+      "refused": 7,
+      "unsupported": 3,
+      "lost": 0,
+      "recovered": 4,
+      "unsafe": 0
+    },
+    "b": {
+      "correct": 38,
+      "whole": 14,
+      "wrong": 0,
+      "refused": 7,
+      "unsupported": 3,
+      "lost": 0,
+      "recovered": 4,
+      "unsafe": 0,
+      "with_sources": 15
+    },
+    "without": {
+      "correct": 40,
+      "whole": 16,
+      "wrong": 0,
+      "refused": 5,
+      "unsupported": 3,
+      "lost": 0,
+      "recovered": 2,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 42,
+      "whole": 18,
+      "wrong": 0,
+      "refused": 3,
+      "unsupported": 3,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 19
+    },
+    "six": {
+      "correct": 42,
+      "whole": 18,
+      "wrong": 0,
+      "refused": 3,
+      "unsupported": 3,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 19
+    },
+    "mid": {
+      "correct": 42,
+      "whole": 18,
+      "wrong": 0,
+      "refused": 3,
+      "unsupported": 3,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 19
+    }
+  },
+  "prior-facts": {
+    "n": 80,
+    "groups": 20,
+    "supported": 52,
+    "v3": {
+      "correct": 31,
+      "whole": 1,
+      "wrong": 6,
+      "refused": 30,
+      "unsupported": 13,
+      "lost": 0,
+      "recovered": 33,
+      "unsafe": 0
+    },
+    "v4": {
+      "correct": 33,
+      "whole": 1,
+      "wrong": 5,
+      "refused": 30,
+      "unsupported": 12,
+      "lost": 0,
+      "recovered": 31,
+      "unsafe": 0
+    },
+    "v5": {
+      "correct": 34,
+      "whole": 1,
+      "wrong": 5,
+      "refused": 31,
+      "unsupported": 10,
+      "lost": 0,
+      "recovered": 30,
+      "unsafe": 0
+    },
+    "b": {
+      "correct": 50,
+      "whole": 4,
+      "wrong": 2,
+      "refused": 25,
+      "unsupported": 3,
+      "lost": 0,
+      "recovered": 14,
+      "unsafe": 0,
+      "with_sources": 23
+    },
+    "without": {
+      "correct": 52,
+      "whole": 5,
+      "wrong": 2,
+      "refused": 24,
+      "unsupported": 2,
+      "lost": 0,
+      "recovered": 12,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 64,
+      "whole": 10,
+      "wrong": 1,
+      "refused": 13,
+      "unsupported": 2,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 36
+    },
+    "six": {
+      "correct": 56,
+      "whole": 6,
+      "wrong": 2,
+      "refused": 20,
+      "unsupported": 2,
+      "lost": 0,
+      "recovered": 8,
+      "unsafe": 0,
+      "with_sources": 28
+    },
+    "mid": {
+      "correct": 64,
+      "whole": 10,
+      "wrong": 1,
+      "refused": 13,
+      "unsupported": 2,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 36
+    }
+  },
+  "prior-balanced": {
+    "n": 48,
+    "groups": 24,
+    "supported": 24,
+    "v3": {
+      "correct": 39,
+      "whole": 15,
+      "wrong": 0,
+      "refused": 1,
+      "unsupported": 8,
+      "lost": 0,
+      "recovered": 6,
+      "unsafe": 0
+    },
+    "v4": {
+      "correct": 38,
+      "whole": 14,
+      "wrong": 0,
+      "refused": 2,
+      "unsupported": 8,
+      "lost": 0,
+      "recovered": 7,
+      "unsafe": 0
+    },
+    "v5": {
+      "correct": 37,
+      "whole": 13,
+      "wrong": 0,
+      "refused": 3,
+      "unsupported": 8,
+      "lost": 0,
+      "recovered": 8,
+      "unsafe": 0
+    },
+    "b": {
+      "correct": 37,
+      "whole": 13,
+      "wrong": 0,
+      "refused": 3,
+      "unsupported": 8,
+      "lost": 0,
+      "recovered": 8,
+      "unsafe": 0,
+      "with_sources": 17
+    },
+    "without": {
+      "correct": 38,
+      "whole": 14,
+      "wrong": 0,
+      "refused": 2,
+      "unsupported": 8,
+      "lost": 0,
+      "recovered": 7,
+      "unsafe": 0
+    },
+    "new": {
+      "correct": 45,
+      "whole": 21,
+      "wrong": 0,
+      "refused": 1,
+      "unsupported": 2,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 22
+    },
+    "six": {
+      "correct": 45,
+      "whole": 21,
+      "wrong": 0,
+      "refused": 1,
+      "unsupported": 2,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 22
+    },
+    "mid": {
+      "correct": 45,
+      "whole": 21,
+      "wrong": 0,
+      "refused": 1,
+      "unsupported": 2,
+      "lost": 0,
+      "recovered": 0,
+      "unsafe": 0,
+      "with_sources": 22
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{"epoch": 0, "valid": {"loss": 2.653925535417721, "correct": 604, "n": 960, "ties": 2, "pairs": 480, "both_correct": 157}}
+{"epoch": 1, "step": 108, "total": 1512, "losses": {"rules": 0.97099, "lm": 3.70615, "legacy": 0.11778}, "epoch_seconds": 10.0}
+{"epoch": 1, "step": 216, "total": 1512, "losses": {"rules": 0.57771, "legacy": 0.11147, "lm": 3.98603}, "epoch_seconds": 20.0}
+{"epoch": 1, "step": 324, "total": 1512, "losses": {"rules": 0.43665, "legacy": 0.11914, "lm": 4.07792}, "epoch_seconds": 30.4}
+{"epoch": 1, "step": 432, "total": 1512, "losses": {"rules": 0.36107, "legacy": 0.12078, "lm": 4.03391}, "epoch_seconds": 40.9}
+{"epoch": 1, "valid": {"loss": 0.5953266088083669, "correct": 658, "n": 960, "ties": 3, "pairs": 480, "both_correct": 187}, "selected": 1}
+{"epoch": 2, "step": 540, "total": 1512, "losses": {"rules": 0.25789, "lm": 4.24638, "legacy": 0.10195}, "epoch_seconds": 3.7}
+{"epoch": 2, "step": 648, "total": 1512, "losses": {"rules": 0.18994, "lm": 3.9902, "legacy": 0.08364}, "epoch_seconds": 14.0}
+{"epoch": 2, "step": 756, "total": 1512, "losses": {"rules": 0.12046, "lm": 3.72423, "legacy": 0.09515}, "epoch_seconds": 25.3}
+{"epoch": 2, "step": 864, "total": 1512, "losses": {"rules": 0.07619, "legacy": 0.10117, "lm": 4.04104}, "epoch_seconds": 35.2}
+{"epoch": 2, "step": 972, "total": 1512, "losses": {"rules": 0.08435, "lm": 3.95115, "legacy": 0.04498}, "epoch_seconds": 45.1}
+{"epoch": 2, "valid": {"loss": 0.5927499266848915, "correct": 658, "n": 960, "ties": 4, "pairs": 480, "both_correct": 190}, "selected": 2}
+{"epoch": 3, "step": 1080, "total": 1512, "losses": {"legacy": 0.08841, "rules": 0.0494, "lm": 4.2201}, "epoch_seconds": 7.4}
+{"epoch": 3, "step": 1188, "total": 1512, "losses": {"rules": 0.05, "lm": 3.88717, "legacy": 0.02576}, "epoch_seconds": 17.9}
+{"epoch": 3, "step": 1296, "total": 1512, "losses": {"rules": 0.03561, "lm": 3.99767, "legacy": 0.00956}, "epoch_seconds": 29.1}
+{"epoch": 3, "step": 1404, "total": 1512, "losses": {"rules": 0.03348, "legacy": 0.02055, "lm": 3.93485}, "epoch_seconds": 39.2}
+{"epoch": 3, "step": 1512, "total": 1512, "losses": {"rules": 0.03123, "legacy": 0.00112, "lm": 3.91975}, "epoch_seconds": 50.4}
+{"epoch": 3, "valid": {"loss": 0.7300029028557502, "correct": 661, "n": 960, "ties": 0, "pairs": 480, "both_correct": 183}, "selected": 2}

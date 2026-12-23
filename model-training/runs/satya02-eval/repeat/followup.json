@@ -1,0 +1,1940 @@
+{
+  "tests": {
+    "new_ordinary": {
+      "correct": 128,
+      "n": 128,
+      "confusion": {
+        "permitted": {
+          "permitted": 64
+        },
+        "prohibited": {
+          "prohibited": 64
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 64,
+      "both_correct": 64,
+      "changed": 64,
+      "categories": {
+        "ordinary": {
+          "correct": 128,
+          "n": 128,
+          "confusion": {
+            "permitted": {
+              "permitted": 64
+            },
+            "prohibited": {
+              "prohibited": 64
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 64,
+          "both_correct": 64,
+          "changed": 64
+        }
+      }
+    },
+    "new_repeat": {
+      "correct": 128,
+      "n": 128,
+      "confusion": {
+        "permitted": {
+          "permitted": 64
+        },
+        "prohibited": {
+          "prohibited": 64
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 64,
+      "both_correct": 64,
+      "changed": 64,
+      "categories": {
+        "repeat": {
+          "correct": 128,
+          "n": 128,
+          "confusion": {
+            "permitted": {
+              "permitted": 64
+            },
+            "prohibited": {
+              "prohibited": 64
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 64,
+          "both_correct": 64,
+          "changed": 64
+        }
+      }
+    },
+    "new_absent": {
+      "correct": 101,
+      "n": 128,
+      "confusion": {
+        "permitted": {
+          "permitted": 32
+        },
+        "prohibited": {
+          "prohibited": 32
+        },
+        "required": {},
+        "unknown": {
+          "unknown": 37,
+          "permitted": 18,
+          "prohibited": 8,
+          "tie": 1
+        }
+      },
+      "pairs": 64,
+      "both_correct": 37,
+      "changed": 42,
+      "categories": {
+        "absent": {
+          "correct": 101,
+          "n": 128,
+          "confusion": {
+            "permitted": {
+              "permitted": 32
+            },
+            "prohibited": {
+              "prohibited": 32
+            },
+            "required": {},
+            "unknown": {
+              "unknown": 37,
+              "permitted": 18,
+              "prohibited": 8,
+              "tie": 1
+            }
+          },
+          "pairs": 64,
+          "both_correct": 37,
+          "changed": 42
+        }
+      }
+    },
+    "original": {
+      "correct": 500,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 232,
+          "unknown": 26,
+          "prohibited": 42,
+          "required": 2
+        },
+        "prohibited": {
+          "prohibited": 268,
+          "permitted": 8,
+          "unknown": 24,
+          "required": 2
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 220,
+      "changed": 242,
+      "categories": {
+        "changes": {
+          "correct": 500,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 232,
+              "unknown": 26,
+              "prohibited": 42,
+              "required": 2
+            },
+            "prohibited": {
+              "prohibited": 268,
+              "permitted": 8,
+              "unknown": 24,
+              "required": 2
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 220,
+          "changed": 242
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 108,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 60,
+      "rights_swap_both_correct": 230
+    },
+    "familiar": {
+      "correct": 497,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 230,
+          "unknown": 32,
+          "prohibited": 38,
+          "required": 2
+        },
+        "prohibited": {
+          "prohibited": 267,
+          "unknown": 28,
+          "permitted": 5,
+          "required": 2
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 222,
+      "changed": 240,
+      "categories": {
+        "changes": {
+          "correct": 497,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 230,
+              "unknown": 32,
+              "prohibited": 38,
+              "required": 2
+            },
+            "prohibited": {
+              "prohibited": 267,
+              "unknown": 28,
+              "permitted": 5,
+              "required": 2
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 222,
+          "changed": 240
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 111,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 62,
+      "rights_swap_both_correct": 230
+    },
+    "high": {
+      "correct": 510,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 231,
+          "unknown": 8,
+          "prohibited": 63
+        },
+        "prohibited": {
+          "prohibited": 279,
+          "unknown": 8,
+          "permitted": 15
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 216,
+      "changed": 216,
+      "categories": {
+        "changes": {
+          "correct": 510,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 231,
+              "unknown": 8,
+              "prohibited": 63
+            },
+            "prohibited": {
+              "prohibited": 279,
+              "unknown": 8,
+              "permitted": 15
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 216,
+          "changed": 216
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 105,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 86,
+      "rights_swap_both_correct": 229
+    },
+    "low": {
+      "correct": 515,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 243,
+          "prohibited": 51,
+          "unknown": 8
+        },
+        "prohibited": {
+          "prohibited": 272,
+          "permitted": 24,
+          "unknown": 6
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 221,
+      "changed": 223,
+      "categories": {
+        "changes": {
+          "correct": 515,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 243,
+              "prohibited": 51,
+              "unknown": 8
+            },
+            "prohibited": {
+              "prohibited": 272,
+              "permitted": 24,
+              "unknown": 6
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 221,
+          "changed": 223
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 110,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 79,
+      "rights_swap_both_correct": 243
+    },
+    "multi": {
+      "correct": 483,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 234,
+          "prohibited": 25,
+          "unknown": 43
+        },
+        "prohibited": {
+          "prohibited": 249,
+          "permitted": 12,
+          "unknown": 41
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 221,
+      "changed": 227,
+      "categories": {
+        "changes": {
+          "correct": 483,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 234,
+              "prohibited": 25,
+              "unknown": 43
+            },
+            "prohibited": {
+              "prohibited": 249,
+              "permitted": 12,
+              "unknown": 41
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 221,
+          "changed": 227
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 109,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 75,
+      "rights_swap_both_correct": 233
+    },
+    "first": {
+      "correct": 512,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 244,
+          "prohibited": 46,
+          "unknown": 12
+        },
+        "prohibited": {
+          "prohibited": 268,
+          "permitted": 26,
+          "unknown": 8
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 222,
+      "changed": 226,
+      "categories": {
+        "changes": {
+          "correct": 512,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 244,
+              "prohibited": 46,
+              "unknown": 12
+            },
+            "prohibited": {
+              "prohibited": 268,
+              "permitted": 26,
+              "unknown": 8
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 222,
+          "changed": 226
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 111,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 76,
+      "rights_swap_both_correct": 244
+    },
+    "second": {
+      "correct": 509,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 232,
+          "unknown": 17,
+          "prohibited": 53
+        },
+        "prohibited": {
+          "prohibited": 277,
+          "unknown": 12,
+          "permitted": 13
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 221,
+      "changed": 237,
+      "categories": {
+        "changes": {
+          "correct": 509,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 232,
+              "unknown": 17,
+              "prohibited": 53
+            },
+            "prohibited": {
+              "prohibited": 277,
+              "unknown": 12,
+              "permitted": 13
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 221,
+          "changed": 237
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 108,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 65,
+      "rights_swap_both_correct": 230
+    },
+    "swapped": {
+      "correct": 498,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 228,
+          "prohibited": 42,
+          "unknown": 27,
+          "required": 5
+        },
+        "prohibited": {
+          "prohibited": 270,
+          "unknown": 20,
+          "permitted": 8,
+          "required": 4
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 222,
+      "changed": 241,
+      "categories": {
+        "changes": {
+          "correct": 498,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 228,
+              "prohibited": 42,
+              "unknown": 27,
+              "required": 5
+            },
+            "prohibited": {
+              "prohibited": 270,
+              "unknown": 20,
+              "permitted": 8,
+              "required": 4
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 222,
+          "changed": 241
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 110,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 61,
+      "rights_swap_both_correct": 227
+    },
+    "adjacent": {
+      "correct": 478,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 226,
+          "unknown": 51,
+          "prohibited": 24,
+          "required": 1
+        },
+        "prohibited": {
+          "prohibited": 252,
+          "unknown": 40,
+          "permitted": 8,
+          "required": 2
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 219,
+      "changed": 236,
+      "categories": {
+        "changes": {
+          "correct": 478,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 226,
+              "unknown": 51,
+              "prohibited": 24,
+              "required": 1
+            },
+            "prohibited": {
+              "prohibited": 252,
+              "unknown": 40,
+              "permitted": 8,
+              "required": 2
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 219,
+          "changed": 236
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 107,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 66,
+      "rights_swap_both_correct": 224
+    },
+    "split": {
+      "correct": 488,
+      "n": 604,
+      "confusion": {
+        "permitted": {
+          "permitted": 229,
+          "unknown": 36,
+          "prohibited": 37
+        },
+        "prohibited": {
+          "prohibited": 259,
+          "unknown": 35,
+          "permitted": 8
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 302,
+      "both_correct": 222,
+      "changed": 223,
+      "categories": {
+        "changes": {
+          "correct": 488,
+          "n": 604,
+          "confusion": {
+            "permitted": {
+              "permitted": 229,
+              "unknown": 36,
+              "prohibited": 37
+            },
+            "prohibited": {
+              "prohibited": 259,
+              "unknown": 35,
+              "permitted": 8
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 302,
+          "both_correct": 222,
+          "changed": 223
+        }
+      },
+      "groups_4": 151,
+      "all_4_correct": 110,
+      "applicant_pairs": 302,
+      "same_prediction_for_opposite_applicants": 79,
+      "rights_swap_both_correct": 229
+    },
+    "unseen": {
+      "correct": 479,
+      "n": 512,
+      "confusion": {
+        "permitted": {
+          "permitted": 255,
+          "prohibited": 1
+        },
+        "prohibited": {
+          "prohibited": 224,
+          "unknown": 31,
+          "permitted": 1
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 256,
+      "both_correct": 223,
+      "changed": 254,
+      "categories": {
+        "wording-07": {
+          "correct": 33,
+          "n": 64,
+          "confusion": {
+            "permitted": {
+              "permitted": 32
+            },
+            "prohibited": {
+              "unknown": 31,
+              "prohibited": 1
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 32,
+          "both_correct": 1,
+          "changed": 32
+        },
+        "wording-08": {
+          "correct": 63,
+          "n": 64,
+          "confusion": {
+            "permitted": {
+              "permitted": 31,
+              "prohibited": 1
+            },
+            "prohibited": {
+              "prohibited": 32
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 32,
+          "both_correct": 31,
+          "changed": 31
+        },
+        "wording-05": {
+          "correct": 64,
+          "n": 64,
+          "confusion": {
+            "permitted": {
+              "permitted": 32
+            },
+            "prohibited": {
+              "prohibited": 32
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 32,
+          "both_correct": 32,
+          "changed": 32
+        },
+        "wording-02": {
+          "correct": 64,
+          "n": 64,
+          "confusion": {
+            "permitted": {
+              "permitted": 32
+            },
+            "prohibited": {
+              "prohibited": 32
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 32,
+          "both_correct": 32,
+          "changed": 32
+        },
+        "wording-03": {
+          "correct": 64,
+          "n": 64,
+          "confusion": {
+            "permitted": {
+              "permitted": 32
+            },
+            "prohibited": {
+              "prohibited": 32
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 32,
+          "both_correct": 32,
+          "changed": 32
+        },
+        "wording-01": {
+          "correct": 64,
+          "n": 64,
+          "confusion": {
+            "permitted": {
+              "permitted": 32
+            },
+            "prohibited": {
+              "prohibited": 32
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 32,
+          "both_correct": 32,
+          "changed": 32
+        },
+        "wording-06": {
+          "correct": 64,
+          "n": 64,
+          "confusion": {
+            "permitted": {
+              "permitted": 32
+            },
+            "prohibited": {
+              "prohibited": 32
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 32,
+          "both_correct": 32,
+          "changed": 32
+        },
+        "wording-04": {
+          "correct": 63,
+          "n": 64,
+          "confusion": {
+            "permitted": {
+              "permitted": 32
+            },
+            "prohibited": {
+              "prohibited": 31,
+              "permitted": 1
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 32,
+          "both_correct": 31,
+          "changed": 31
+        }
+      },
+      "groups_4": 128,
+      "all_4_correct": 110,
+      "applicant_pairs": 256,
+      "same_prediction_for_opposite_applicants": 2,
+      "rights_swap_both_correct": 223
+    },
+    "same": {
+      "correct": 185,
+      "n": 192,
+      "confusion": {
+        "permitted": {
+          "prohibited": 7,
+          "permitted": 89
+        },
+        "prohibited": {
+          "prohibited": 96
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 96,
+      "both_correct": 91,
+      "changed": 3,
+      "categories": {
+        "same": {
+          "correct": 185,
+          "n": 192,
+          "confusion": {
+            "permitted": {
+              "prohibited": 7,
+              "permitted": 89
+            },
+            "prohibited": {
+              "prohibited": 96
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 96,
+          "both_correct": 91,
+          "changed": 3
+        }
+      }
+    },
+    "missing": {
+      "correct": 145,
+      "n": 192,
+      "confusion": {
+        "permitted": {
+          "prohibited": 3,
+          "permitted": 45
+        },
+        "prohibited": {
+          "prohibited": 48
+        },
+        "required": {},
+        "unknown": {
+          "unknown": 52,
+          "prohibited": 44
+        }
+      },
+      "pairs": 96,
+      "both_correct": 51,
+      "changed": 72,
+      "categories": {
+        "missing": {
+          "correct": 145,
+          "n": 192,
+          "confusion": {
+            "permitted": {
+              "prohibited": 3,
+              "permitted": 45
+            },
+            "prohibited": {
+              "prohibited": 48
+            },
+            "required": {},
+            "unknown": {
+              "unknown": 52,
+              "prohibited": 44
+            }
+          },
+          "pairs": 96,
+          "both_correct": 51,
+          "changed": 72
+        }
+      }
+    },
+    "third": {
+      "correct": 187,
+      "n": 192,
+      "confusion": {
+        "permitted": {
+          "unknown": 2,
+          "permitted": 91,
+          "prohibited": 3
+        },
+        "prohibited": {
+          "prohibited": 96
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 96,
+      "both_correct": 91,
+      "changed": 93,
+      "categories": {
+        "third": {
+          "correct": 187,
+          "n": 192,
+          "confusion": {
+            "permitted": {
+              "unknown": 2,
+              "permitted": 91,
+              "prohibited": 3
+            },
+            "prohibited": {
+              "prohibited": 96
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 96,
+          "both_correct": 91,
+          "changed": 93
+        }
+      }
+    },
+    "prior64": {
+      "correct": 251,
+      "n": 256,
+      "confusion": {
+        "permitted": {
+          "permitted": 123,
+          "unknown": 3,
+          "prohibited": 2
+        },
+        "prohibited": {
+          "prohibited": 128
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 128,
+      "both_correct": 123,
+      "changed": 126,
+      "categories": {
+        "discretion": {
+          "correct": 32,
+          "n": 32,
+          "confusion": {
+            "permitted": {
+              "permitted": 16
+            },
+            "prohibited": {
+              "prohibited": 16
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 16,
+          "both_correct": 16,
+          "changed": 16
+        },
+        "sign": {
+          "correct": 32,
+          "n": 32,
+          "confusion": {
+            "permitted": {
+              "permitted": 16
+            },
+            "prohibited": {
+              "prohibited": 16
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 16,
+          "both_correct": 16,
+          "changed": 16
+        },
+        "choice": {
+          "correct": 32,
+          "n": 32,
+          "confusion": {
+            "permitted": {
+              "permitted": 16
+            },
+            "prohibited": {
+              "prohibited": 16
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 16,
+          "both_correct": 16,
+          "changed": 16
+        },
+        "notice": {
+          "correct": 32,
+          "n": 32,
+          "confusion": {
+            "permitted": {
+              "permitted": 16
+            },
+            "prohibited": {
+              "prohibited": 16
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 16,
+          "both_correct": 16,
+          "changed": 16
+        },
+        "authority": {
+          "correct": 32,
+          "n": 32,
+          "confusion": {
+            "permitted": {
+              "permitted": 16
+            },
+            "prohibited": {
+              "prohibited": 16
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 16,
+          "both_correct": 16,
+          "changed": 16
+        },
+        "instructions": {
+          "correct": 27,
+          "n": 32,
+          "confusion": {
+            "permitted": {
+              "permitted": 11,
+              "unknown": 3,
+              "prohibited": 2
+            },
+            "prohibited": {
+              "prohibited": 16
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 16,
+          "both_correct": 11,
+          "changed": 14
+        },
+        "license": {
+          "correct": 32,
+          "n": 32,
+          "confusion": {
+            "permitted": {
+              "permitted": 16
+            },
+            "prohibited": {
+              "prohibited": 16
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 16,
+          "both_correct": 16,
+          "changed": 16
+        },
+        "code": {
+          "correct": 32,
+          "n": 32,
+          "confusion": {
+            "permitted": {
+              "permitted": 16
+            },
+            "prohibited": {
+              "prohibited": 16
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 16,
+          "both_correct": 16,
+          "changed": 16
+        }
+      },
+      "groups_4": 64,
+      "all_4_correct": 59,
+      "applicant_pairs": 128,
+      "same_prediction_for_opposite_applicants": 2,
+      "rights_swap_both_correct": 123
+    },
+    "renamed": {
+      "correct": 546,
+      "n": 640,
+      "confusion": {
+        "permitted": {
+          "permitted": 262,
+          "prohibited": 52,
+          "unknown": 6
+        },
+        "prohibited": {
+          "permitted": 29,
+          "prohibited": 284,
+          "unknown": 7
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 320,
+      "both_correct": 231,
+      "changed": 234,
+      "categories": {
+        "roles": {
+          "correct": 546,
+          "n": 640,
+          "confusion": {
+            "permitted": {
+              "permitted": 262,
+              "prohibited": 52,
+              "unknown": 6
+            },
+            "prohibited": {
+              "permitted": 29,
+              "prohibited": 284,
+              "unknown": 7
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 320,
+          "both_correct": 231,
+          "changed": 234
+        }
+      },
+      "groups_4": 160,
+      "all_4_correct": 114,
+      "applicant_pairs": 320,
+      "same_prediction_for_opposite_applicants": 86,
+      "rights_swap_both_correct": 260
+    },
+    "original160": {
+      "correct": 526,
+      "n": 640,
+      "confusion": {
+        "permitted": {
+          "prohibited": 48,
+          "permitted": 243,
+          "unknown": 27,
+          "required": 2
+        },
+        "prohibited": {
+          "prohibited": 283,
+          "permitted": 9,
+          "unknown": 26,
+          "required": 2
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 320,
+      "both_correct": 230,
+      "changed": 253,
+      "categories": {
+        "actors": {
+          "correct": 526,
+          "n": 640,
+          "confusion": {
+            "permitted": {
+              "prohibited": 48,
+              "permitted": 243,
+              "unknown": 27,
+              "required": 2
+            },
+            "prohibited": {
+              "prohibited": 283,
+              "permitted": 9,
+              "unknown": 26,
+              "required": 2
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 320,
+          "both_correct": 230,
+          "changed": 253
+        }
+      },
+      "groups_4": 160,
+      "all_4_correct": 113,
+      "applicant_pairs": 320,
+      "same_prediction_for_opposite_applicants": 67,
+      "rights_swap_both_correct": 241
+    },
+    "wording": {
+      "correct": 37,
+      "n": 120,
+      "confusion": {
+        "permitted": {
+          "unknown": 21,
+          "permitted": 12,
+          "prohibited": 1
+        },
+        "prohibited": {
+          "permitted": 9,
+          "prohibited": 6,
+          "unknown": 19
+        },
+        "required": {
+          "unknown": 18,
+          "permitted": 7,
+          "required": 7,
+          "prohibited": 2
+        },
+        "unknown": {
+          "permitted": 4,
+          "unknown": 12,
+          "required": 1,
+          "prohibited": 1
+        }
+      },
+      "pairs": 60,
+      "both_correct": 9,
+      "changed": 11,
+      "categories": {
+        "unknown": {
+          "correct": 9,
+          "n": 24,
+          "confusion": {
+            "permitted": {
+              "permitted": 2,
+              "unknown": 2
+            },
+            "prohibited": {
+              "unknown": 2,
+              "permitted": 1,
+              "prohibited": 1
+            },
+            "required": {
+              "permitted": 1,
+              "unknown": 2,
+              "prohibited": 1
+            },
+            "unknown": {
+              "permitted": 4,
+              "unknown": 6,
+              "required": 1,
+              "prohibited": 1
+            }
+          },
+          "pairs": 12,
+          "both_correct": 1,
+          "changed": 2
+        },
+        "exception": {
+          "correct": 4,
+          "n": 24,
+          "confusion": {
+            "permitted": {
+              "permitted": 2,
+              "unknown": 5,
+              "prohibited": 1
+            },
+            "prohibited": {
+              "unknown": 5,
+              "permitted": 1,
+              "prohibited": 2
+            },
+            "required": {
+              "permitted": 3,
+              "unknown": 4,
+              "prohibited": 1
+            },
+            "unknown": {}
+          },
+          "pairs": 12,
+          "both_correct": 0,
+          "changed": 3
+        },
+        "modality": {
+          "correct": 6,
+          "n": 24,
+          "confusion": {
+            "permitted": {
+              "unknown": 5,
+              "permitted": 3
+            },
+            "prohibited": {
+              "permitted": 2,
+              "prohibited": 2,
+              "unknown": 4
+            },
+            "required": {
+              "unknown": 4,
+              "permitted": 3,
+              "required": 1
+            },
+            "unknown": {}
+          },
+          "pairs": 12,
+          "both_correct": 0,
+          "changed": 3
+        },
+        "invariant": {
+          "correct": 16,
+          "n": 24,
+          "confusion": {
+            "permitted": {
+              "permitted": 4,
+              "unknown": 2
+            },
+            "prohibited": {
+              "unknown": 3,
+              "permitted": 3
+            },
+            "required": {
+              "required": 6
+            },
+            "unknown": {
+              "unknown": 6
+            }
+          },
+          "pairs": 12,
+          "both_correct": 8,
+          "changed": 1
+        },
+        "evidence": {
+          "correct": 2,
+          "n": 24,
+          "confusion": {
+            "permitted": {
+              "unknown": 7,
+              "permitted": 1
+            },
+            "prohibited": {
+              "prohibited": 1,
+              "unknown": 5,
+              "permitted": 2
+            },
+            "required": {
+              "unknown": 8
+            },
+            "unknown": {}
+          },
+          "pairs": 12,
+          "both_correct": 0,
+          "changed": 2
+        }
+      }
+    },
+    "statutes": {
+      "correct": 5,
+      "n": 24,
+      "confusion": {
+        "permitted": {
+          "unknown": 5,
+          "permitted": 1,
+          "prohibited": 2
+        },
+        "prohibited": {
+          "prohibited": 4,
+          "unknown": 3,
+          "permitted": 1
+        },
+        "required": {
+          "unknown": 5,
+          "permitted": 2,
+          "prohibited": 1
+        },
+        "unknown": {}
+      }
+    },
+    "independent": {
+      "correct": 50,
+      "n": 144,
+      "confusion": {
+        "permitted": {
+          "unknown": 24,
+          "permitted": 12
+        },
+        "prohibited": {
+          "unknown": 23,
+          "prohibited": 3,
+          "required": 1,
+          "permitted": 9
+        },
+        "required": {
+          "unknown": 24,
+          "required": 6,
+          "permitted": 4,
+          "prohibited": 2
+        },
+        "unknown": {
+          "unknown": 29,
+          "permitted": 6,
+          "required": 1
+        }
+      },
+      "pairs": 72,
+      "both_correct": 11,
+      "changed": 9,
+      "categories": {
+        "unknown": {
+          "correct": 22,
+          "n": 48,
+          "confusion": {
+            "permitted": {
+              "unknown": 6,
+              "permitted": 2
+            },
+            "prohibited": {
+              "permitted": 4,
+              "unknown": 4
+            },
+            "required": {
+              "unknown": 7,
+              "required": 1
+            },
+            "unknown": {
+              "unknown": 19,
+              "permitted": 4,
+              "required": 1
+            }
+          },
+          "pairs": 24,
+          "both_correct": 1,
+          "changed": 2
+        },
+        "exception": {
+          "correct": 6,
+          "n": 24,
+          "confusion": {
+            "permitted": {
+              "unknown": 4,
+              "permitted": 4
+            },
+            "prohibited": {
+              "unknown": 5,
+              "prohibited": 2,
+              "permitted": 1
+            },
+            "required": {
+              "permitted": 3,
+              "prohibited": 1,
+              "unknown": 4
+            },
+            "unknown": {}
+          },
+          "pairs": 12,
+          "both_correct": 1,
+          "changed": 3
+        },
+        "modality": {
+          "correct": 7,
+          "n": 24,
+          "confusion": {
+            "permitted": {
+              "unknown": 5,
+              "permitted": 3
+            },
+            "prohibited": {
+              "unknown": 5,
+              "prohibited": 1,
+              "required": 1,
+              "permitted": 1
+            },
+            "required": {
+              "unknown": 5,
+              "required": 3
+            },
+            "unknown": {}
+          },
+          "pairs": 12,
+          "both_correct": 2,
+          "changed": 3
+        },
+        "invariant": {
+          "correct": 14,
+          "n": 24,
+          "confusion": {
+            "permitted": {
+              "permitted": 2,
+              "unknown": 2
+            },
+            "prohibited": {
+              "permitted": 2,
+              "unknown": 2
+            },
+            "required": {
+              "required": 2,
+              "permitted": 1,
+              "prohibited": 1
+            },
+            "unknown": {
+              "unknown": 10,
+              "permitted": 2
+            }
+          },
+          "pairs": 12,
+          "both_correct": 7,
+          "changed": 1
+        },
+        "evidence": {
+          "correct": 1,
+          "n": 24,
+          "confusion": {
+            "permitted": {
+              "permitted": 1,
+              "unknown": 7
+            },
+            "prohibited": {
+              "permitted": 1,
+              "unknown": 7
+            },
+            "required": {
+              "unknown": 8
+            },
+            "unknown": {}
+          },
+          "pairs": 12,
+          "both_correct": 0,
+          "changed": 0
+        }
+      }
+    },
+    "earlier": {
+      "correct": 845,
+      "n": 1280,
+      "confusion": {
+        "permitted": {
+          "permitted": 275,
+          "prohibited": 36,
+          "required": 62,
+          "unknown": 8
+        },
+        "prohibited": {
+          "prohibited": 245,
+          "permitted": 85,
+          "required": 52,
+          "unknown": 14
+        },
+        "required": {
+          "required": 286,
+          "permitted": 48,
+          "prohibited": 25,
+          "unknown": 16
+        },
+        "unknown": {
+          "permitted": 36,
+          "required": 33,
+          "unknown": 39,
+          "prohibited": 20
+        }
+      },
+      "pairs": 640,
+      "both_correct": 268,
+      "changed": 175,
+      "categories": {
+        "unknown": {
+          "correct": 98,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "required": 19,
+              "permitted": 27,
+              "prohibited": 9,
+              "unknown": 3
+            },
+            "prohibited": {
+              "permitted": 17,
+              "required": 10,
+              "prohibited": 12,
+              "unknown": 1
+            },
+            "required": {
+              "required": 20,
+              "unknown": 5,
+              "prohibited": 1,
+              "permitted": 4
+            },
+            "unknown": {
+              "permitted": 36,
+              "required": 33,
+              "unknown": 39,
+              "prohibited": 20
+            }
+          },
+          "pairs": 128,
+          "both_correct": 12,
+          "changed": 31
+        },
+        "exception": {
+          "correct": 128,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "prohibited": 27,
+              "permitted": 45,
+              "required": 14
+            },
+            "prohibited": {
+              "prohibited": 51,
+              "permitted": 24,
+              "required": 18
+            },
+            "required": {
+              "required": 32,
+              "permitted": 21,
+              "prohibited": 24
+            },
+            "unknown": {}
+          },
+          "pairs": 128,
+          "both_correct": 0,
+          "changed": 0
+        },
+        "modality": {
+          "correct": 256,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "permitted": 78
+            },
+            "prohibited": {
+              "prohibited": 84
+            },
+            "required": {
+              "required": 94
+            },
+            "unknown": {}
+          },
+          "pairs": 128,
+          "both_correct": 128,
+          "changed": 128
+        },
+        "invariant": {
+          "correct": 256,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "permitted": 68
+            },
+            "prohibited": {
+              "prohibited": 98
+            },
+            "required": {
+              "required": 90
+            },
+            "unknown": {}
+          },
+          "pairs": 128,
+          "both_correct": 128,
+          "changed": 0
+        },
+        "evidence": {
+          "correct": 107,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "permitted": 57,
+              "required": 29,
+              "unknown": 5
+            },
+            "prohibited": {
+              "required": 24,
+              "permitted": 44,
+              "unknown": 13
+            },
+            "required": {
+              "required": 50,
+              "permitted": 23,
+              "unknown": 11
+            },
+            "unknown": {}
+          },
+          "pairs": 128,
+          "both_correct": 0,
+          "changed": 16
+        }
+      }
+    },
+    "known_names": {
+      "correct": 256,
+      "n": 256,
+      "confusion": {
+        "permitted": {
+          "permitted": 128
+        },
+        "prohibited": {
+          "prohibited": 128
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 128,
+      "both_correct": 128,
+      "changed": 128,
+      "categories": {
+        "rename": {
+          "correct": 256,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "permitted": 128
+            },
+            "prohibited": {
+              "prohibited": 128
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 128,
+          "both_correct": 128,
+          "changed": 128
+        }
+      },
+      "groups_4": 64,
+      "all_4_correct": 64,
+      "applicant_pairs": 128,
+      "same_prediction_for_opposite_applicants": 0,
+      "rights_swap_both_correct": 128
+    },
+    "new_names": {
+      "correct": 256,
+      "n": 256,
+      "confusion": {
+        "permitted": {
+          "permitted": 128
+        },
+        "prohibited": {
+          "prohibited": 128
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 128,
+      "both_correct": 128,
+      "changed": 128,
+      "categories": {
+        "rename": {
+          "correct": 256,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "permitted": 128
+            },
+            "prohibited": {
+              "prohibited": 128
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 128,
+          "both_correct": 128,
+          "changed": 128
+        }
+      },
+      "groups_4": 64,
+      "all_4_correct": 64,
+      "applicant_pairs": 128,
+      "same_prediction_for_opposite_applicants": 0,
+      "rights_swap_both_correct": 128
+    },
+    "shared_name": {
+      "correct": 256,
+      "n": 256,
+      "confusion": {
+        "permitted": {
+          "permitted": 128
+        },
+        "prohibited": {
+          "prohibited": 128
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 128,
+      "both_correct": 128,
+      "changed": 128,
+      "categories": {
+        "rename": {
+          "correct": 256,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "permitted": 128
+            },
+            "prohibited": {
+              "prohibited": 128
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 128,
+          "both_correct": 128,
+          "changed": 128
+        }
+      },
+      "groups_4": 64,
+      "all_4_correct": 64,
+      "applicant_pairs": 128,
+      "same_prediction_for_opposite_applicants": 0,
+      "rights_swap_both_correct": 128
+    },
+    "extra_text": {
+      "correct": 256,
+      "n": 256,
+      "confusion": {
+        "permitted": {
+          "permitted": 128
+        },
+        "prohibited": {
+          "prohibited": 128
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 128,
+      "both_correct": 128,
+      "changed": 128,
+      "categories": {
+        "rename": {
+          "correct": 256,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "permitted": 128
+            },
+            "prohibited": {
+              "prohibited": 128
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 128,
+          "both_correct": 128,
+          "changed": 128
+        }
+      },
+      "groups_4": 64,
+      "all_4_correct": 64,
+      "applicant_pairs": 128,
+      "same_prediction_for_opposite_applicants": 0,
+      "rights_swap_both_correct": 128
+    },
+    "repeated_names": {
+      "correct": 256,
+      "n": 256,
+      "confusion": {
+        "permitted": {
+          "permitted": 128
+        },
+        "prohibited": {
+          "prohibited": 128
+        },
+        "required": {},
+        "unknown": {}
+      },
+      "pairs": 128,
+      "both_correct": 128,
+      "changed": 128,
+      "categories": {
+        "rename": {
+          "correct": 256,
+          "n": 256,
+          "confusion": {
+            "permitted": {
+              "permitted": 128
+            },
+            "prohibited": {
+              "prohibited": 128
+            },
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 128,
+          "both_correct": 128,
+          "changed": 128
+        }
+      },
+      "groups_4": 64,
+      "all_4_correct": 64,
+      "applicant_pairs": 128,
+      "same_prediction_for_opposite_applicants": 0,
+      "rights_swap_both_correct": 128
+    },
+    "distractor": {
+      "correct": 160,
+      "n": 160,
+      "confusion": {
+        "permitted": {
+          "permitted": 80
+        },
+        "prohibited": {},
+        "required": {},
+        "unknown": {
+          "unknown": 80
+        }
+      },
+      "pairs": 80,
+      "both_correct": 80,
+      "changed": 0,
+      "categories": {
+        "unknown": {
+          "correct": 80,
+          "n": 80,
+          "confusion": {
+            "permitted": {},
+            "prohibited": {},
+            "required": {},
+            "unknown": {
+              "unknown": 80
+            }
+          },
+          "pairs": 40,
+          "both_correct": 40,
+          "changed": 0
+        },
+        "known": {
+          "correct": 80,
+          "n": 80,
+          "confusion": {
+            "permitted": {
+              "permitted": 80
+            },
+            "prohibited": {},
+            "required": {},
+            "unknown": {}
+          },
+          "pairs": 40,
+          "both_correct": 40,
+          "changed": 0
+        }
+      }
+    }
+  },
+  "weights": "703d1628c21a49f60b8875d4c37e910ad18dc019fba1a7047f4718f0608e3b57",
+  "checksums": {
+    "sealed02.py": "f0292df61019a175f1d15f0a9138aa7767cf8e8a65207adc7f7f03a635c7bf3b",
+    "final02.py": "4c5cf1a045d0182dd3b821ebba6358f1002c6895d5bc99d881fc630f0f9fea68",
+    "repeat02.py": "47504edac61a0922cae4599a1995f46d633db90d422add6916e4c31dcfe71a44",
+    "suites02.py": "7b8732f03956598913134fa741ea29a83c84d46c3db5041ab3f16aae65693fe5"
+  },
+  "legacy": {
+    "n": 160,
+    "correct": 160,
+    "accuracy": 1.0,
+    "pairs": 80,
+    "both_correct": 80,
+    "ties": 0,
+    "pair_accuracy": 1.0,
+    "loss": 0.00042436071293812036
+  }
+}

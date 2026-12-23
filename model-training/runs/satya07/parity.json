@@ -1,0 +1,35 @@
+{
+  "single": 846,
+  "exam": 219,
+  "mismatches": 0,
+  "tests": [
+    {
+      "width": 2,
+      "calls": 846,
+      "mismatch": 0
+    },
+    {
+      "width": 7,
+      "calls": 846,
+      "mismatch": 0
+    },
+    {
+      "width": 32,
+      "calls": 846,
+      "mismatch": 0
+    },
+    {
+      "width": 128,
+      "calls": 846,
+      "mismatch": 0
+    },
+    {
+      "width": 858,
+      "calls": 858,
+      "mismatch": 0
+    }
+  ],
+  "checks": 4242,
+  "boundary": 4,
+  "sha": "0488906a301519753000fb4341f172c007a744c8534750100a14f7aa1b445301"
+}

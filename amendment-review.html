@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amendment Review · Satya</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="satya-mark.png" type="image/png">
+<script src="amendment-review.js" defer></script>
+<style>
+.review-layout{max-width:1120px}
+.review-layout h1{margin-bottom:12px}
+.review-layout section{margin-block:28px}
+.review-layout ol{padding-left:1.4em}
+.review-layout summary{cursor:pointer;margin-top:12px}
+.review-layout form,.review-layout details,.review-layout .versions>div{padding:18px;border:1px solid var(--line);border-radius:8px}
+.review-layout textarea{display:block;width:100%;min-height:130px;margin-block:10px;font-family:monospace}
+.review-layout .actions{display:flex;gap:8px;flex-wrap:wrap;margin-block:12px}
+.review-layout .versions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.review-layout article{border-top:1px solid var(--line);padding-block:10px;overflow-wrap:anywhere}
+.review-layout article:first-child{margin-top:8px}
+.review-layout [role=status]{font-weight:650}
+@media(max-width:640px){.review-layout .versions{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#review-main">Skip to content</a>
+<header class="top"><div class="topin">
+<a class="brand" href="./" aria-label="Satya home"><span class="mark" aria-hidden="true"></span><b>Satya</b></a>
+<nav aria-label="Main navigation"><a href="workbench.html#rules">Rulebook</a><a href="product-requirements.html">Guide</a></nav>
+<span class="mode">Interactive demo</span>
+</div></header>
+<main class="review-layout" id="review-main">
+<h1>Review an amendment before it takes effect</h1>
+<p class="lede">Replay a draft against the current rulebook. See what changes and which references break.</p>
+<section aria-labelledby="draft-title">
+<h2 id="draft-title">Draft amendment</h2>
+<p>The sample moves the inspection-record rule from §2 to §4. Compare the original draft with a revision that updates both dependent clauses.</p>
+<div class="actions">
+<button class="secondary" type="button" id="original">Load original draft</button>
+<button class="secondary" type="button" id="revised">Load revised draft</button>
+</div>
+<form>
+<label for="draft">Amendment JSON</label>
+<p class="muted" id="draft-help">Use renumber, replace or remove. Write section references as [§2] and use exact text for a replacement.</p>
+<textarea id="draft" aria-describedby="draft-help" spellcheck="false" required></textarea>
+<div class="actions">
+<button class="primary" type="submit">Run checks</button>
+<button class="secondary" type="button" id="export" disabled>Export review JSON</button>
+</div>
+</form>
+</section>
+<section aria-labelledby="findings-title">
+<h2 id="findings-title">Check results</h2>
+<p id="check-status" role="status"></p>
+<div id="findings"></div>
+<p class="muted">This browser checker verifies the listed edits and explicit section references. Policy intent, legal interpretation, authority, effective dates and transition rules require a separate review.</p>
+</section>
+<section aria-labelledby="versions-title">
+<h2 id="versions-title">Before and after</h2>
+<div class="versions">
+<div><h3>Current demo rules <span class="code">DEMO-RULESET@1</span></h3><div id="baseline"></div></div>
+<div><h3>Proposed text</h3><div id="proposed"></div></div>
+</div>
+</section>
+<p>Inspired by <a class="text-link" href="https://lexifina.com/blog/logical-errors-in-us-law">Lexifina's public bill review</a>. This demo uses fictional Satya clauses and a deterministic browser checker.</p>
+</main>
+</body>
+</html>

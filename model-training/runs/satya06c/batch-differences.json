@@ -1,0 +1,47 @@
+[
+  {
+    "id": "relative6-05",
+    "question": "What does the sentence establish about an employee who wants to keep the insurance giving the employing office written notice on the prescribed form?",
+    "label": "unknown",
+    "changes": {
+      "v3": [
+        "required",
+        "unknown"
+      ],
+      "v4": [
+        "required",
+        "unknown"
+      ],
+      "v5": [
+        "required",
+        "prohibited"
+      ],
+      "b": [
+        "required",
+        "prohibited"
+      ],
+      "six": [
+        "required",
+        "prohibited"
+      ],
+      "mid": [
+        "required",
+        "prohibited"
+      ],
+      "new": [
+        "required",
+        "prohibited"
+      ],
+      "refs": [
+        [],
+        [
+          1
+        ]
+      ],
+      "reason": [
+        "prior_single_or_no_predicate",
+        "language"
+      ]
+    }
+  }
+]

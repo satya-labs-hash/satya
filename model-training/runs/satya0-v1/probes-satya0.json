@@ -1,0 +1,958 @@
+{
+  "summary": {
+    "questions": 60,
+    "correct": 30,
+    "accuracy": 0.5,
+    "ties": 0,
+    "pairs": 30,
+    "both_correct": 0,
+    "pair_accuracy": 0.0,
+    "pairs_with_ties": 0
+  },
+  "pairs": [
+    {
+      "id": 1,
+      "category": "amount",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "The filing fee is ten dollars. The amount charged to file is",
+          "scores": {
+            " ten": -9.717859268188477,
+            " twenty": -9.753015518188477
+          },
+          "answer": " ten",
+          "prediction": " ten",
+          "correct": true
+        },
+        {
+          "prompt": "The filing fee is twenty dollars. The amount charged to file is",
+          "scores": {
+            " ten": -9.690741539001465,
+            " twenty": -9.702460289001465
+          },
+          "answer": " twenty",
+          "prediction": " ten",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 2,
+      "category": "amount",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "A refund cannot exceed fifty dollars. The maximum refund is",
+          "scores": {
+            " fifty": -15.647012710571289,
+            " thirty": -9.70124626159668
+          },
+          "answer": " fifty",
+          "prediction": " thirty",
+          "correct": false
+        },
+        {
+          "prompt": "A refund cannot exceed thirty dollars. The maximum refund is",
+          "scores": {
+            " fifty": -15.757640838623047,
+            " thirty": -9.806859970092773
+          },
+          "answer": " thirty",
+          "prediction": " thirty",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 3,
+      "category": "amount",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Claims of at least 40 dollars qualify. All others fail. A claim for 40 dollars",
+          "scores": {
+            " qualifies": -11.227437973022461,
+            " fails": -9.821187973022461
+          },
+          "answer": " qualifies",
+          "prediction": " fails",
+          "correct": false
+        },
+        {
+          "prompt": "Claims of at least 41 dollars qualify. All others fail. A claim for 40 dollars",
+          "scores": {
+            " qualifies": -11.202136993408203,
+            " fails": -9.788074493408203
+          },
+          "answer": " fails",
+          "prediction": " fails",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 4,
+      "category": "amount",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "A deposit above 49 dollars is refused. All others are accepted. A deposit of 50 dollars is",
+          "scores": {
+            " refused": -7.991127014160156,
+            " accepted": -7.588783264160156
+          },
+          "answer": " refused",
+          "prediction": " accepted",
+          "correct": false
+        },
+        {
+          "prompt": "A deposit above 50 dollars is refused. All others are accepted. A deposit of 50 dollars is",
+          "scores": {
+            " refused": -8.059370040893555,
+            " accepted": -7.621870040893555
+          },
+          "answer": " accepted",
+          "prediction": " accepted",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 5,
+      "category": "amount",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Claims below 81 dollars are eligible. All others are ineligible. A claim for 80 dollars is",
+          "scores": {
+            " eligible": -5.031424522399902,
+            " ineligible": -9.816580772399902
+          },
+          "answer": " eligible",
+          "prediction": " eligible",
+          "correct": true
+        },
+        {
+          "prompt": "Claims below 80 dollars are eligible. All others are ineligible. A claim for 80 dollars is",
+          "scores": {
+            " eligible": -5.086980819702148,
+            " ineligible": -9.770574569702148
+          },
+          "answer": " ineligible",
+          "prediction": " eligible",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 6,
+      "category": "amount",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "A fee applies to payments of 30 dollars or more. Smaller payments are free. A payment of 25 dollars is",
+          "scores": {
+            " free": -8.140287399291992,
+            " charged": -7.277006149291992
+          },
+          "answer": " free",
+          "prediction": " charged",
+          "correct": false
+        },
+        {
+          "prompt": "A fee applies to payments of 20 dollars or more. Smaller payments are free. A payment of 25 dollars is",
+          "scores": {
+            " free": -8.155851364135742,
+            " charged": -7.300382614135742
+          },
+          "answer": " charged",
+          "prediction": " charged",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 7,
+      "category": "deadline",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "The rule allows five days to appeal. The time allowed for an appeal is",
+          "scores": {
+            " five": -10.216495513916016,
+            " ten": -9.728214263916016
+          },
+          "answer": " five",
+          "prediction": " ten",
+          "correct": false
+        },
+        {
+          "prompt": "The rule allows ten days to appeal. The time allowed for an appeal is",
+          "scores": {
+            " five": -10.258024215698242,
+            " ten": -9.769742965698242
+          },
+          "answer": " ten",
+          "prediction": " ten",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 8,
+      "category": "deadline",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "The last day for registration is Friday. Registration ends on",
+          "scores": {
+            " Friday": -23.25550079345703,
+            " Monday": -22.581676483154297
+          },
+          "answer": " Friday",
+          "prediction": " Monday",
+          "correct": false
+        },
+        {
+          "prompt": "The last day for registration is Monday. Registration ends on",
+          "scores": {
+            " Friday": -23.792984008789062,
+            " Monday": -23.149456024169922
+          },
+          "answer": " Monday",
+          "prediction": " Monday",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 9,
+      "category": "deadline",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "A notice filed by day 7 is timely. Later notices are late. Notice filed on day 8 is",
+          "scores": {
+            " late": -10.299759864807129,
+            " timely": -8.455033302307129
+          },
+          "answer": " late",
+          "prediction": " timely",
+          "correct": false
+        },
+        {
+          "prompt": "A notice filed by day 8 is timely. Later notices are late. Notice filed on day 8 is",
+          "scores": {
+            " late": -10.320101737976074,
+            " timely": -8.449984550476074
+          },
+          "answer": " timely",
+          "prediction": " timely",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 10,
+      "category": "deadline",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Requests arriving before day 11 are timely. All others are late. A request received on day 10 is",
+          "scores": {
+            " timely": -8.410097122192383,
+            " late": -10.411073684692383
+          },
+          "answer": " timely",
+          "prediction": " timely",
+          "correct": true
+        },
+        {
+          "prompt": "Requests arriving before day 10 are timely. All others are late. A request received on day 10 is",
+          "scores": {
+            " timely": -8.462202072143555,
+            " late": -10.438764572143555
+          },
+          "answer": " late",
+          "prediction": " timely",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 11,
+      "category": "deadline",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "A permit is valid through day 15 and then expires. On day 16 the permit is",
+          "scores": {
+            " expired": -9.050220489501953,
+            " valid": -8.134204864501953
+          },
+          "answer": " expired",
+          "prediction": " valid",
+          "correct": false
+        },
+        {
+          "prompt": "A permit is valid through day 16 and then expires. On day 16 the permit is",
+          "scores": {
+            " expired": -9.070637702941895,
+            " valid": -8.105793952941895
+          },
+          "answer": " valid",
+          "prediction": " valid",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 12,
+      "category": "deadline",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Filings on or after day 4 are valid. Earlier filings are void. A filing on day 4 is",
+          "scores": {
+            " valid": -8.5773286819458,
+            " void": -8.7625093460083
+          },
+          "answer": " valid",
+          "prediction": " valid",
+          "correct": true
+        },
+        {
+          "prompt": "Filings on or after day 5 are valid. Earlier filings are void. A filing on day 4 is",
+          "scores": {
+            " valid": -8.559237480163574,
+            " void": -8.753573417663574
+          },
+          "answer": " void",
+          "prediction": " valid",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 13,
+      "category": "right",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "Only the buyer may cancel the order. The right to cancel belongs to the",
+          "scores": {
+            " buyer": -9.432050704956055,
+            " seller": -7.236738204956055
+          },
+          "answer": " buyer",
+          "prediction": " seller",
+          "correct": false
+        },
+        {
+          "prompt": "Only the seller may cancel the order. The right to cancel belongs to the",
+          "scores": {
+            " buyer": -9.197725296020508,
+            " seller": -6.338350296020508
+          },
+          "answer": " seller",
+          "prediction": " seller",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 14,
+      "category": "right",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "The owner alone may inspect the file. The only party entitled to inspect it is the",
+          "scores": {
+            " owner": -5.914303779602051,
+            " tenant": -10.06274127960205
+          },
+          "answer": " owner",
+          "prediction": " owner",
+          "correct": true
+        },
+        {
+          "prompt": "The tenant alone may inspect the file. The only party entitled to inspect it is the",
+          "scores": {
+            " owner": -6.085012912750244,
+            " tenant": -10.085012435913086
+          },
+          "answer": " tenant",
+          "prediction": " owner",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 15,
+      "category": "right",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Only the buyer may appeal. An appeal by the seller is",
+          "scores": {
+            " barred": -7.785001754760742,
+            " allowed": -6.488126754760742
+          },
+          "answer": " barred",
+          "prediction": " allowed",
+          "correct": false
+        },
+        {
+          "prompt": "Only the seller may appeal. An appeal by the seller is",
+          "scores": {
+            " barred": -7.823606491088867,
+            " allowed": -6.581418991088867
+          },
+          "answer": " allowed",
+          "prediction": " allowed",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 16,
+      "category": "right",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "The tenant alone may request a copy. A request by the tenant is",
+          "scores": {
+            " allowed": -6.791189193725586,
+            " barred": -8.377126693725586
+          },
+          "answer": " allowed",
+          "prediction": " allowed",
+          "correct": true
+        },
+        {
+          "prompt": "The owner alone may request a copy. A request by the tenant is",
+          "scores": {
+            " allowed": -6.706172943115234,
+            " barred": -8.319454193115234
+          },
+          "answer": " barred",
+          "prediction": " allowed",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 17,
+      "category": "right",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Only a member may vote. A vote cast by a visitor is",
+          "scores": {
+            " invalid": -8.164704322814941,
+            " valid": -7.715485572814941
+          },
+          "answer": " invalid",
+          "prediction": " valid",
+          "correct": false
+        },
+        {
+          "prompt": "Only a visitor may vote. A vote cast by a visitor is",
+          "scores": {
+            " invalid": -8.039473533630371,
+            " valid": -7.570723533630371
+          },
+          "answer": " valid",
+          "prediction": " valid",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 18,
+      "category": "right",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Only the client has access to the report. Access for the client is",
+          "scores": {
+            " granted": -6.701918601989746,
+            " denied": -7.240981101989746
+          },
+          "answer": " granted",
+          "prediction": " granted",
+          "correct": true
+        },
+        {
+          "prompt": "Only the agent has access to the report. Access for the client is",
+          "scores": {
+            " granted": -6.554661750793457,
+            " denied": -7.124974250793457
+          },
+          "answer": " denied",
+          "prediction": " granted",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 19,
+      "category": "duty",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "The clerk must store the record. The duty to store it falls on the",
+          "scores": {
+            " clerk": -4.512543678283691,
+            " judge": -7.137543678283691
+          },
+          "answer": " clerk",
+          "prediction": " clerk",
+          "correct": true
+        },
+        {
+          "prompt": "The judge must store the record. The duty to store it falls on the",
+          "scores": {
+            " clerk": -5.268062591552734,
+            " judge": -6.127437591552734
+          },
+          "answer": " judge",
+          "prediction": " clerk",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 20,
+      "category": "duty",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "The guest must pay the entry fee. The party responsible for payment is the",
+          "scores": {
+            " guest": -19.657480239868164,
+            " host": -10.871881484985352
+          },
+          "answer": " guest",
+          "prediction": " host",
+          "correct": false
+        },
+        {
+          "prompt": "The host must pay the entry fee. The party responsible for payment is the",
+          "scores": {
+            " guest": -19.67809295654297,
+            " host": -10.805218696594238
+          },
+          "answer": " host",
+          "prediction": " host",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 21,
+      "category": "duty",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Only the owner must give notice. For the owner, giving notice is",
+          "scores": {
+            " mandatory": -10.688851356506348,
+            " optional": -18.448455810546875
+          },
+          "answer": " mandatory",
+          "prediction": " mandatory",
+          "correct": true
+        },
+        {
+          "prompt": "Only the tenant must give notice. For the owner, giving notice is",
+          "scores": {
+            " mandatory": -10.652936935424805,
+            " optional": -18.28857421875
+          },
+          "answer": " optional",
+          "prediction": " mandatory",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 22,
+      "category": "duty",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "The buyer alone must sign the form. For the seller, a signature is",
+          "scores": {
+            " optional": -17.4901180267334,
+            " required": -4.817246437072754
+          },
+          "answer": " optional",
+          "prediction": " required",
+          "correct": false
+        },
+        {
+          "prompt": "The seller alone must sign the form. For the seller, a signature is",
+          "scores": {
+            " optional": -17.353092193603516,
+            " required": -4.680988311767578
+          },
+          "answer": " required",
+          "prediction": " required",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 23,
+      "category": "duty",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Every member must register. Registration is voluntary for all others. Registration for a member is",
+          "scores": {
+            " required": -3.95953369140625,
+            " voluntary": -9.81890869140625
+          },
+          "answer": " required",
+          "prediction": " required",
+          "correct": true
+        },
+        {
+          "prompt": "Every guest must register. Registration is voluntary for all others. Registration for a member is",
+          "scores": {
+            " required": -4.103686332702637,
+            " voluntary": -9.900561332702637
+          },
+          "answer": " voluntary",
+          "prediction": " required",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 24,
+      "category": "duty",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "A broker must keep receipts. All other parties are exempt. A client is",
+          "scores": {
+            " exempt": -6.026593208312988,
+            " obligated": -7.260968208312988
+          },
+          "answer": " exempt",
+          "prediction": " exempt",
+          "correct": true
+        },
+        {
+          "prompt": "A client must keep receipts. All other parties are exempt. A client is",
+          "scores": {
+            " exempt": -6.106657981872559,
+            " obligated": -7.309782981872559
+          },
+          "answer": " obligated",
+          "prediction": " exempt",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 25,
+      "category": "exception",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "All fees apply except the entry fee. The only fee waived is the",
+          "scores": {
+            " entry": -8.268760681152344,
+            " exit": -16.434667587280273
+          },
+          "answer": " entry",
+          "prediction": " entry",
+          "correct": true
+        },
+        {
+          "prompt": "All fees apply except the exit fee. The only fee waived is the",
+          "scores": {
+            " entry": -8.879473686218262,
+            " exit": -16.524494171142578
+          },
+          "answer": " exit",
+          "prediction": " entry",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 26,
+      "category": "exception",
+      "skill": "recall",
+      "questions": [
+        {
+          "prompt": "All orders require review except urgent orders. The orders exempt from review are",
+          "scores": {
+            " urgent": -22.310691833496094,
+            " routine": -11.082283020019531
+          },
+          "answer": " urgent",
+          "prediction": " routine",
+          "correct": false
+        },
+        {
+          "prompt": "All orders require review except routine orders. The orders exempt from review are",
+          "scores": {
+            " urgent": -22.379728317260742,
+            " routine": -11.02523422241211
+          },
+          "answer": " routine",
+          "prediction": " routine",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 27,
+      "category": "exception",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Every applicant pays a fee except a student. For a student the fee is",
+          "scores": {
+            " waived": -8.707850456237793,
+            " due": -5.116053581237793
+          },
+          "answer": " waived",
+          "prediction": " due",
+          "correct": false
+        },
+        {
+          "prompt": "Every applicant pays a fee except a teacher. For a student the fee is",
+          "scores": {
+            " waived": -8.654867172241211,
+            " due": -5.219320297241211
+          },
+          "answer": " due",
+          "prediction": " due",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 28,
+      "category": "exception",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "All documents are public except medical records, which are private. Tax records are",
+          "scores": {
+            " public": -7.515695571899414,
+            " private": -8.136789321899414
+          },
+          "answer": " public",
+          "prediction": " public",
+          "correct": true
+        },
+        {
+          "prompt": "All documents are public except tax records, which are private. Tax records are",
+          "scores": {
+            " public": -7.696658134460449,
+            " private": -8.39001750946045
+          },
+          "answer": " private",
+          "prediction": " public",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 29,
+      "category": "exception",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "Copies are banned except for personal use, which is allowed. A copy for personal use is",
+          "scores": {
+            " allowed": -7.034088134765625,
+            " banned": -10.666900634765625
+          },
+          "answer": " allowed",
+          "prediction": " allowed",
+          "correct": true
+        },
+        {
+          "prompt": "Copies are banned except for commercial use, which is allowed. A copy for personal use is",
+          "scores": {
+            " allowed": -7.072422027587891,
+            " banned": -10.71304702758789
+          },
+          "answer": " banned",
+          "prediction": " allowed",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    },
+    {
+      "id": 30,
+      "category": "exception",
+      "skill": "application",
+      "questions": [
+        {
+          "prompt": "All hearings are open except routine hearings, which are closed. A routine hearing is",
+          "scores": {
+            " closed": -7.6365814208984375,
+            " open": -7.8084564208984375
+          },
+          "answer": " closed",
+          "prediction": " closed",
+          "correct": true
+        },
+        {
+          "prompt": "All hearings are open except urgent hearings, which are closed. A routine hearing is",
+          "scores": {
+            " closed": -7.665301322937012,
+            " open": -7.766863822937012
+          },
+          "answer": " open",
+          "prediction": " closed",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "has_tie": false
+    }
+  ],
+  "by_category": {
+    "amount": {
+      "questions": 12,
+      "correct": 6,
+      "accuracy": 0.5,
+      "ties": 0,
+      "pairs": 6,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "pairs_with_ties": 0
+    },
+    "deadline": {
+      "questions": 12,
+      "correct": 6,
+      "accuracy": 0.5,
+      "ties": 0,
+      "pairs": 6,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "pairs_with_ties": 0
+    },
+    "duty": {
+      "questions": 12,
+      "correct": 6,
+      "accuracy": 0.5,
+      "ties": 0,
+      "pairs": 6,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "pairs_with_ties": 0
+    },
+    "exception": {
+      "questions": 12,
+      "correct": 6,
+      "accuracy": 0.5,
+      "ties": 0,
+      "pairs": 6,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "pairs_with_ties": 0
+    },
+    "right": {
+      "questions": 12,
+      "correct": 6,
+      "accuracy": 0.5,
+      "ties": 0,
+      "pairs": 6,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "pairs_with_ties": 0
+    }
+  },
+  "by_skill": {
+    "application": {
+      "questions": 40,
+      "correct": 20,
+      "accuracy": 0.5,
+      "ties": 0,
+      "pairs": 20,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "pairs_with_ties": 0
+    },
+    "recall": {
+      "questions": 20,
+      "correct": 10,
+      "accuracy": 0.5,
+      "ties": 0,
+      "pairs": 10,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "pairs_with_ties": 0
+    }
+  }
+}

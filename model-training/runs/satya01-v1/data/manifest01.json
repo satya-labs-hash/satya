@@ -1,0 +1,36 @@
+{
+  "train": {
+    "rows": 5120,
+    "sha256": "68d02aca2ca544ac979407ee6cf18675f42f2518c4bddb8fc6f10393ebd74710",
+    "labels": {
+      "required": 3047,
+      "prohibited": 3020,
+      "permitted": 3149,
+      "unknown": 1024
+    }
+  },
+  "valid": {
+    "rows": 480,
+    "sha256": "872b7ff0e211e46eb6bee7f021ab0d3f7aaa117982ac1ee20b24f62dd8d6e852",
+    "labels": {
+      "required": 303,
+      "prohibited": 276,
+      "permitted": 285,
+      "unknown": 96
+    }
+  },
+  "test": {
+    "rows": 640,
+    "sha256": "b3e612e139584a169fd83ebb4468d5235c483a62e34218aaf3bb52e3c139081e",
+    "labels": {
+      "prohibited": 396,
+      "required": 375,
+      "permitted": 381,
+      "unknown": 128
+    }
+  },
+  "binary": {
+    "rows": 2048,
+    "sha256": "f3a32daf5af29d5c7f61fea4176ad1f18cc37eb4870ed76cad43e8d615318526"
+  }
+}

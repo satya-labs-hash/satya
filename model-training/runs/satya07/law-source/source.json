@@ -1,0 +1,282 @@
+{
+  "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc05@119-149.zip",
+  "sha256": "3e742d0400b7f80429955a804face5bfb03ff1c01b66d6c89a5aef4e29ebeeea",
+  "publisher": "OLRC",
+  "release": "119-149",
+  "title": 5,
+  "previous_manifests": {
+    "satya05/extra-source": "a1831119a437dacdf5e88be777a8bf030b24b7240e545b64160a3928be8e1581",
+    "satya05/balanced-source": "881f5205a5325063bba3bbe53f63abcb5f6ae6fed54dec6939f827a40e9011d2",
+    "satya06/holdlaw-source": "740b613677549c47e6fb8445a35b101489943f191099fe3a554212057f8bf0e3",
+    "satya06b/freshlaw-source": "1714527f161b2ed301c8fdd027a0745f446ee80f758751c406d0d4c7910436fd",
+    "satya06c/relative-source": "bff59cd8ad6aa71425287836d52e201553e2a46195ab5df76153444196cb57d4"
+  },
+  "cases_sha256": "45ee9c5df898554611b01528742c729e684a3f9216cf56efc80a87e8a04a32f3",
+  "offsets": "Python characters [start,end) in quoted sentence",
+  "sections": [
+    {
+      "id": "statute7-01",
+      "locator": "/us/usc/t5/s504/h",
+      "quote": "The head of each agency shall provide to the Chairman of the Administrative Conference of the United States in a timely manner all information requested by the Chairman to comply with the requirements of subsections (e), (f), and (g).",
+      "holder": "The head of each agency",
+      "holder_start": 0,
+      "holder_end": 23
+    },
+    {
+      "id": "statute7-02",
+      "locator": "/us/usc/t5/s612/c",
+      "quote": "A court of the United States shall grant the application of the Chief Counsel for Advocacy of the Small Business Administration to appear in any such action for the purposes described in subsection (b).",
+      "holder": "A court of the United States",
+      "holder_start": 0,
+      "holder_end": 28
+    },
+    {
+      "id": "statute7-03",
+      "locator": "/us/usc/t5/s3132/d",
+      "quote": "Any agency or unit which is excluded from coverage under subsection (c) of this section shall make a sustained effort to bring its personnel system into conformity with the Senior Executive Service to the extent practicable.",
+      "holder": "Any agency or unit which is excluded from coverage under subsection (c) of this section",
+      "holder_start": 0,
+      "holder_end": 87
+    },
+    {
+      "id": "statute7-04",
+      "locator": "/us/usc/t5/s3318/c/1",
+      "quote": "The Director or the head of the agency shall determine the sufficiency or insufficiency of the reasons submitted by the appointing authority, taking into account any response received from the preference eligible under paragraph (2).",
+      "holder": "The Director or the head of the agency",
+      "holder_start": 0,
+      "holder_end": 38
+    },
+    {
+      "id": "statute7-05",
+      "locator": "/us/usc/t5/s5383/a",
+      "quote": "Each appointing authority shall determine, in accordance with criteria established by the Office of Personnel Management, which of the rates within a range established under section 5382 shall be paid to each senior executive under such appointing authority.",
+      "holder": "Each appointing authority",
+      "holder_start": 0,
+      "holder_end": 25
+    },
+    {
+      "id": "statute7-06",
+      "locator": "/us/usc/t5/s6505/a",
+      "quote": "The head of each executive agency shall designate an employee of the agency as the Telework Managing Officer.",
+      "holder": "The head of each executive agency",
+      "holder_start": 0,
+      "holder_end": 33
+    },
+    {
+      "id": "statute7-07",
+      "locator": "/us/usc/t5/s7111/e",
+      "quote": "A labor organization seeking exclusive recognition shall submit to the Authority and the agency involved a roster of its officers and representatives, a copy of its constitution and bylaws, and a statement of its objectives.",
+      "holder": "A labor organization seeking exclusive recognition",
+      "holder_start": 0,
+      "holder_end": 50
+    },
+    {
+      "id": "statute7-08",
+      "locator": "/us/usc/t5/s8147/b",
+      "quote": "An agency or instrumentality not dependent on an annual appropriation shall make the deposit required by this subsection from funds under its control during the first fifteen days of October following the furnishing of the statement.",
+      "holder": "An agency or instrumentality not dependent on an annual appropriation",
+      "holder_start": 0,
+      "holder_end": 69
+    },
+    {
+      "id": "statute7-09",
+      "locator": "/us/usc/t5/s8506/b",
+      "quote": "The agency administering the unemployment compensation law of a State shall furnish the Secretary such information as he considers necessary or appropriate in carrying out this subchapter.",
+      "holder": "The agency administering the unemployment compensation law of a State",
+      "holder_start": 0,
+      "holder_end": 69
+    },
+    {
+      "id": "statute7-10",
+      "locator": "/us/usc/t5/s8709/b",
+      "quote": "A company issuing a policy under subsection (a) of this section shall establish an administrative office under a name approved by the Office.",
+      "holder": "A company issuing a policy under subsection (a) of this section",
+      "holder_start": 0,
+      "holder_end": 63
+    },
+    {
+      "id": "statute7-11",
+      "locator": "/us/usc/t5/s8958/e",
+      "quote": "Each participating qualified company shall maintain accounting records that contain such information and reports as the Office may require.",
+      "holder": "Each participating qualified company",
+      "holder_start": 0,
+      "holder_end": 36
+    },
+    {
+      "id": "statute7-12",
+      "locator": "/us/usc/t5/s303/b",
+      "quote": "An employee of the Department of Defense lawfully assigned to investigative duties may administer oaths to witnesses in connection with an official investigation.",
+      "holder": "An employee of the Department of Defense lawfully assigned to investigative duties",
+      "holder_start": 0,
+      "holder_end": 82
+    },
+    {
+      "id": "statute7-13",
+      "locator": "/us/usc/t5/s500/b",
+      "quote": "An individual who is a member in good standing of the bar of the highest court of a State may represent a person before an agency on filing with the agency a written declaration that he is currently qualified as provided by this subsection and is authorized to represent the particular person in whose behalf he acts.",
+      "holder": "An individual who is a member in good standing of the bar of the highest court of a State",
+      "holder_start": 0,
+      "holder_end": 89
+    },
+    {
+      "id": "statute7-14",
+      "locator": "/us/usc/t5/s1221/c/1",
+      "quote": "Any employee, former employee, or applicant for employment seeking corrective action under subsection (a) may request that the Board order a stay of the personnel action involved.",
+      "holder": "Any employee, former employee, or applicant for employment seeking corrective action under subsection (a)",
+      "holder_start": 0,
+      "holder_end": 105
+    },
+    {
+      "id": "statute7-15",
+      "locator": "/us/usc/t5/s1306",
+      "quote": "The Director of the Office of Personnel Management and authorized representatives of the Director may administer oaths to witnesses in matters pending before the Office.",
+      "holder": "The Director of the Office of Personnel Management and authorized representatives of the Director",
+      "holder_start": 0,
+      "holder_end": 97
+    },
+    {
+      "id": "statute7-16",
+      "locator": "/us/usc/t5/s3151/c",
+      "quote": "The President, based on the recommendations of the Attorney General, may award ranks to members of the FBI–DEA Senior Executive Service in a manner consistent with the provisions of section 4507.",
+      "holder": "The President",
+      "holder_start": 0,
+      "holder_end": 13
+    },
+    {
+      "id": "statute7-17",
+      "locator": "/us/usc/t5/s3344",
+      "quote": "An agency as defined by section 551 of this title which occasionally or temporarily is insufficiently staffed with administrative law judges appointed under section 3105 of this title may use administrative law judges selected by the Office of Personnel Management from and with the consent of other agencies.",
+      "holder": "An agency as defined by section 551 of this title which occasionally or temporarily is insufficiently staffed with administrative law judges appointed under section 3105 of this title",
+      "holder_start": 0,
+      "holder_end": 183
+    },
+    {
+      "id": "statute7-18",
+      "locator": "/us/usc/t5/s3352/b",
+      "quote": "An employee who meets the conditions described under subsection (a)(1), (2), and (3) may voluntarily apply for a transfer to a position, as described in subsection (a), within the Executive agency employing such employee or any other Executive agency.",
+      "holder": "An employee who meets the conditions described under subsection (a)(1), (2), and (3)",
+      "holder_start": 0,
+      "holder_end": 84
+    },
+    {
+      "id": "statute7-19",
+      "locator": "/us/usc/t5/s8706/d/1",
+      "quote": "An individual making an election under this subsection may cancel that election at any time, in which case such employee’s insurance will stop as provided by subsection (a) or upon receipt of notice of cancellation, whichever is later.",
+      "holder": "An individual making an election under this subsection",
+      "holder_start": 0,
+      "holder_end": 54
+    },
+    {
+      "id": "statute7-20",
+      "locator": "/us/usc/t5/s8906/e/1/A",
+      "quote": "An employee enrolled in a health benefits plan under this chapter who is placed in a leave without pay status may have his coverage and the coverage of members of his family continued under the plan for not to exceed 1 year under regulations prescribed by the Office.",
+      "holder": "An employee enrolled in a health benefits plan under this chapter who is placed in a leave without pay status",
+      "holder_start": 0,
+      "holder_end": 109
+    },
+    {
+      "id": "statute7-21",
+      "locator": "/us/usc/t5/s10204/b",
+      "quote": "The Director of the United States Secret Service or the designee of the Director may appoint an individual at a rate above the minimum rate of basic pay for the Officer rank based on the individual’s superior qualifications or a special need of the Government for the individual’s services.",
+      "holder": "The Director of the United States Secret Service or the designee of the Director",
+      "holder_start": 0,
+      "holder_end": 80
+    },
+    {
+      "id": "statute7-22",
+      "locator": "/us/usc/t5/s8714d/d/4/A",
+      "quote": "An individual making an election under this section may designate that only a limited portion (expressed as a multiple of $1,000) of the total amount otherwise allowable under this section be paid pursuant to such election.",
+      "holder": "An individual making an election under this section",
+      "holder_start": 0,
+      "holder_end": 51
+    },
+    {
+      "id": "statute7-23",
+      "locator": "/us/usc/t5/s1212/c/2",
+      "quote": "The Special Counsel may not intervene in an action brought by an individual under section 1221, or in an appeal brought by an individual under section 7701, without the consent of such individual.",
+      "holder": "The Special Counsel",
+      "holder_start": 0,
+      "holder_end": 19
+    },
+    {
+      "id": "statute7-24",
+      "locator": "/us/usc/t5/s3110/b",
+      "quote": "A public official may not appoint, employ, promote, advance, or advocate for appointment, employment, promotion, or advancement, in or to a civilian position in the agency in which he is serving or over which he exercises jurisdiction or control any individual who is a relative of the public official.",
+      "holder": "A public official",
+      "holder_start": 0,
+      "holder_end": 17
+    },
+    {
+      "id": "statute7-25",
+      "locator": "/us/usc/t5/s3395/c",
+      "quote": "A limited term appointee or a limited emergency appointee may not be appointed to, or continue to hold, a position under such an appointment if, within the preceding 48 months, the individual has served more than 36 months, in the aggregate, under any combination of such types of appointment.",
+      "holder": "A limited term appointee or a limited emergency appointee",
+      "holder_start": 0,
+      "holder_end": 57
+    },
+    {
+      "id": "statute7-26",
+      "locator": "/us/usc/t5/s5535/a",
+      "quote": "An officer may not receive pay in addition to the pay for his regular office for performing the duties of a vacant office as authorized by sections 3345–3347 of this title.",
+      "holder": "An officer",
+      "holder_start": 0,
+      "holder_end": 10
+    },
+    {
+      "id": "statute7-27",
+      "locator": "/us/usc/t5/s5707a/c",
+      "quote": "The Administrator of General Services may not include in any directory which lists lodging accommodations any hotel, motel, or other place of public accommodation that is not an approved place of public accommodation.",
+      "holder": "The Administrator of General Services",
+      "holder_start": 0,
+      "holder_end": 37
+    },
+    {
+      "id": "statute7-28",
+      "locator": "/us/usc/t5/s6130/b",
+      "quote": "An agency may not participate in a flexible or compressed schedule program under a collective bargaining agreement which contains premium pay provisions which are inconsistent with the provisions of section 6123 or 6128 of this title, as applicable.",
+      "holder": "An agency",
+      "holder_start": 0,
+      "holder_end": 9
+    },
+    {
+      "id": "statute7-29",
+      "locator": "/us/usc/t5/s6338/a",
+      "quote": "An employee may not directly or indirectly intimidate, threaten, or coerce, or attempt to intimidate, threaten, or coerce, any other employee for the purpose of interfering with any right which such employee may have with respect to contributing, receiving, or using annual leave under this subchapter.",
+      "holder": "An employee",
+      "holder_start": 0,
+      "holder_end": 11
+    },
+    {
+      "id": "statute7-30",
+      "locator": "/us/usc/t5/s8412a/b/5",
+      "quote": "A retirement-eligible employee who makes an election under this subsection may not make an election under section 8420a.",
+      "holder": "A retirement-eligible employee who makes an election under this subsection",
+      "holder_start": 0,
+      "holder_end": 74
+    },
+    {
+      "id": "statute7-31",
+      "locator": "/us/usc/t5/s8433/d/2",
+      "quote": "A former employee or Member may not return a payment that was made pursuant to an election under this section.",
+      "holder": "A former employee or Member",
+      "holder_start": 0,
+      "holder_end": 27
+    },
+    {
+      "id": "statute7-32",
+      "locator": "/us/usc/t5/s9101/e/3",
+      "quote": "The criminal justice agency providing the criminal history record information through such systems may not limit disclosure on the basis that the repository is accessed from outside the State.",
+      "holder": "The criminal justice agency providing the criminal history record information through such systems",
+      "holder_start": 0,
+      "holder_end": 98
+    },
+    {
+      "id": "statute7-33",
+      "locator": "/us/usc/t5/s9813/f",
+      "quote": "A limited term appointee may not serve more than 7 consecutive years under any combination of limited appointments.",
+      "holder": "A limited term appointee",
+      "holder_start": 0,
+      "holder_end": 24
+    }
+  ]
+}

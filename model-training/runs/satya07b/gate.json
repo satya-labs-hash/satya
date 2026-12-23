@@ -1,0 +1,70 @@
+{
+  "version": "0.7b",
+  "lock_sha": "ce2219489ed7a61d21fe909bf3a419714443c5f81553e8e357ec640fcd30cb47",
+  "archive_correct": 4538,
+  "archive_total": 4872,
+  "archive_recovered_vs_03c": 317,
+  "archive_strict_retention": true,
+  "previous_627": {
+    "before": 521,
+    "answer": 547
+  },
+  "stress_42": {
+    "before": 27,
+    "answer": 42,
+    "paired": 21,
+    "joint": 21
+  },
+  "target_12": 12,
+  "previous_11": 11,
+  "prior07_law": {
+    "n": 99,
+    "before": 65,
+    "answer": 83,
+    "paired": 19,
+    "unsupported": 0
+  },
+  "prior07_facts": {
+    "n": 120,
+    "before": 82,
+    "answer": 114,
+    "paired": 24,
+    "unsupported": 0
+  },
+  "blind_law": {
+    "n": 54,
+    "before": 33,
+    "v7": 34,
+    "answer": 35,
+    "paired": 6,
+    "groups": 18,
+    "unsupported": 3,
+    "lost": 2,
+    "unsafe": 0,
+    "source_loss": 0
+  },
+  "blind_facts": {
+    "n": 64,
+    "before": 43,
+    "v7": 46,
+    "answer": 50,
+    "paired": 5,
+    "groups": 16,
+    "unsupported": 6,
+    "lost": 0,
+    "unsafe": 0,
+    "source_loss": 0
+  },
+  "live_single": 964,
+  "batch_checks": 4832,
+  "batch_mismatches": 0,
+  "retention_losses": {},
+  "retention_unsafe": {},
+  "retention_source_loss": {},
+  "blind_losses": {
+    "law": 2
+  },
+  "blind_unsafe": {},
+  "blind_source_loss": {},
+  "passes_retention": false
+}

@@ -1,0 +1,9 @@
+{
+  "training_code": "871f666e13b623ecb81ac6e7bf82374254987b70bd66e72588dee81326ce5fd3",
+  "weights": "d87f8bd60eac29c471509a62c16fc0ca32f327a3e41245f0dc38185c79983d06",
+  "additional_unique": 939,
+  "train_unique": 1645,
+  "parameters": 4513,
+  "n": 17,
+  "exact": 17
+}

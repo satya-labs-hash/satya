@@ -1,0 +1,43 @@
+{
+  "questions": {
+    "train_law": 300,
+    "train_generated": 1408,
+    "valid_law": 74
+  },
+  "sections": {
+    "train": 67,
+    "valid": 17
+  },
+  "parameters": {
+    "span": 3601,
+    "scope": 2689
+  },
+  "weights": "2917007ea26edf495837c4d9a6e6011595a287d386c921d4d5d453c0bea31019",
+  "data": {
+    "train": "facd06e65233ae78ac8d369f6c52f7a75bf6aceeb8ad232c29b0cdc66d7cf0df",
+    "valid": "00b0a326f20b37b4a853bfdea08a38e54c625ec4528e2e07235799a8b0849e67"
+  },
+  "files": {
+    "trainlaw06.py": "71ab7377b97fd272efffe4cd1ea46ab4d06c2a717753815b63155634b93bc506",
+    "roles06.py": "8a4b31ace1cf67d1f8d0876c46af9627c6200ee59a9cd471b722e5e2df282350",
+    "fit06.py": "0fdcd62c7f8c46e8290965fb58b53cd685cce93118b7ae29d0372ae51102dc71",
+    "train04.py": "86bb088ae3d78ce2757b4cc3ed89bd39129862307aded80aa0b60717969f61db"
+  },
+  "dev": {
+    "spans": 17,
+    "exact": 17,
+    "normalized": 17,
+    "actor": {
+      "n": 34,
+      "correct": 34
+    },
+    "recipient": {
+      "n": 6,
+      "correct": 6
+    },
+    "supported": {
+      "n": 34,
+      "correct": 32
+    }
+  }
+}

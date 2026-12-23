@@ -1,0 +1,40 @@
+{
+  "fingerprints": {
+    "source": {
+      "reader05.py": "2941604634ab19eb60fa08209a9db9336d0efa90380d5952b6d5853339fe7c97",
+      "corpus05.py": "6f41ca91cf2e4c9511a5c74208fceecd68ba1067db340dd90f93ed0ca005b972",
+      "train05.py": "ac8ef1c61866347b1a3aa9d0c1e515e4a54d3b75eb89a508753f848626a8223d",
+      "language05.py": "2a3cb3e7b721da98f205d02b3018003056602c6dfe8eec0b9e0add30c881401e",
+      "checks05.py": "6592497a565ad25fa007451a15296cf34b29ed68d07a317fabdcc567d2c06c45",
+      "trainlaw05.py": "f90ac230afd7a992cd968cca57bbbc370a7eaa9b0cc39f3f11a0af428b84edb9",
+      "dev05.py": "33424cca3f3049681ab46bc7dfb74c7b78006220b7c5acfee1e1d70b71c5c558",
+      "cache05.py": "c11b508fa7772af632edc343acc36b93c4ff62b5dd4b5f45b267b52e79b745db",
+      "freeze05.py": "0cb46c5c0102509c0583cc08e7e6a49887232659f03637baa7b5c939115a5f69",
+      "route04.py": "b682c75b11ed32c93d403cf332f4a2cd93efb2e29f49449ee165a245560c7d17",
+      "binding04.py": "36e075623332f3f097e88f91f73e3b9f0e6421f3a28f2a1c1fab1267a7ad538a",
+      "train04.py": "86bb088ae3d78ce2757b4cc3ed89bd39129862307aded80aa0b60717969f61db",
+      "cases01.py": "2025ff223599373e20d89b46d8c59a8dc3b53d23a8ec8ad9173526419bbc8feb",
+      "verify03.py": "a97004ca4c206bd9a3924acd8f7c66f2b54c963b1f56002a4fab947339dd115a",
+      "extract04.py": "bc0aa2057692c1a0501537055f939cfe7eb2dc6f75e38d5370903c9b65877aa3"
+    },
+    "base": "c375fa61f0aa63c1837eb5aff358c9b62966cc3435dc5a6a86fa9515ab0c24d9",
+    "inputs": {
+      "training.json": "d42f0adfa22691fe668530ec6340a3f60671ee5257812f82286618b749f77bd1",
+      "dev.json": "bae0fd28e4d22ecefd741bdc8b712b672d5b6700c371491e6d05bed7c8b7b739",
+      "language.npz": "0b4ac96fde62c79fabba20d86f928fcecba7e6d8aede2b4cb7be6f33c3ad1e36",
+      "train.jsonl": "558255ea5259d90df8c9aa90268179e40484ec4ecd18938b5efa9eb3f0844f9b",
+      "valid.jsonl": "ff63387b7da9b174bbafeeddc3622018e44783f6c4a51807322ceea03d95ad17",
+      "corpus.json": "126721a8154dc432e5e573349e20d000d2bac4658812cb6932f921669b85d3c2",
+      "checks-raw.jsonl": "39e9007f156901a5469bbf84f0862cec1257c9d03612be8f938a77e1a27e91d1",
+      "valid-raw.jsonl": "3f169a58f575861bd1046425af9cbe169e9ef951b579edd7c8db53557b03ad88"
+    }
+  },
+  "settings": {
+    "level": 0.85,
+    "force_level": 0.8
+  },
+  "holdouts": {
+    "holdlaw05.py": "4998459ad91ffb8b9d1e5f5a17f5114f0c8faefb897f3129c0b9cacd0b67c027",
+    "holdfacts05.py": "3ff25ed94ef7e998aad31384da39c3e8eec27ec81cef583275075389dbea92c6"
+  }
+}

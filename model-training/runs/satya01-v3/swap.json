@@ -1,0 +1,192 @@
+{
+  "checkpoint": "057fb7645aceaf1355f701571cc49b2010e66dd0192d15aadb091c328bb796fa",
+  "code": "625e252266fd2c18dd55c670ac51502206e66d1935bb6dd5ee46794317f2e66f",
+  "same": {
+    "correct": 629,
+    "n": 640,
+    "confusion": {
+      "permitted": {
+        "permitted": 315,
+        "prohibited": 5
+      },
+      "prohibited": {
+        "prohibited": 314,
+        "permitted": 6
+      },
+      "required": {},
+      "unknown": {}
+    },
+    "pairs": 320,
+    "both_correct": 310,
+    "changed": 311,
+    "categories": {
+      "same": {
+        "correct": 629,
+        "n": 640,
+        "confusion": {
+          "permitted": {
+            "permitted": 315,
+            "prohibited": 5
+          },
+          "prohibited": {
+            "prohibited": 314,
+            "permitted": 6
+          },
+          "required": {},
+          "unknown": {}
+        },
+        "pairs": 320,
+        "both_correct": 310,
+        "changed": 311
+      }
+    },
+    "groups_4": 160,
+    "all_4_correct": 153,
+    "applicant_pairs": 320,
+    "same_prediction_for_opposite_applicants": 9,
+    "rights_swap_both_correct": 310,
+    "distinct_inputs": 640
+  },
+  "roles": {
+    "correct": 350,
+    "n": 640,
+    "confusion": {
+      "permitted": {
+        "permitted": 267,
+        "prohibited": 53
+      },
+      "prohibited": {
+        "prohibited": 83,
+        "permitted": 236,
+        "tie": 1
+      },
+      "required": {},
+      "unknown": {}
+    },
+    "pairs": 320,
+    "both_correct": 37,
+    "changed": 44,
+    "categories": {
+      "roles": {
+        "correct": 350,
+        "n": 640,
+        "confusion": {
+          "permitted": {
+            "permitted": 267,
+            "prohibited": 53
+          },
+          "prohibited": {
+            "prohibited": 83,
+            "permitted": 236,
+            "tie": 1
+          },
+          "required": {},
+          "unknown": {}
+        },
+        "pairs": 320,
+        "both_correct": 37,
+        "changed": 44
+      }
+    },
+    "groups_4": 160,
+    "all_4_correct": 10,
+    "applicant_pairs": 320,
+    "same_prediction_for_opposite_applicants": 275,
+    "rights_swap_both_correct": 67,
+    "distinct_inputs": 640
+  },
+  "action": {
+    "correct": 621,
+    "n": 640,
+    "confusion": {
+      "permitted": {
+        "permitted": 308,
+        "prohibited": 12
+      },
+      "prohibited": {
+        "prohibited": 313,
+        "permitted": 7
+      },
+      "required": {},
+      "unknown": {}
+    },
+    "pairs": 320,
+    "both_correct": 303,
+    "changed": 305,
+    "categories": {
+      "action": {
+        "correct": 621,
+        "n": 640,
+        "confusion": {
+          "permitted": {
+            "permitted": 308,
+            "prohibited": 12
+          },
+          "prohibited": {
+            "prohibited": 313,
+            "permitted": 7
+          },
+          "required": {},
+          "unknown": {}
+        },
+        "pairs": 320,
+        "both_correct": 303,
+        "changed": 305
+      }
+    },
+    "groups_4": 160,
+    "all_4_correct": 148,
+    "applicant_pairs": 320,
+    "same_prediction_for_opposite_applicants": 15,
+    "rights_swap_both_correct": 303,
+    "distinct_inputs": 640
+  },
+  "both": {
+    "correct": 351,
+    "n": 640,
+    "confusion": {
+      "permitted": {
+        "permitted": 219,
+        "prohibited": 101
+      },
+      "prohibited": {
+        "prohibited": 132,
+        "permitted": 185,
+        "tie": 3
+      },
+      "required": {},
+      "unknown": {}
+    },
+    "pairs": 320,
+    "both_correct": 37,
+    "changed": 41,
+    "categories": {
+      "both": {
+        "correct": 351,
+        "n": 640,
+        "confusion": {
+          "permitted": {
+            "permitted": 219,
+            "prohibited": 101
+          },
+          "prohibited": {
+            "prohibited": 132,
+            "permitted": 185,
+            "tie": 3
+          },
+          "required": {},
+          "unknown": {}
+        },
+        "pairs": 320,
+        "both_correct": 37,
+        "changed": 41
+      }
+    },
+    "groups_4": 160,
+    "all_4_correct": 10,
+    "applicant_pairs": 320,
+    "same_prediction_for_opposite_applicants": 276,
+    "rights_swap_both_correct": 61,
+    "distinct_inputs": 640
+  }
+}

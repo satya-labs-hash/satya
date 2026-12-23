@@ -1,0 +1,163 @@
+{
+  "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc05@119-149.zip",
+  "sha256": "3e742d0400b7f80429955a804face5bfb03ff1c01b66d6c89a5aef4e29ebeeea",
+  "publisher": "OLRC",
+  "release": "119-149",
+  "title": 5,
+  "previous_manifests": {
+    "satya05/extra-source": "a1831119a437dacdf5e88be777a8bf030b24b7240e545b64160a3928be8e1581",
+    "satya05/balanced-source": "881f5205a5325063bba3bbe53f63abcb5f6ae6fed54dec6939f827a40e9011d2",
+    "satya06/holdlaw-source": "740b613677549c47e6fb8445a35b101489943f191099fe3a554212057f8bf0e3",
+    "satya06b/freshlaw-source": "1714527f161b2ed301c8fdd027a0745f446ee80f758751c406d0d4c7910436fd",
+    "satya06c/relative-source": "bff59cd8ad6aa71425287836d52e201553e2a46195ab5df76153444196cb57d4",
+    "satya07/law-source": "8202f4d8fb2083914dd062d229a78560540fd002f8a492fc0978e431a7a9f99b"
+  },
+  "cases_sha256": "933de081d6a613f1530cfe53cd11d4b0025bca1ebe0614fbd1a39dbc08f448d8",
+  "offsets": "Python characters [start,end) in quoted sentence",
+  "sections": [
+    {
+      "id": "statute7b-01",
+      "locator": "/us/usc/t5/s2302/c/3",
+      "quote": "The head of each agency shall ensure that the information described in paragraph (2) is provided to each new employee of the agency not later than 180 days after the date on which the new employee is appointed.",
+      "holder": "The head of each agency",
+      "holder_start": 0,
+      "holder_end": 23
+    },
+    {
+      "id": "statute7b-02",
+      "locator": "/us/usc/t5/s5304/h/2/C",
+      "quote": "No later than 30 days before an employee receives comparability payments under this subparagraph, the President or the President’s designee shall submit a detailed report to the Congress justifying the reasons for the extension, including consideration of recruitment and retention rates and the expense of extending locality pay.",
+      "holder": "the President or the President’s designee",
+      "holder_start": 98,
+      "holder_end": 139
+    },
+    {
+      "id": "statute7b-03",
+      "locator": "/us/usc/t5/s5739/c/1",
+      "quote": "An agency authorized to conduct a test program under subsection (a) shall annually submit a report on the results of the program to date to the Administrator.",
+      "holder": "An agency authorized to conduct a test program under subsection (a)",
+      "holder_start": 0,
+      "holder_end": 67
+    },
+    {
+      "id": "statute7b-04",
+      "locator": "/us/usc/t5/s6363",
+      "quote": "Each agency that establishes a leave bank program under section 6362 shall establish 1 or more leave banks in accordance with regulations prescribed by the Office of Personnel Management.",
+      "holder": "Each agency that establishes a leave bank program under section 6362",
+      "holder_start": 0,
+      "holder_end": 68
+    },
+    {
+      "id": "statute7b-05",
+      "locator": "/us/usc/t5/s7114/a/4",
+      "quote": "Any agency and any exclusive representative in any appropriate unit in the agency, through appropriate representatives, shall meet and negotiate in good faith for the purposes of arriving at a collective bargaining agreement.",
+      "holder": "Any agency and any exclusive representative in any appropriate unit in the agency",
+      "holder_start": 0,
+      "holder_end": 81
+    },
+    {
+      "id": "statute7b-06",
+      "locator": "/us/usc/t5/s8422/a/1",
+      "quote": "The employing agency shall deduct and withhold from basic pay of each employee and Member a percentage of basic pay determined in accordance with paragraph (2).",
+      "holder": "The employing agency",
+      "holder_start": 0,
+      "holder_end": 20
+    },
+    {
+      "id": "statute7b-07",
+      "locator": "/us/usc/t5/s5566/c",
+      "quote": "The head of the agency concerned or his designee may determine the entitlement of an employee to pay and allowances under this subchapter, including credits and charges in his account, and that determination is conclusive.",
+      "holder": "The head of the agency concerned or his designee",
+      "holder_start": 0,
+      "holder_end": 48
+    },
+    {
+      "id": "statute7b-08",
+      "locator": "/us/usc/t5/s7121/b/2/B",
+      "quote": "Any employee who is the subject of any disciplinary action ordered under subparagraph (A)(ii) may appeal such action to the same extent and in the same manner as if the agency had taken the disciplinary action absent arbitration.",
+      "holder": "Any employee who is the subject of any disciplinary action ordered under subparagraph (A)(ii)",
+      "holder_start": 0,
+      "holder_end": 93
+    },
+    {
+      "id": "statute7b-09",
+      "locator": "/us/usc/t5/s7324/b/1",
+      "quote": "An employee described in paragraph (2) of this subsection may engage in political activity otherwise prohibited by subsection (a) if the costs associated with that political activity are not paid for by money derived from the Treasury of the United States.",
+      "holder": "An employee described in paragraph (2) of this subsection",
+      "holder_start": 0,
+      "holder_end": 57
+    },
+    {
+      "id": "statute7b-10",
+      "locator": "/us/usc/t5/s8412/g/2",
+      "quote": "An employee or Member entitled to an annuity under this subsection may defer the commencement of such annuity by written election.",
+      "holder": "An employee or Member entitled to an annuity under this subsection",
+      "holder_start": 0,
+      "holder_end": 66
+    },
+    {
+      "id": "statute7b-11",
+      "locator": "/us/usc/t5/s8440d/a/1",
+      "quote": "A judge of the United States Court of Appeals for Veterans Claims may elect to contribute to the Thrift Savings Fund.",
+      "holder": "A judge of the United States Court of Appeals for Veterans Claims",
+      "holder_start": 0,
+      "holder_end": 65
+    },
+    {
+      "id": "statute7b-12",
+      "locator": "/us/usc/t5/s8953/a/1",
+      "quote": "An employee organization may contract with a qualified company for the purpose of participating with that qualified company in any contract between the Office and that qualified company.",
+      "holder": "An employee organization",
+      "holder_start": 0,
+      "holder_end": 24
+    },
+    {
+      "id": "statute7b-13",
+      "locator": "/us/usc/t5/s579/d",
+      "quote": "No interested person shall make or knowingly cause to be made to the arbitrator an unauthorized ex parte communication relevant to the merits of the proceeding, unless the parties agree otherwise.",
+      "holder": "interested person",
+      "holder_start": 3,
+      "holder_end": 20
+    },
+    {
+      "id": "statute7b-14",
+      "locator": "/us/usc/t5/s4508/b",
+      "quote": "No senior politically appointed officer may receive an award under the provisions of this subchapter during a Presidential election period.",
+      "holder": "senior politically appointed officer",
+      "holder_start": 3,
+      "holder_end": 39
+    },
+    {
+      "id": "statute7b-15",
+      "locator": "/us/usc/t5/s5741",
+      "quote": "Except as specifically authorized by statute, the head of an Executive department or military department may not authorize an expenditure in connection with the transportation of remains of a deceased employee.",
+      "holder": "the head of an Executive department or military department",
+      "holder_start": 46,
+      "holder_end": 104
+    },
+    {
+      "id": "statute7b-16",
+      "locator": "/us/usc/t5/s8477/b/2",
+      "quote": "No fiduciary may maintain the indicia of ownership of any assets of the Thrift Savings Fund outside the jurisdiction of the district courts of the United States.",
+      "holder": "fiduciary",
+      "holder_start": 3,
+      "holder_end": 12
+    },
+    {
+      "id": "statute7b-17",
+      "locator": "/us/usc/t5/s13143/b",
+      "quote": "An individual may not receive any honorarium while that individual is a Member, officer or employee.",
+      "holder": "An individual",
+      "holder_start": 0,
+      "holder_end": 13
+    },
+    {
+      "id": "statute7b-18",
+      "locator": "/us/usc/t5/s8438/f",
+      "quote": "The Board, other Government agencies, the Executive Director, an employee, a Member, a former employee, and a former Member may not exercise voting rights associated with the ownership of securities by the Thrift Savings Fund.",
+      "holder": "The Board, other Government agencies, the Executive Director, an employee, a Member, a former employee, and a former Member",
+      "holder_start": 0,
+      "holder_end": 123
+    }
+  ]
+}

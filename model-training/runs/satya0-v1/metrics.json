@@ -1,0 +1,55 @@
+{
+  "checkpoint_step": 1114,
+  "weights_sha256": "cb2bb8c9558425fda9eeea06ea621d73e5860cab0955540b8d221e0cd79c438c",
+  "bigram": {
+    "targets": 105525,
+    "loss": 4.498404785625907,
+    "ppl": 89.87364915157653
+  },
+  "random": {
+    "targets": 105525,
+    "loss": 9.099153220134447,
+    "ppl": 8947.712751659286,
+    "top1": 0.00013266998341625208,
+    "paired": {
+      "questions": 60,
+      "correct": 34,
+      "accuracy": 0.5666666666666667,
+      "ties": 0,
+      "pairs": 30,
+      "both_correct": 4,
+      "pair_accuracy": 0.13333333333333333,
+      "pairs_with_ties": 0
+    }
+  },
+  "satya0": {
+    "targets": 105525,
+    "loss": 3.7569494787964937,
+    "ppl": 42.817610523761076,
+    "top1": 0.341558872305141,
+    "paired": {
+      "questions": 60,
+      "correct": 30,
+      "accuracy": 0.5,
+      "ties": 0,
+      "pairs": 30,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "pairs_with_ties": 0
+    }
+  },
+  "heldout_modals": {
+    "n": 1286,
+    "correct": 959,
+    "accuracy": 0.7457231726283048,
+    "train_majority": "shall",
+    "majority_correct": 893,
+    "outcomes": {
+      "shall_predicted_shall": 836,
+      "may_predicted_shall": 270,
+      "may_predicted_may": 123,
+      "shall_predicted_may": 57
+    }
+  },
+  "causal_prefix_delta": 0.0
+}

@@ -1,0 +1,18 @@
+{
+  "train": {
+    "rows": 5632,
+    "sha256": "f36946ebaa9b179f7f1e4134e4391446fa886c9424c50947ab3c91dab2f9709d"
+  },
+  "valid": {
+    "rows": 480,
+    "sha256": "1a3f3fbc51f63c1f43ca4521d76979aff5714eccc1aec56cbe3fced399963fb6"
+  },
+  "binary": {
+    "rows": 2048,
+    "sha256": "f3a32daf5af29d5c7f61fea4176ad1f18cc37eb4870ed76cad43e8d615318526"
+  },
+  "test": {
+    "rows": 640,
+    "sha256": "b3e612e139584a169fd83ebb4468d5235c483a62e34218aaf3bb52e3c139081e"
+  }
+}

@@ -1,0 +1,3330 @@
+[
+  {
+    "id": "actor-01-1",
+    "question": "A notice says the steward may unlock the cabin. The painter may not unlock the cabin. How does the notice treat the decision of the steward to unlock the cabin?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.640625,
+      -2.359375,
+      -2.625,
+      11.3125
+    ]
+  },
+  {
+    "id": "actor-01-1",
+    "question": "A notice says the steward may unlock the cabin. The painter may not unlock the cabin. How does the notice treat the decision of the painter to unlock the cabin?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.6953125,
+      -2.40625,
+      -2.625,
+      11.4375
+    ]
+  },
+  {
+    "id": "actor-01-2",
+    "question": "A notice says the steward may not unlock the cabin. The painter may unlock the cabin. How does the notice treat the decision of the steward to unlock the cabin?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.8125,
+      -2.390625,
+      -2.671875,
+      11.5
+    ]
+  },
+  {
+    "id": "actor-01-2",
+    "question": "A notice says the steward may not unlock the cabin. The painter may unlock the cabin. How does the notice treat the decision of the painter to unlock the cabin?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.890625,
+      -2.453125,
+      -2.65625,
+      11.625
+    ]
+  },
+  {
+    "id": "actor-02-1",
+    "question": "Under the local code, the farmer is allowed to use the wagon, while the miller is not allowed to use the wagon. What does the code say about whether the farmer can use the wagon?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.015625,
+      -2.28125,
+      -2.921875,
+      11.625
+    ]
+  },
+  {
+    "id": "actor-02-1",
+    "question": "Under the local code, the farmer is allowed to use the wagon, while the miller is not allowed to use the wagon. What does the code say about whether the miller can use the wagon?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.96875,
+      -2.25,
+      -2.984375,
+      11.5
+    ]
+  },
+  {
+    "id": "actor-02-2",
+    "question": "Under the local code, the farmer is not allowed to use the wagon, while the miller is allowed to use the wagon. What does the code say about whether the farmer can use the wagon?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.1875,
+      -2.515625,
+      -2.703125,
+      11.625
+    ]
+  },
+  {
+    "id": "actor-02-2",
+    "question": "Under the local code, the farmer is not allowed to use the wagon, while the miller is allowed to use the wagon. What does the code say about whether the miller can use the wagon?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.125,
+      -2.46875,
+      -2.75,
+      11.5
+    ]
+  },
+  {
+    "id": "actor-03-1",
+    "question": "The instructions allow the ranger to light a fire. They forbid the tourist to light a fire. What is the status of a request by the ranger to light a fire?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.3828125,
+      0.9921875,
+      -7.28125,
+      -10.8125
+    ]
+  },
+  {
+    "id": "actor-03-1",
+    "question": "The instructions allow the ranger to light a fire. They forbid the tourist to light a fire. What is the status of a request by the tourist to light a fire?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.34375,
+      0.9609375,
+      -7.21875,
+      -10.875
+    ]
+  },
+  {
+    "id": "actor-03-2",
+    "question": "The instructions forbid the ranger to light a fire. They allow the tourist to light a fire. What is the status of a request by the ranger to light a fire?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.59375,
+      1.125,
+      -7.53125,
+      -10.6875
+    ]
+  },
+  {
+    "id": "actor-03-2",
+    "question": "The instructions forbid the ranger to light a fire. They allow the tourist to light a fire. What is the status of a request by the tourist to light a fire?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.8125,
+      1.09375,
+      -7.5,
+      -10.625
+    ]
+  },
+  {
+    "id": "actor-04-1",
+    "question": "The plumber is free to move the ladder. The mason is forbidden to move the ladder. Under these terms, how is it classified if the plumber decides to move the ladder?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.109375,
+      0.65625,
+      -7.75,
+      -10.375
+    ]
+  },
+  {
+    "id": "actor-04-1",
+    "question": "The plumber is free to move the ladder. The mason is forbidden to move the ladder. Under these terms, how is it classified if the mason decides to move the ladder?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.125,
+      0.66015625,
+      -7.71875,
+      -10.4375
+    ]
+  },
+  {
+    "id": "actor-04-2",
+    "question": "The plumber is forbidden to move the ladder. The mason is free to move the ladder. Under these terms, how is it classified if the plumber decides to move the ladder?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.1484375,
+      1.5078125,
+      -7.65625,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-04-2",
+    "question": "The plumber is forbidden to move the ladder. The mason is free to move the ladder. Under these terms, how is it classified if the mason decides to move the ladder?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.171875,
+      1.515625,
+      -7.625,
+      -10.8125
+    ]
+  },
+  {
+    "id": "actor-05-1",
+    "question": "The sign reads, 'The pilot has permission to open the hatch. The nurse has no permission to open the hatch.' According to the sign, what is the rule for the pilot wishing to open the hatch?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.1796875,
+      1.7421875,
+      -7.71875,
+      -10.5
+    ]
+  },
+  {
+    "id": "actor-05-1",
+    "question": "The sign reads, 'The pilot has permission to open the hatch. The nurse has no permission to open the hatch.' According to the sign, what is the rule for the nurse wishing to open the hatch?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.171875,
+      1.7890625,
+      -7.75,
+      -10.1875
+    ]
+  },
+  {
+    "id": "actor-05-2",
+    "question": "The sign reads, 'The pilot has no permission to open the hatch. The nurse has permission to open the hatch.' According to the sign, what is the rule for the pilot wishing to open the hatch?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.828125,
+      1.5078125,
+      -7.5,
+      -10.4375
+    ]
+  },
+  {
+    "id": "actor-05-2",
+    "question": "The sign reads, 'The pilot has no permission to open the hatch. The nurse has permission to open the hatch.' According to the sign, what is the rule for the nurse wishing to open the hatch?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.390625,
+      1.4765625,
+      -7.53125,
+      -10.1875
+    ]
+  },
+  {
+    "id": "actor-06-1",
+    "question": "The board grants the baker permission to reserve the stall and denies the butcher permission to reserve the stall. How did the board rule on whether the baker may reserve the stall?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      7.15625,
+      -2.71875,
+      -1.2265625,
+      -1.640625
+    ]
+  },
+  {
+    "id": "actor-06-1",
+    "question": "The board grants the baker permission to reserve the stall and denies the butcher permission to reserve the stall. How did the board rule on whether the butcher may reserve the stall?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      7.3125,
+      -2.578125,
+      -1.25,
+      -2.578125
+    ]
+  },
+  {
+    "id": "actor-06-2",
+    "question": "The board denies the baker permission to reserve the stall and grants the butcher permission to reserve the stall. How did the board rule on whether the baker may reserve the stall?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      7.0625,
+      -2.921875,
+      -0.86328125,
+      -1.65625
+    ]
+  },
+  {
+    "id": "actor-06-2",
+    "question": "The board denies the baker permission to reserve the stall and grants the butcher permission to reserve the stall. How did the board rule on whether the butcher may reserve the stall?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      7.21875,
+      -2.765625,
+      -0.91796875,
+      -2.625
+    ]
+  },
+  {
+    "id": "actor-07-1",
+    "question": "In this arrangement the coach has the option to cancel the match. The referee must not cancel the match. How does the arrangement apply if the coach wants to cancel the match?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.875,
+      2.125,
+      -4.0625,
+      -10.625
+    ]
+  },
+  {
+    "id": "actor-07-1",
+    "question": "In this arrangement the coach has the option to cancel the match. The referee must not cancel the match. How does the arrangement apply if the referee wants to cancel the match?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.984375,
+      1.96875,
+      -4.25,
+      -11.25
+    ]
+  },
+  {
+    "id": "actor-07-2",
+    "question": "In this arrangement the coach must not cancel the match. The referee has the option to cancel the match. How does the arrangement apply if the coach wants to cancel the match?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.9609375,
+      2.109375,
+      -5.84375,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-07-2",
+    "question": "In this arrangement the coach must not cancel the match. The referee has the option to cancel the match. How does the arrangement apply if the referee wants to cancel the match?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.0625,
+      1.984375,
+      -6.0,
+      -11.4375
+    ]
+  },
+  {
+    "id": "actor-08-1",
+    "question": "The driver is authorized to return the keys. By contrast, the porter is expressly forbidden to return the keys. What is the rule on a proposal by the driver to return the keys?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.64453125,
+      1.9375,
+      -8.25,
+      -11.3125
+    ]
+  },
+  {
+    "id": "actor-08-1",
+    "question": "The driver is authorized to return the keys. By contrast, the porter is expressly forbidden to return the keys. What is the rule on a proposal by the porter to return the keys?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.69140625,
+      1.7578125,
+      -8.1875,
+      -11.3125
+    ]
+  },
+  {
+    "id": "actor-08-2",
+    "question": "The driver is expressly forbidden to return the keys. By contrast, the porter is authorized to return the keys. What is the rule on a proposal by the driver to return the keys?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      4.3125,
+      0.05078125,
+      -7.40625,
+      -10.5
+    ]
+  },
+  {
+    "id": "actor-08-2",
+    "question": "The driver is expressly forbidden to return the keys. By contrast, the porter is authorized to return the keys. What is the rule on a proposal by the porter to return the keys?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      4.25,
+      0.265625,
+      -7.8125,
+      -10.625
+    ]
+  },
+  {
+    "id": "actor-09-1",
+    "question": "A notice says the editor may publish the portrait. The photographer may not publish the portrait. How does the notice treat the decision of the photographer to publish the portrait?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.2265625,
+      -1.484375,
+      -2.25,
+      1.21875
+    ]
+  },
+  {
+    "id": "actor-09-1",
+    "question": "A notice says the editor may publish the portrait. The photographer may not publish the portrait. How does the notice treat the decision of the editor to publish the portrait?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.359375,
+      -1.6171875,
+      -1.8984375,
+      2.0
+    ]
+  },
+  {
+    "id": "actor-09-2",
+    "question": "A notice says the editor may not publish the portrait. The photographer may publish the portrait. How does the notice treat the decision of the photographer to publish the portrait?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      0.73046875,
+      0.0625,
+      -6.03125,
+      -4.1875
+    ]
+  },
+  {
+    "id": "actor-09-2",
+    "question": "A notice says the editor may not publish the portrait. The photographer may publish the portrait. How does the notice treat the decision of the editor to publish the portrait?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      0.62109375,
+      -0.1953125,
+      -5.6875,
+      -2.96875
+    ]
+  },
+  {
+    "id": "actor-10-1",
+    "question": "Under the local code, the cook is allowed to change the menu, while the waiter is not allowed to change the menu. What does the code say about whether the waiter can change the menu?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.671875,
+      -2.265625,
+      -3.046875,
+      11.25
+    ]
+  },
+  {
+    "id": "actor-10-1",
+    "question": "Under the local code, the cook is allowed to change the menu, while the waiter is not allowed to change the menu. What does the code say about whether the cook can change the menu?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.703125,
+      -2.28125,
+      -2.953125,
+      11.375
+    ]
+  },
+  {
+    "id": "actor-10-2",
+    "question": "Under the local code, the cook is not allowed to change the menu, while the waiter is allowed to change the menu. What does the code say about whether the waiter can change the menu?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.8828125,
+      -2.46875,
+      -2.953125,
+      11.3125
+    ]
+  },
+  {
+    "id": "actor-10-2",
+    "question": "Under the local code, the cook is not allowed to change the menu, while the waiter is allowed to change the menu. What does the code say about whether the cook can change the menu?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.921875,
+      -2.46875,
+      -2.875,
+      11.375
+    ]
+  },
+  {
+    "id": "actor-11-1",
+    "question": "The instructions allow the sailor to borrow the rope. They forbid the diver to borrow the rope. What is the status of a request by the diver to borrow the rope?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.4140625,
+      -3.0625,
+      -2.984375,
+      9.125
+    ]
+  },
+  {
+    "id": "actor-11-1",
+    "question": "The instructions allow the sailor to borrow the rope. They forbid the diver to borrow the rope. What is the status of a request by the sailor to borrow the rope?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.515625,
+      -2.84375,
+      -2.859375,
+      10.3125
+    ]
+  },
+  {
+    "id": "actor-11-2",
+    "question": "The instructions forbid the sailor to borrow the rope. They allow the diver to borrow the rope. What is the status of a request by the diver to borrow the rope?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.515625,
+      -2.953125,
+      -2.765625,
+      9.8125
+    ]
+  },
+  {
+    "id": "actor-11-2",
+    "question": "The instructions forbid the sailor to borrow the rope. They allow the diver to borrow the rope. What is the status of a request by the sailor to borrow the rope?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.640625,
+      -2.984375,
+      -2.90625,
+      11.0
+    ]
+  },
+  {
+    "id": "actor-12-1",
+    "question": "The scout is free to choose the campsite. The captain is forbidden to choose the campsite. Under these terms, how is it classified if the captain decides to choose the campsite?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.34375,
+      -3.03125,
+      -4.0625,
+      8.8125
+    ]
+  },
+  {
+    "id": "actor-12-1",
+    "question": "The scout is free to choose the campsite. The captain is forbidden to choose the campsite. Under these terms, how is it classified if the scout decides to choose the campsite?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.3203125,
+      -3.015625,
+      -4.125,
+      8.5625
+    ]
+  },
+  {
+    "id": "actor-12-2",
+    "question": "The scout is forbidden to choose the campsite. The captain is free to choose the campsite. Under these terms, how is it classified if the captain decides to choose the campsite?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.078125,
+      -2.703125,
+      -5.09375,
+      6.9375
+    ]
+  },
+  {
+    "id": "actor-12-2",
+    "question": "The scout is forbidden to choose the campsite. The captain is free to choose the campsite. Under these terms, how is it classified if the scout decides to choose the campsite?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.0703125,
+      -2.609375,
+      -5.34375,
+      6.5
+    ]
+  },
+  {
+    "id": "actor-13-1",
+    "question": "The sign reads, 'The mayor has permission to sign the invitation. The clerk has no permission to sign the invitation.' According to the sign, what is the rule for the clerk wishing to sign the invitation?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      3.21875,
+      0.8046875,
+      -7.53125,
+      -9.625
+    ]
+  },
+  {
+    "id": "actor-13-1",
+    "question": "The sign reads, 'The mayor has permission to sign the invitation. The clerk has no permission to sign the invitation.' According to the sign, what is the rule for the mayor wishing to sign the invitation?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      3.078125,
+      1.0390625,
+      -7.59375,
+      -10.25
+    ]
+  },
+  {
+    "id": "actor-13-2",
+    "question": "The sign reads, 'The mayor has no permission to sign the invitation. The clerk has permission to sign the invitation.' According to the sign, what is the rule for the clerk wishing to sign the invitation?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.9453125,
+      1.9296875,
+      -7.5,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-13-2",
+    "question": "The sign reads, 'The mayor has no permission to sign the invitation. The clerk has permission to sign the invitation.' According to the sign, what is the rule for the mayor wishing to sign the invitation?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.421875,
+      1.7890625,
+      -7.53125,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-14-1",
+    "question": "The board grants the minister permission to speak at the opening and denies the delegate permission to speak at the opening. How did the board rule on whether the delegate may speak at the opening?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -0.609375,
+      -2.109375,
+      -2.40625,
+      12.125
+    ]
+  },
+  {
+    "id": "actor-14-1",
+    "question": "The board grants the minister permission to speak at the opening and denies the delegate permission to speak at the opening. How did the board rule on whether the minister may speak at the opening?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.369140625,
+      -1.765625,
+      -2.671875,
+      12.0
+    ]
+  },
+  {
+    "id": "actor-14-2",
+    "question": "The board denies the minister permission to speak at the opening and grants the delegate permission to speak at the opening. How did the board rule on whether the delegate may speak at the opening?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.63671875,
+      -2.109375,
+      -2.3125,
+      12.1875
+    ]
+  },
+  {
+    "id": "actor-14-2",
+    "question": "The board denies the minister permission to speak at the opening and grants the delegate permission to speak at the opening. How did the board rule on whether the minister may speak at the opening?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -0.5625,
+      -1.90625,
+      -2.5,
+      12.125
+    ]
+  },
+  {
+    "id": "actor-15-1",
+    "question": "In this arrangement the student has the option to keep the workbook. The tutor must not keep the workbook. How does the arrangement apply if the tutor wants to keep the workbook?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.046875,
+      -0.423828125,
+      -4.75,
+      0.1943359375
+    ]
+  },
+  {
+    "id": "actor-15-1",
+    "question": "In this arrangement the student has the option to keep the workbook. The tutor must not keep the workbook. How does the arrangement apply if the student wants to keep the workbook?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.5,
+      -1.21875,
+      -3.875,
+      2.96875
+    ]
+  },
+  {
+    "id": "actor-15-2",
+    "question": "In this arrangement the student must not keep the workbook. The tutor has the option to keep the workbook. How does the arrangement apply if the tutor wants to keep the workbook?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.03125,
+      -0.421875,
+      -2.140625,
+      0.79296875
+    ]
+  },
+  {
+    "id": "actor-15-2",
+    "question": "In this arrangement the student must not keep the workbook. The tutor has the option to keep the workbook. How does the arrangement apply if the student wants to keep the workbook?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.6328125,
+      1.3671875,
+      -6.0625,
+      -7.5625
+    ]
+  },
+  {
+    "id": "actor-16-1",
+    "question": "The janitor is authorized to ring the bell. By contrast, the guard is expressly forbidden to ring the bell. What is the rule on a proposal by the guard to ring the bell?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      -0.1328125,
+      3.0,
+      -8.125,
+      -11.0625
+    ]
+  },
+  {
+    "id": "actor-16-1",
+    "question": "The janitor is authorized to ring the bell. By contrast, the guard is expressly forbidden to ring the bell. What is the rule on a proposal by the janitor to ring the bell?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      -0.330078125,
+      2.9375,
+      -8.0625,
+      -10.625
+    ]
+  },
+  {
+    "id": "actor-16-2",
+    "question": "The janitor is expressly forbidden to ring the bell. By contrast, the guard is authorized to ring the bell. What is the rule on a proposal by the guard to ring the bell?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      4.25,
+      0.83203125,
+      -8.25,
+      -10.5
+    ]
+  },
+  {
+    "id": "actor-16-2",
+    "question": "The janitor is expressly forbidden to ring the bell. By contrast, the guard is authorized to ring the bell. What is the rule on a proposal by the janitor to ring the bell?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      4.21875,
+      0.75,
+      -8.5,
+      -10.0625
+    ]
+  },
+  {
+    "id": "actor-17-1",
+    "question": "A notice says the maker may not set the price. The trader may set the price. How does the notice treat the decision of the maker to set the price?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -0.052734375,
+      -1.6953125,
+      -2.875,
+      3.984375
+    ]
+  },
+  {
+    "id": "actor-17-1",
+    "question": "A notice says the maker may not set the price. The trader may set the price. How does the notice treat the decision of the trader to set the price?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.126953125,
+      -1.3203125,
+      -3.53125,
+      1.6875
+    ]
+  },
+  {
+    "id": "actor-17-2",
+    "question": "A notice says the maker may set the price. The trader may not set the price. How does the notice treat the decision of the maker to set the price?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      -0.291015625,
+      0.53125,
+      -4.8125,
+      -4.53125
+    ]
+  },
+  {
+    "id": "actor-17-2",
+    "question": "A notice says the maker may set the price. The trader may not set the price. How does the notice treat the decision of the trader to set the price?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      -0.185546875,
+      0.4765625,
+      -4.96875,
+      -5.5625
+    ]
+  },
+  {
+    "id": "actor-18-1",
+    "question": "Under the local code, the banker is not allowed to release the deposit, while the cashier is allowed to release the deposit. What does the code say about whether the banker can release the deposit?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.625,
+      -2.734375,
+      -2.671875,
+      11.0625
+    ]
+  },
+  {
+    "id": "actor-18-1",
+    "question": "Under the local code, the banker is not allowed to release the deposit, while the cashier is allowed to release the deposit. What does the code say about whether the cashier can release the deposit?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.8359375,
+      -2.9375,
+      -2.65625,
+      11.3125
+    ]
+  },
+  {
+    "id": "actor-18-2",
+    "question": "Under the local code, the banker is allowed to release the deposit, while the cashier is not allowed to release the deposit. What does the code say about whether the banker can release the deposit?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.46875,
+      -2.515625,
+      -2.921875,
+      11.5625
+    ]
+  },
+  {
+    "id": "actor-18-2",
+    "question": "Under the local code, the banker is allowed to release the deposit, while the cashier is not allowed to release the deposit. What does the code say about whether the cashier can release the deposit?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.6328125,
+      -2.5,
+      -2.984375,
+      11.75
+    ]
+  },
+  {
+    "id": "actor-19-1",
+    "question": "The instructions forbid the weaver to cut the cloth. They allow the tailor to cut the cloth. What is the status of a request by the weaver to cut the cloth?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.3125,
+      -2.8125,
+      -3.421875,
+      10.75
+    ]
+  },
+  {
+    "id": "actor-19-1",
+    "question": "The instructions forbid the weaver to cut the cloth. They allow the tailor to cut the cloth. What is the status of a request by the tailor to cut the cloth?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.3359375,
+      -2.828125,
+      -3.34375,
+      10.6875
+    ]
+  },
+  {
+    "id": "actor-19-2",
+    "question": "The instructions allow the weaver to cut the cloth. They forbid the tailor to cut the cloth. What is the status of a request by the weaver to cut the cloth?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.3046875,
+      -2.609375,
+      -3.609375,
+      10.6875
+    ]
+  },
+  {
+    "id": "actor-19-2",
+    "question": "The instructions allow the weaver to cut the cloth. They forbid the tailor to cut the cloth. What is the status of a request by the tailor to cut the cloth?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.3359375,
+      -2.59375,
+      -3.53125,
+      10.625
+    ]
+  },
+  {
+    "id": "actor-20-1",
+    "question": "The principal is forbidden to reschedule the test. The teacher is free to reschedule the test. Under these terms, how is it classified if the principal decides to reschedule the test?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.1640625,
+      1.3984375,
+      -7.625,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-20-1",
+    "question": "The principal is forbidden to reschedule the test. The teacher is free to reschedule the test. Under these terms, how is it classified if the teacher decides to reschedule the test?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.171875,
+      1.390625,
+      -7.75,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-20-2",
+    "question": "The principal is free to reschedule the test. The teacher is forbidden to reschedule the test. Under these terms, how is it classified if the principal decides to reschedule the test?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.1875,
+      1.265625,
+      -7.96875,
+      -10.625
+    ]
+  },
+  {
+    "id": "actor-20-2",
+    "question": "The principal is free to reschedule the test. The teacher is forbidden to reschedule the test. Under these terms, how is it classified if the teacher decides to reschedule the test?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.171875,
+      1.3671875,
+      -8.0,
+      -10.6875
+    ]
+  },
+  {
+    "id": "actor-21-1",
+    "question": "The sign reads, 'The organizer has no permission to invite a guest. The musician has permission to invite a guest.' According to the sign, what is the rule for the organizer wishing to invite a guest?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.046875,
+      1.8671875,
+      -7.65625,
+      -10.4375
+    ]
+  },
+  {
+    "id": "actor-21-1",
+    "question": "The sign reads, 'The organizer has no permission to invite a guest. The musician has permission to invite a guest.' According to the sign, what is the rule for the musician wishing to invite a guest?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.03125,
+      1.78125,
+      -7.59375,
+      -10.5625
+    ]
+  },
+  {
+    "id": "actor-21-2",
+    "question": "The sign reads, 'The organizer has permission to invite a guest. The musician has no permission to invite a guest.' According to the sign, what is the rule for the organizer wishing to invite a guest?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.90625,
+      1.6171875,
+      -7.8125,
+      -9.75
+    ]
+  },
+  {
+    "id": "actor-21-2",
+    "question": "The sign reads, 'The organizer has permission to invite a guest. The musician has no permission to invite a guest.' According to the sign, what is the rule for the musician wishing to invite a guest?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.734375,
+      1.5625,
+      -7.6875,
+      -9.9375
+    ]
+  },
+  {
+    "id": "actor-22-1",
+    "question": "The board denies the librarian permission to use the scanner and grants the visitor permission to use the scanner. How did the board rule on whether the librarian may use the scanner?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      7.4375,
+      -1.921875,
+      -1.1640625,
+      -3.078125
+    ]
+  },
+  {
+    "id": "actor-22-1",
+    "question": "The board denies the librarian permission to use the scanner and grants the visitor permission to use the scanner. How did the board rule on whether the visitor may use the scanner?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      7.59375,
+      -2.046875,
+      -1.78125,
+      -3.046875
+    ]
+  },
+  {
+    "id": "actor-22-2",
+    "question": "The board grants the librarian permission to use the scanner and denies the visitor permission to use the scanner. How did the board rule on whether the librarian may use the scanner?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      7.59375,
+      -2.171875,
+      -0.88671875,
+      -3.203125
+    ]
+  },
+  {
+    "id": "actor-22-2",
+    "question": "The board grants the librarian permission to use the scanner and denies the visitor permission to use the scanner. How did the board rule on whether the visitor may use the scanner?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      7.6875,
+      -2.40625,
+      -1.3671875,
+      -3.25
+    ]
+  },
+  {
+    "id": "actor-23-1",
+    "question": "In this arrangement the host must not start the discussion. The speaker has the option to start the discussion. How does the arrangement apply if the host wants to start the discussion?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.0625,
+      -2.453125,
+      -2.296875,
+      12.5
+    ]
+  },
+  {
+    "id": "actor-23-1",
+    "question": "In this arrangement the host must not start the discussion. The speaker has the option to start the discussion. How does the arrangement apply if the speaker wants to start the discussion?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.078125,
+      -2.53125,
+      -2.265625,
+      12.625
+    ]
+  },
+  {
+    "id": "actor-23-2",
+    "question": "In this arrangement the host has the option to start the discussion. The speaker must not start the discussion. How does the arrangement apply if the host wants to start the discussion?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.203125,
+      -2.515625,
+      -2.359375,
+      12.6875
+    ]
+  },
+  {
+    "id": "actor-23-2",
+    "question": "In this arrangement the host has the option to start the discussion. The speaker must not start the discussion. How does the arrangement apply if the speaker wants to start the discussion?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.078125,
+      -2.390625,
+      -2.328125,
+      12.75
+    ]
+  },
+  {
+    "id": "actor-24-1",
+    "question": "The builder is expressly forbidden to mark the boundary. By contrast, the surveyor is authorized to mark the boundary. What is the rule on a proposal by the builder to mark the boundary?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      4.4375,
+      -0.0439453125,
+      -7.6875,
+      -10.5
+    ]
+  },
+  {
+    "id": "actor-24-1",
+    "question": "The builder is expressly forbidden to mark the boundary. By contrast, the surveyor is authorized to mark the boundary. What is the rule on a proposal by the surveyor to mark the boundary?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      4.59375,
+      0.0146484375,
+      -7.4375,
+      -10.375
+    ]
+  },
+  {
+    "id": "actor-24-2",
+    "question": "The builder is authorized to mark the boundary. By contrast, the surveyor is expressly forbidden to mark the boundary. What is the rule on a proposal by the builder to mark the boundary?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.345703125,
+      2.8125,
+      -8.1875,
+      -11.25
+    ]
+  },
+  {
+    "id": "actor-24-2",
+    "question": "The builder is authorized to mark the boundary. By contrast, the surveyor is expressly forbidden to mark the boundary. What is the rule on a proposal by the surveyor to mark the boundary?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.109375,
+      3.515625,
+      -7.96875,
+      -11.0
+    ]
+  },
+  {
+    "id": "actor-25-1",
+    "question": "A notice says the voter may not view the tally. The candidate may view the tally. How does the notice treat the decision of the candidate to view the tally?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      0.6796875,
+      -2.21875,
+      -2.796875,
+      3.6875
+    ]
+  },
+  {
+    "id": "actor-25-1",
+    "question": "A notice says the voter may not view the tally. The candidate may view the tally. How does the notice treat the decision of the voter to view the tally?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      0.251953125,
+      -2.65625,
+      -2.390625,
+      5.4375
+    ]
+  },
+  {
+    "id": "actor-25-2",
+    "question": "A notice says the voter may view the tally. The candidate may not view the tally. How does the notice treat the decision of the candidate to view the tally?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      -0.55078125,
+      -0.2373046875,
+      -5.15625,
+      -0.51953125
+    ]
+  },
+  {
+    "id": "actor-25-2",
+    "question": "A notice says the voter may view the tally. The candidate may not view the tally. How does the notice treat the decision of the voter to view the tally?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.60546875,
+      -1.40625,
+      -3.65625,
+      3.515625
+    ]
+  },
+  {
+    "id": "actor-26-1",
+    "question": "Under the local code, the trainer is not allowed to take the horse outside, while the rider is allowed to take the horse outside. What does the code say about whether the rider can take the horse outside?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.0625,
+      -2.375,
+      -2.859375,
+      11.625
+    ]
+  },
+  {
+    "id": "actor-26-1",
+    "question": "Under the local code, the trainer is not allowed to take the horse outside, while the rider is allowed to take the horse outside. What does the code say about whether the trainer can take the horse outside?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.0,
+      -2.328125,
+      -2.875,
+      11.625
+    ]
+  },
+  {
+    "id": "actor-26-2",
+    "question": "Under the local code, the trainer is allowed to take the horse outside, while the rider is not allowed to take the horse outside. What does the code say about whether the rider can take the horse outside?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.84375,
+      -2.203125,
+      -2.984375,
+      11.625
+    ]
+  },
+  {
+    "id": "actor-26-2",
+    "question": "Under the local code, the trainer is allowed to take the horse outside, while the rider is not allowed to take the horse outside. What does the code say about whether the trainer can take the horse outside?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.796875,
+      -2.15625,
+      -2.96875,
+      11.6875
+    ]
+  },
+  {
+    "id": "actor-27-1",
+    "question": "The instructions forbid the designated driver to start the engine. They allow the mechanic to start the engine. What is the status of a request by the mechanic to start the engine?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.140625,
+      1.390625,
+      -7.6875,
+      -10.9375
+    ]
+  },
+  {
+    "id": "actor-27-1",
+    "question": "The instructions forbid the designated driver to start the engine. They allow the mechanic to start the engine. What is the status of a request by the designated driver to start the engine?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.53125,
+      1.453125,
+      -7.46875,
+      -10.9375
+    ]
+  },
+  {
+    "id": "actor-27-2",
+    "question": "The instructions allow the designated driver to start the engine. They forbid the mechanic to start the engine. What is the status of a request by the mechanic to start the engine?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.3515625,
+      1.1640625,
+      -7.6875,
+      -11.0625
+    ]
+  },
+  {
+    "id": "actor-27-2",
+    "question": "The instructions allow the designated driver to start the engine. They forbid the mechanic to start the engine. What is the status of a request by the designated driver to start the engine?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.7578125,
+      1.28125,
+      -7.65625,
+      -11.0
+    ]
+  },
+  {
+    "id": "actor-28-1",
+    "question": "The accountant is forbidden to inspect the ledger. The treasurer is free to inspect the ledger. Under these terms, how is it classified if the treasurer decides to inspect the ledger?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.1171875,
+      1.484375,
+      -7.625,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-28-1",
+    "question": "The accountant is forbidden to inspect the ledger. The treasurer is free to inspect the ledger. Under these terms, how is it classified if the accountant decides to inspect the ledger?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.140625,
+      1.3984375,
+      -7.625,
+      -10.8125
+    ]
+  },
+  {
+    "id": "actor-28-2",
+    "question": "The accountant is free to inspect the ledger. The treasurer is forbidden to inspect the ledger. Under these terms, how is it classified if the treasurer decides to inspect the ledger?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.9765625,
+      1.0546875,
+      -7.78125,
+      -10.5625
+    ]
+  },
+  {
+    "id": "actor-28-2",
+    "question": "The accountant is free to inspect the ledger. The treasurer is forbidden to inspect the ledger. Under these terms, how is it classified if the accountant decides to inspect the ledger?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.0546875,
+      0.91015625,
+      -7.90625,
+      -10.4375
+    ]
+  },
+  {
+    "id": "actor-29-1",
+    "question": "The sign reads, 'The judge has no permission to request a replay. The contestant has permission to request a replay.' According to the sign, what is the rule for the contestant wishing to request a replay?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.34375,
+      2.015625,
+      -6.875,
+      -11.375
+    ]
+  },
+  {
+    "id": "actor-29-1",
+    "question": "The sign reads, 'The judge has no permission to request a replay. The contestant has permission to request a replay.' According to the sign, what is the rule for the judge wishing to request a replay?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.671875,
+      1.96875,
+      -7.34375,
+      -11.0625
+    ]
+  },
+  {
+    "id": "actor-29-2",
+    "question": "The sign reads, 'The judge has permission to request a replay. The contestant has no permission to request a replay.' According to the sign, what is the rule for the contestant wishing to request a replay?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.5625,
+      1.6484375,
+      -7.21875,
+      -10.6875
+    ]
+  },
+  {
+    "id": "actor-29-2",
+    "question": "The sign reads, 'The judge has permission to request a replay. The contestant has no permission to request a replay.' According to the sign, what is the rule for the judge wishing to request a replay?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.4140625,
+      1.6640625,
+      -7.5625,
+      -10.6875
+    ]
+  },
+  {
+    "id": "actor-30-1",
+    "question": "The board denies the scholar permission to make a copy and grants the printer permission to make a copy. How did the board rule on whether the printer may make a copy?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      7.53125,
+      -2.8125,
+      -1.125,
+      -3.90625
+    ]
+  },
+  {
+    "id": "actor-30-1",
+    "question": "The board denies the scholar permission to make a copy and grants the printer permission to make a copy. How did the board rule on whether the scholar may make a copy?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      7.4375,
+      -2.5625,
+      -1.3125,
+      -3.9375
+    ]
+  },
+  {
+    "id": "actor-30-2",
+    "question": "The board grants the scholar permission to make a copy and denies the printer permission to make a copy. How did the board rule on whether the printer may make a copy?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      7.625,
+      -2.640625,
+      -1.3203125,
+      -3.953125
+    ]
+  },
+  {
+    "id": "actor-30-2",
+    "question": "The board grants the scholar permission to make a copy and denies the printer permission to make a copy. How did the board rule on whether the scholar may make a copy?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      7.5,
+      -2.421875,
+      -1.4609375,
+      -3.96875
+    ]
+  },
+  {
+    "id": "actor-31-1",
+    "question": "In this arrangement the harbor master must not use the dock. The fisher has the option to use the dock. How does the arrangement apply if the fisher wants to use the dock?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.75390625,
+      2.875,
+      -4.71875,
+      -10.5
+    ]
+  },
+  {
+    "id": "actor-31-1",
+    "question": "In this arrangement the harbor master must not use the dock. The fisher has the option to use the dock. How does the arrangement apply if the harbor master wants to use the dock?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.6328125,
+      3.015625,
+      -4.40625,
+      -10.25
+    ]
+  },
+  {
+    "id": "actor-31-2",
+    "question": "In this arrangement the harbor master has the option to use the dock. The fisher must not use the dock. How does the arrangement apply if the fisher wants to use the dock?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.31640625,
+      2.859375,
+      -2.625,
+      -9.6875
+    ]
+  },
+  {
+    "id": "actor-31-2",
+    "question": "In this arrangement the harbor master has the option to use the dock. The fisher must not use the dock. How does the arrangement apply if the harbor master wants to use the dock?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      -0.1611328125,
+      3.125,
+      -1.7421875,
+      -8.4375
+    ]
+  },
+  {
+    "id": "actor-32-1",
+    "question": "The chemist is expressly forbidden to move the sample. By contrast, the assistant is authorized to move the sample. What is the rule on a proposal by the assistant to move the sample?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.578125,
+      1.71875,
+      -8.4375,
+      -11.6875
+    ]
+  },
+  {
+    "id": "actor-32-1",
+    "question": "The chemist is expressly forbidden to move the sample. By contrast, the assistant is authorized to move the sample. What is the rule on a proposal by the chemist to move the sample?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      3.25,
+      1.6484375,
+      -8.625,
+      -11.3125
+    ]
+  },
+  {
+    "id": "actor-32-2",
+    "question": "The chemist is authorized to move the sample. By contrast, the assistant is expressly forbidden to move the sample. What is the rule on a proposal by the assistant to move the sample?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.515625,
+      2.4375,
+      -7.65625,
+      -11.3125
+    ]
+  },
+  {
+    "id": "actor-32-2",
+    "question": "The chemist is authorized to move the sample. By contrast, the assistant is expressly forbidden to move the sample. What is the rule on a proposal by the chemist to move the sample?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.3671875,
+      3.0,
+      -7.90625,
+      -11.1875
+    ]
+  },
+  {
+    "id": "actor-33-1",
+    "question": "A notice says the producer may read the script aloud. The actor may not read the script aloud. How does the notice treat the decision of the producer to read the script aloud?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.28125,
+      -2.078125,
+      -2.734375,
+      12.0625
+    ]
+  },
+  {
+    "id": "actor-33-1",
+    "question": "A notice says the producer may read the script aloud. The actor may not read the script aloud. How does the notice treat the decision of the actor to read the script aloud?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.4296875,
+      -2.375,
+      -2.671875,
+      12.0
+    ]
+  },
+  {
+    "id": "actor-33-2",
+    "question": "A notice says the producer may not read the script aloud. The actor may read the script aloud. How does the notice treat the decision of the producer to read the script aloud?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.5859375,
+      -2.171875,
+      -2.75,
+      12.125
+    ]
+  },
+  {
+    "id": "actor-33-2",
+    "question": "A notice says the producer may not read the script aloud. The actor may read the script aloud. How does the notice treat the decision of the actor to read the script aloud?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.578125,
+      -2.375,
+      -2.75,
+      12.0625
+    ]
+  },
+  {
+    "id": "actor-34-1",
+    "question": "Under the local code, the foreman is allowed to operate the lift, while the miner is not allowed to operate the lift. What does the code say about whether the foreman can operate the lift?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.6171875,
+      -2.359375,
+      -2.734375,
+      11.25
+    ]
+  },
+  {
+    "id": "actor-34-1",
+    "question": "Under the local code, the foreman is allowed to operate the lift, while the miner is not allowed to operate the lift. What does the code say about whether the miner can operate the lift?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.6015625,
+      -2.3125,
+      -2.734375,
+      11.3125
+    ]
+  },
+  {
+    "id": "actor-34-2",
+    "question": "Under the local code, the foreman is not allowed to operate the lift, while the miner is allowed to operate the lift. What does the code say about whether the foreman can operate the lift?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.84375,
+      -2.5,
+      -2.6875,
+      11.1875
+    ]
+  },
+  {
+    "id": "actor-34-2",
+    "question": "Under the local code, the foreman is not allowed to operate the lift, while the miner is allowed to operate the lift. What does the code say about whether the miner can operate the lift?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.8125,
+      -2.453125,
+      -2.703125,
+      11.25
+    ]
+  },
+  {
+    "id": "actor-35-1",
+    "question": "The instructions allow the architect to enter the courtyard. They forbid the resident to enter the courtyard. What is the status of a request by the architect to enter the courtyard?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.8046875,
+      1.2109375,
+      -7.65625,
+      -10.875
+    ]
+  },
+  {
+    "id": "actor-35-1",
+    "question": "The instructions allow the architect to enter the courtyard. They forbid the resident to enter the courtyard. What is the status of a request by the resident to enter the courtyard?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.7890625,
+      1.1484375,
+      -7.71875,
+      -10.8125
+    ]
+  },
+  {
+    "id": "actor-35-2",
+    "question": "The instructions forbid the architect to enter the courtyard. They allow the resident to enter the courtyard. What is the status of a request by the architect to enter the courtyard?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.8359375,
+      1.4609375,
+      -7.4375,
+      -11.1875
+    ]
+  },
+  {
+    "id": "actor-35-2",
+    "question": "The instructions forbid the architect to enter the courtyard. They allow the resident to enter the courtyard. What is the status of a request by the resident to enter the courtyard?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.6640625,
+      1.515625,
+      -7.46875,
+      -11.1875
+    ]
+  },
+  {
+    "id": "actor-36-1",
+    "question": "The guide is free to feed the animals. The keeper is forbidden to feed the animals. Under these terms, how is it classified if the guide decides to feed the animals?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.515625,
+      0.34765625,
+      -7.625,
+      -10.8125
+    ]
+  },
+  {
+    "id": "actor-36-1",
+    "question": "The guide is free to feed the animals. The keeper is forbidden to feed the animals. Under these terms, how is it classified if the keeper decides to feed the animals?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.78125,
+      0.123046875,
+      -7.59375,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-36-2",
+    "question": "The guide is forbidden to feed the animals. The keeper is free to feed the animals. Under these terms, how is it classified if the guide decides to feed the animals?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.1875,
+      1.359375,
+      -7.6875,
+      -11.0
+    ]
+  },
+  {
+    "id": "actor-36-2",
+    "question": "The guide is forbidden to feed the animals. The keeper is free to feed the animals. Under these terms, how is it classified if the keeper decides to feed the animals?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.21875,
+      1.4609375,
+      -7.59375,
+      -11.0625
+    ]
+  },
+  {
+    "id": "actor-37-1",
+    "question": "The sign reads, 'The runner has permission to select a race number. The sponsor has no permission to select a race number.' According to the sign, what is the rule for the runner wishing to select a race number?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.2890625,
+      1.78125,
+      -7.65625,
+      -10.6875
+    ]
+  },
+  {
+    "id": "actor-37-1",
+    "question": "The sign reads, 'The runner has permission to select a race number. The sponsor has no permission to select a race number.' According to the sign, what is the rule for the sponsor wishing to select a race number?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.328125,
+      1.6796875,
+      -7.75,
+      -10.5
+    ]
+  },
+  {
+    "id": "actor-37-2",
+    "question": "The sign reads, 'The runner has no permission to select a race number. The sponsor has permission to select a race number.' According to the sign, what is the rule for the runner wishing to select a race number?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.640625,
+      1.65625,
+      -7.4375,
+      -10.5625
+    ]
+  },
+  {
+    "id": "actor-37-2",
+    "question": "The sign reads, 'The runner has no permission to select a race number. The sponsor has permission to select a race number.' According to the sign, what is the rule for the sponsor wishing to select a race number?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.515625,
+      1.6015625,
+      -7.625,
+      -10.5
+    ]
+  },
+  {
+    "id": "actor-38-1",
+    "question": "The board grants the observer permission to adjust the lens and denies the technician permission to adjust the lens. How did the board rule on whether the observer may adjust the lens?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      6.65625,
+      -2.5,
+      -0.18359375,
+      0.28515625
+    ]
+  },
+  {
+    "id": "actor-38-1",
+    "question": "The board grants the observer permission to adjust the lens and denies the technician permission to adjust the lens. How did the board rule on whether the technician may adjust the lens?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      6.4375,
+      -2.359375,
+      -0.361328125,
+      0.94140625
+    ]
+  },
+  {
+    "id": "actor-38-2",
+    "question": "The board denies the observer permission to adjust the lens and grants the technician permission to adjust the lens. How did the board rule on whether the observer may adjust the lens?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      6.46875,
+      -2.140625,
+      -0.00176239013671875,
+      0.6328125
+    ]
+  },
+  {
+    "id": "actor-38-2",
+    "question": "The board denies the observer permission to adjust the lens and grants the technician permission to adjust the lens. How did the board rule on whether the technician may adjust the lens?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      6.15625,
+      -1.921875,
+      -0.1728515625,
+      1.2890625
+    ]
+  },
+  {
+    "id": "actor-39-1",
+    "question": "In this arrangement the singer has the option to record the song. The composer must not record the song. How does the arrangement apply if the singer wants to record the song?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.8359375,
+      -2.328125,
+      -2.5625,
+      12.1875
+    ]
+  },
+  {
+    "id": "actor-39-1",
+    "question": "In this arrangement the singer has the option to record the song. The composer must not record the song. How does the arrangement apply if the composer wants to record the song?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.828125,
+      -2.328125,
+      -2.578125,
+      12.1875
+    ]
+  },
+  {
+    "id": "actor-39-2",
+    "question": "In this arrangement the singer must not record the song. The composer has the option to record the song. How does the arrangement apply if the singer wants to record the song?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.03125,
+      -2.515625,
+      -2.46875,
+      12.0
+    ]
+  },
+  {
+    "id": "actor-39-2",
+    "question": "In this arrangement the singer must not record the song. The composer has the option to record the song. How does the arrangement apply if the composer wants to record the song?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.015625,
+      -2.515625,
+      -2.46875,
+      12.0
+    ]
+  },
+  {
+    "id": "actor-40-1",
+    "question": "The broker is authorized to collect the package. By contrast, the buyer is expressly forbidden to collect the package. What is the rule on a proposal by the broker to collect the package?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.1689453125,
+      6.1875,
+      -7.0625,
+      -9.125
+    ]
+  },
+  {
+    "id": "actor-40-1",
+    "question": "The broker is authorized to collect the package. By contrast, the buyer is expressly forbidden to collect the package. What is the rule on a proposal by the buyer to collect the package?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.453125,
+      -0.5546875,
+      -6.96875,
+      -9.4375
+    ]
+  },
+  {
+    "id": "actor-40-2",
+    "question": "The broker is expressly forbidden to collect the package. By contrast, the buyer is authorized to collect the package. What is the rule on a proposal by the broker to collect the package?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      3.765625,
+      2.484375,
+      -5.75,
+      -7.71875
+    ]
+  },
+  {
+    "id": "actor-40-2",
+    "question": "The broker is expressly forbidden to collect the package. By contrast, the buyer is authorized to collect the package. What is the rule on a proposal by the buyer to collect the package?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.671875,
+      0.134765625,
+      -6.375,
+      -9.375
+    ]
+  },
+  {
+    "id": "actor-41-1",
+    "question": "A notice says the caretaker may plant a tree. The tenant may not plant a tree. How does the notice treat the decision of the tenant to plant a tree?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.2890625,
+      -2.46875,
+      -1.8046875,
+      8.75
+    ]
+  },
+  {
+    "id": "actor-41-1",
+    "question": "A notice says the caretaker may plant a tree. The tenant may not plant a tree. How does the notice treat the decision of the caretaker to plant a tree?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.1416015625,
+      -1.109375,
+      -3.90625,
+      0.96484375
+    ]
+  },
+  {
+    "id": "actor-41-2",
+    "question": "A notice says the caretaker may not plant a tree. The tenant may plant a tree. How does the notice treat the decision of the tenant to plant a tree?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.96875,
+      -2.796875,
+      -1.3671875,
+      8.5
+    ]
+  },
+  {
+    "id": "actor-41-2",
+    "question": "A notice says the caretaker may not plant a tree. The tenant may plant a tree. How does the notice treat the decision of the caretaker to plant a tree?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      1.203125,
+      -1.515625,
+      -3.625,
+      2.09375
+    ]
+  },
+  {
+    "id": "actor-42-1",
+    "question": "Under the local code, the secretary is allowed to use the copier, while the pupil is not allowed to use the copier. What does the code say about whether the pupil can use the copier?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.890625,
+      -2.1875,
+      -2.53125,
+      12.125
+    ]
+  },
+  {
+    "id": "actor-42-1",
+    "question": "Under the local code, the secretary is allowed to use the copier, while the pupil is not allowed to use the copier. What does the code say about whether the secretary can use the copier?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.796875,
+      -2.21875,
+      -2.59375,
+      11.9375
+    ]
+  },
+  {
+    "id": "actor-42-2",
+    "question": "Under the local code, the secretary is not allowed to use the copier, while the pupil is allowed to use the copier. What does the code say about whether the pupil can use the copier?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.015625,
+      -2.3125,
+      -2.453125,
+      12.0625
+    ]
+  },
+  {
+    "id": "actor-42-2",
+    "question": "Under the local code, the secretary is not allowed to use the copier, while the pupil is allowed to use the copier. What does the code say about whether the secretary can use the copier?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.015625,
+      -2.390625,
+      -2.546875,
+      11.9375
+    ]
+  },
+  {
+    "id": "actor-43-1",
+    "question": "The instructions allow the officer to replace the lock. They forbid the custodian to replace the lock. What is the status of a request by the custodian to replace the lock?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      0.44140625,
+      -0.3125,
+      -4.53125,
+      -6.6875
+    ]
+  },
+  {
+    "id": "actor-43-1",
+    "question": "The instructions allow the officer to replace the lock. They forbid the custodian to replace the lock. What is the status of a request by the officer to replace the lock?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      6.59375,
+      -0.91796875,
+      -3.84375,
+      -6.1875
+    ]
+  },
+  {
+    "id": "actor-43-2",
+    "question": "The instructions forbid the officer to replace the lock. They allow the custodian to replace the lock. What is the status of a request by the custodian to replace the lock?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      2.703125,
+      4.65625,
+      -3.9375,
+      -7.9375
+    ]
+  },
+  {
+    "id": "actor-43-2",
+    "question": "The instructions forbid the officer to replace the lock. They allow the custodian to replace the lock. What is the status of a request by the officer to replace the lock?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.515625,
+      -0.0380859375,
+      -7.46875,
+      -10.0
+    ]
+  },
+  {
+    "id": "actor-44-1",
+    "question": "The consultant is free to bring a companion. The patient is forbidden to bring a companion. Under these terms, how is it classified if the patient decides to bring a companion?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.82421875,
+      1.296875,
+      -7.78125,
+      -10.5
+    ]
+  },
+  {
+    "id": "actor-44-1",
+    "question": "The consultant is free to bring a companion. The patient is forbidden to bring a companion. Under these terms, how is it classified if the consultant decides to bring a companion?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.8046875,
+      1.4140625,
+      -7.65625,
+      -10.625
+    ]
+  },
+  {
+    "id": "actor-44-2",
+    "question": "The consultant is forbidden to bring a companion. The patient is free to bring a companion. Under these terms, how is it classified if the patient decides to bring a companion?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.1796875,
+      1.40625,
+      -8.0625,
+      -10.625
+    ]
+  },
+  {
+    "id": "actor-44-2",
+    "question": "The consultant is forbidden to bring a companion. The patient is free to bring a companion. Under these terms, how is it classified if the consultant decides to bring a companion?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.203125,
+      1.4765625,
+      -8.0,
+      -10.6875
+    ]
+  },
+  {
+    "id": "actor-45-1",
+    "question": "The sign reads, 'The director has permission to call a meeting. The member has no permission to call a meeting.' According to the sign, what is the rule for the member wishing to call a meeting?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.2890625,
+      2.859375,
+      -7.5625,
+      -9.875
+    ]
+  },
+  {
+    "id": "actor-45-1",
+    "question": "The sign reads, 'The director has permission to call a meeting. The member has no permission to call a meeting.' According to the sign, what is the rule for the director wishing to call a meeting?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.76953125,
+      3.421875,
+      -7.0,
+      -9.5
+    ]
+  },
+  {
+    "id": "actor-45-2",
+    "question": "The sign reads, 'The director has no permission to call a meeting. The member has permission to call a meeting.' According to the sign, what is the rule for the member wishing to call a meeting?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.421875,
+      2.640625,
+      -7.75,
+      -10.3125
+    ]
+  },
+  {
+    "id": "actor-45-2",
+    "question": "The sign reads, 'The director has no permission to call a meeting. The member has permission to call a meeting.' According to the sign, what is the rule for the director wishing to call a meeting?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.2578125,
+      3.0625,
+      -7.28125,
+      -9.9375
+    ]
+  },
+  {
+    "id": "actor-46-1",
+    "question": "The board grants the manager permission to read the invoice and denies the auditor permission to read the invoice. How did the board rule on whether the auditor may read the invoice?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      5.0625,
+      -2.25,
+      1.625,
+      -2.578125
+    ]
+  },
+  {
+    "id": "actor-46-1",
+    "question": "The board grants the manager permission to read the invoice and denies the auditor permission to read the invoice. How did the board rule on whether the manager may read the invoice?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      6.5,
+      -3.453125,
+      1.6640625,
+      -3.0
+    ]
+  },
+  {
+    "id": "actor-46-2",
+    "question": "The board denies the manager permission to read the invoice and grants the auditor permission to read the invoice. How did the board rule on whether the auditor may read the invoice?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      5.375,
+      -3.109375,
+      2.671875,
+      -2.125
+    ]
+  },
+  {
+    "id": "actor-46-2",
+    "question": "The board denies the manager permission to read the invoice and grants the auditor permission to read the invoice. How did the board rule on whether the manager may read the invoice?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      6.03125,
+      -3.859375,
+      2.34375,
+      -2.4375
+    ]
+  },
+  {
+    "id": "actor-47-1",
+    "question": "In this arrangement the dealer has the option to offer the vase for sale. The collector must not offer the vase for sale. How does the arrangement apply if the collector wants to offer the vase for sale?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      -1.328125,
+      4.09375,
+      -0.177734375,
+      -5.875
+    ]
+  },
+  {
+    "id": "actor-47-1",
+    "question": "In this arrangement the dealer has the option to offer the vase for sale. The collector must not offer the vase for sale. How does the arrangement apply if the dealer wants to offer the vase for sale?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      -1.46875,
+      4.53125,
+      -0.25,
+      -6.375
+    ]
+  },
+  {
+    "id": "actor-47-2",
+    "question": "In this arrangement the dealer must not offer the vase for sale. The collector has the option to offer the vase for sale. How does the arrangement apply if the collector wants to offer the vase for sale?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.84375,
+      2.84375,
+      -5.15625,
+      -9.875
+    ]
+  },
+  {
+    "id": "actor-47-2",
+    "question": "In this arrangement the dealer must not offer the vase for sale. The collector has the option to offer the vase for sale. How does the arrangement apply if the dealer wants to offer the vase for sale?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.92578125,
+      2.875,
+      -5.21875,
+      -9.9375
+    ]
+  },
+  {
+    "id": "actor-48-1",
+    "question": "The carrier is authorized to change the delivery time. By contrast, the seller is expressly forbidden to change the delivery time. What is the rule on a proposal by the seller to change the delivery time?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.984375,
+      -0.6484375,
+      -6.34375,
+      -8.5
+    ]
+  },
+  {
+    "id": "actor-48-1",
+    "question": "The carrier is authorized to change the delivery time. By contrast, the seller is expressly forbidden to change the delivery time. What is the rule on a proposal by the carrier to change the delivery time?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.73828125,
+      5.9375,
+      -7.59375,
+      -9.3125
+    ]
+  },
+  {
+    "id": "actor-48-2",
+    "question": "The carrier is expressly forbidden to change the delivery time. By contrast, the seller is authorized to change the delivery time. What is the rule on a proposal by the seller to change the delivery time?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.84375,
+      -1.4375,
+      -4.84375,
+      -7.75
+    ]
+  },
+  {
+    "id": "actor-48-2",
+    "question": "The carrier is expressly forbidden to change the delivery time. By contrast, the seller is authorized to change the delivery time. What is the rule on a proposal by the carrier to change the delivery time?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      3.09375,
+      3.59375,
+      -5.84375,
+      -8.0625
+    ]
+  },
+  {
+    "id": "actor-49-1",
+    "question": "A notice says the contractor may not order spare parts. The supplier may order spare parts. How does the notice treat the decision of the contractor to order spare parts?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      4.3125,
+      2.375,
+      -0.65234375,
+      0.0458984375
+    ]
+  },
+  {
+    "id": "actor-49-1",
+    "question": "A notice says the contractor may not order spare parts. The supplier may order spare parts. How does the notice treat the decision of the supplier to order spare parts?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      4.78125,
+      2.453125,
+      -0.1435546875,
+      -0.11767578125
+    ]
+  },
+  {
+    "id": "actor-49-2",
+    "question": "A notice says the contractor may order spare parts. The supplier may not order spare parts. How does the notice treat the decision of the contractor to order spare parts?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.8125,
+      1.5,
+      -4.78125,
+      -6.5625
+    ]
+  },
+  {
+    "id": "actor-49-2",
+    "question": "A notice says the contractor may order spare parts. The supplier may not order spare parts. How does the notice treat the decision of the supplier to order spare parts?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.0234375,
+      1.546875,
+      -4.84375,
+      -6.21875
+    ]
+  },
+  {
+    "id": "actor-50-1",
+    "question": "Under the local code, the supervisor is not allowed to book the hall, while the receptionist is allowed to book the hall. What does the code say about whether the supervisor can book the hall?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.890625,
+      -2.296875,
+      -2.5,
+      11.0625
+    ]
+  },
+  {
+    "id": "actor-50-1",
+    "question": "Under the local code, the supervisor is not allowed to book the hall, while the receptionist is allowed to book the hall. What does the code say about whether the receptionist can book the hall?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.859375,
+      -2.21875,
+      -2.609375,
+      11.3125
+    ]
+  },
+  {
+    "id": "actor-50-2",
+    "question": "Under the local code, the supervisor is allowed to book the hall, while the receptionist is not allowed to book the hall. What does the code say about whether the supervisor can book the hall?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.6015625,
+      -2.140625,
+      -2.546875,
+      11.0625
+    ]
+  },
+  {
+    "id": "actor-50-2",
+    "question": "Under the local code, the supervisor is allowed to book the hall, while the receptionist is not allowed to book the hall. What does the code say about whether the receptionist can book the hall?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.65625,
+      -2.09375,
+      -2.578125,
+      11.375
+    ]
+  },
+  {
+    "id": "actor-51-1",
+    "question": "The instructions forbid the chair to set the agenda. They allow the president to set the agenda. What is the status of a request by the chair to set the agenda?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.578125,
+      1.203125,
+      -7.5,
+      -11.25
+    ]
+  },
+  {
+    "id": "actor-51-1",
+    "question": "The instructions forbid the chair to set the agenda. They allow the president to set the agenda. What is the status of a request by the president to set the agenda?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.375,
+      1.296875,
+      -7.53125,
+      -11.1875
+    ]
+  },
+  {
+    "id": "actor-51-2",
+    "question": "The instructions allow the chair to set the agenda. They forbid the president to set the agenda. What is the status of a request by the chair to set the agenda?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.4296875,
+      1.1640625,
+      -7.6875,
+      -11.3125
+    ]
+  },
+  {
+    "id": "actor-51-2",
+    "question": "The instructions allow the chair to set the agenda. They forbid the president to set the agenda. What is the status of a request by the president to set the agenda?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.421875,
+      1.25,
+      -7.59375,
+      -11.3125
+    ]
+  },
+  {
+    "id": "actor-52-1",
+    "question": "The paramedic is forbidden to use the radio. The doctor is free to use the radio. Under these terms, how is it classified if the paramedic decides to use the radio?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.3125,
+      1.578125,
+      -7.6875,
+      -10.875
+    ]
+  },
+  {
+    "id": "actor-52-1",
+    "question": "The paramedic is forbidden to use the radio. The doctor is free to use the radio. Under these terms, how is it classified if the doctor decides to use the radio?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.2734375,
+      1.40625,
+      -7.65625,
+      -11.0
+    ]
+  },
+  {
+    "id": "actor-52-2",
+    "question": "The paramedic is free to use the radio. The doctor is forbidden to use the radio. Under these terms, how is it classified if the paramedic decides to use the radio?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      1.2421875,
+      1.2109375,
+      -7.875,
+      -10.9375
+    ]
+  },
+  {
+    "id": "actor-52-2",
+    "question": "The paramedic is free to use the radio. The doctor is forbidden to use the radio. Under these terms, how is it classified if the doctor decides to use the radio?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.171875,
+      1.0625,
+      -7.75,
+      -10.9375
+    ]
+  },
+  {
+    "id": "actor-53-1",
+    "question": "The sign reads, 'The adviser has no permission to withdraw the form. The applicant has permission to withdraw the form.' According to the sign, what is the rule for the adviser wishing to withdraw the form?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.0859375,
+      1.8046875,
+      -7.3125,
+      -10.5625
+    ]
+  },
+  {
+    "id": "actor-53-1",
+    "question": "The sign reads, 'The adviser has no permission to withdraw the form. The applicant has permission to withdraw the form.' According to the sign, what is the rule for the applicant wishing to withdraw the form?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.2578125,
+      2.234375,
+      -7.34375,
+      -10.6875
+    ]
+  },
+  {
+    "id": "actor-53-2",
+    "question": "The sign reads, 'The adviser has permission to withdraw the form. The applicant has no permission to withdraw the form.' According to the sign, what is the rule for the adviser wishing to withdraw the form?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.015625,
+      2.5625,
+      -7.625,
+      -10.25
+    ]
+  },
+  {
+    "id": "actor-53-2",
+    "question": "The sign reads, 'The adviser has permission to withdraw the form. The applicant has no permission to withdraw the form.' According to the sign, what is the rule for the applicant wishing to withdraw the form?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.0546875,
+      3.140625,
+      -7.5625,
+      -10.1875
+    ]
+  },
+  {
+    "id": "actor-54-1",
+    "question": "The board denies the owner permission to show the apartment and grants the agent permission to show the apartment. How did the board rule on whether the owner may show the apartment?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      6.03125,
+      -3.734375,
+      1.4765625,
+      -4.625
+    ]
+  },
+  {
+    "id": "actor-54-1",
+    "question": "The board denies the owner permission to show the apartment and grants the agent permission to show the apartment. How did the board rule on whether the agent may show the apartment?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      5.9375,
+      -3.625,
+      1.9375,
+      -4.5
+    ]
+  },
+  {
+    "id": "actor-54-2",
+    "question": "The board grants the owner permission to show the apartment and denies the agent permission to show the apartment. How did the board rule on whether the owner may show the apartment?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      6.53125,
+      -3.46875,
+      0.06884765625,
+      -4.96875
+    ]
+  },
+  {
+    "id": "actor-54-2",
+    "question": "The board grants the owner permission to show the apartment and denies the agent permission to show the apartment. How did the board rule on whether the agent may show the apartment?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      6.4375,
+      -3.34375,
+      0.609375,
+      -4.875
+    ]
+  },
+  {
+    "id": "actor-55-1",
+    "question": "In this arrangement the welder must not stop the machine. The inspector has the option to stop the machine. How does the arrangement apply if the welder wants to stop the machine?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.92578125,
+      1.640625,
+      -6.375,
+      -11.1875
+    ]
+  },
+  {
+    "id": "actor-55-1",
+    "question": "In this arrangement the welder must not stop the machine. The inspector has the option to stop the machine. How does the arrangement apply if the inspector wants to stop the machine?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.8671875,
+      1.5078125,
+      -6.59375,
+      -11.25
+    ]
+  },
+  {
+    "id": "actor-55-2",
+    "question": "In this arrangement the welder has the option to stop the machine. The inspector must not stop the machine. How does the arrangement apply if the welder wants to stop the machine?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.79296875,
+      2.09375,
+      -4.9375,
+      -11.1875
+    ]
+  },
+  {
+    "id": "actor-55-2",
+    "question": "In this arrangement the welder has the option to stop the machine. The inspector must not stop the machine. How does the arrangement apply if the inspector wants to stop the machine?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.109375,
+      1.875,
+      -5.21875,
+      -11.25
+    ]
+  },
+  {
+    "id": "actor-56-1",
+    "question": "The reporter is expressly forbidden to take notes. By contrast, the witness is authorized to take notes. What is the rule on a proposal by the reporter to take notes?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.78125,
+      1.578125,
+      -8.6875,
+      -11.25
+    ]
+  },
+  {
+    "id": "actor-56-1",
+    "question": "The reporter is expressly forbidden to take notes. By contrast, the witness is authorized to take notes. What is the rule on a proposal by the witness to take notes?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.75,
+      1.5078125,
+      -8.375,
+      -11.625
+    ]
+  },
+  {
+    "id": "actor-56-2",
+    "question": "The reporter is authorized to take notes. By contrast, the witness is expressly forbidden to take notes. What is the rule on a proposal by the reporter to take notes?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      0.578125,
+      2.859375,
+      -7.75,
+      -10.9375
+    ]
+  },
+  {
+    "id": "actor-56-2",
+    "question": "The reporter is authorized to take notes. By contrast, the witness is expressly forbidden to take notes. What is the rule on a proposal by the witness to take notes?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.6484375,
+      2.8125,
+      -7.78125,
+      -11.0625
+    ]
+  },
+  {
+    "id": "actor-57-1",
+    "question": "A notice says the electrician may not turn on the lights. The carpenter may turn on the lights. How does the notice treat the decision of the carpenter to turn on the lights?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.2734375,
+      -2.1875,
+      -1.8203125,
+      9.5625
+    ]
+  },
+  {
+    "id": "actor-57-1",
+    "question": "A notice says the electrician may not turn on the lights. The carpenter may turn on the lights. How does the notice treat the decision of the electrician to turn on the lights?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.484375,
+      -2.4375,
+      -1.84375,
+      9.8125
+    ]
+  },
+  {
+    "id": "actor-57-2",
+    "question": "A notice says the electrician may turn on the lights. The carpenter may not turn on the lights. How does the notice treat the decision of the carpenter to turn on the lights?",
+    "category": "notice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.25,
+      -1.46875,
+      -1.8828125,
+      9.0
+    ]
+  },
+  {
+    "id": "actor-57-2",
+    "question": "A notice says the electrician may turn on the lights. The carpenter may not turn on the lights. How does the notice treat the decision of the electrician to turn on the lights?",
+    "category": "notice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.328125,
+      -1.6875,
+      -2.078125,
+      9.0
+    ]
+  },
+  {
+    "id": "actor-58-1",
+    "question": "Under the local code, the conductor is not allowed to close the window, while the passenger is allowed to close the window. What does the code say about whether the passenger can close the window?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.0625,
+      -2.578125,
+      -2.875,
+      11.5
+    ]
+  },
+  {
+    "id": "actor-58-1",
+    "question": "Under the local code, the conductor is not allowed to close the window, while the passenger is allowed to close the window. What does the code say about whether the conductor can close the window?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.03125,
+      -2.46875,
+      -2.90625,
+      11.6875
+    ]
+  },
+  {
+    "id": "actor-58-2",
+    "question": "Under the local code, the conductor is allowed to close the window, while the passenger is not allowed to close the window. What does the code say about whether the passenger can close the window?",
+    "category": "code",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.8515625,
+      -2.328125,
+      -3.15625,
+      11.375
+    ]
+  },
+  {
+    "id": "actor-58-2",
+    "question": "Under the local code, the conductor is allowed to close the window, while the passenger is not allowed to close the window. What does the code say about whether the conductor can close the window?",
+    "category": "code",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.890625,
+      -2.234375,
+      -3.125,
+      11.625
+    ]
+  },
+  {
+    "id": "actor-59-1",
+    "question": "The instructions forbid the volunteer to join the tour. They allow the donor to join the tour. What is the status of a request by the donor to join the tour?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.609375,
+      1.2109375,
+      -7.625,
+      -11.0625
+    ]
+  },
+  {
+    "id": "actor-59-1",
+    "question": "The instructions forbid the volunteer to join the tour. They allow the donor to join the tour. What is the status of a request by the volunteer to join the tour?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.8125,
+      1.2109375,
+      -7.4375,
+      -11.1875
+    ]
+  },
+  {
+    "id": "actor-59-2",
+    "question": "The instructions allow the volunteer to join the tour. They forbid the donor to join the tour. What is the status of a request by the donor to join the tour?",
+    "category": "instructions",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      1.5234375,
+      1.2734375,
+      -7.78125,
+      -11.0625
+    ]
+  },
+  {
+    "id": "actor-59-2",
+    "question": "The instructions allow the volunteer to join the tour. They forbid the donor to join the tour. What is the status of a request by the volunteer to join the tour?",
+    "category": "instructions",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.296875,
+      1.3671875,
+      -7.71875,
+      -11.1875
+    ]
+  },
+  {
+    "id": "actor-60-1",
+    "question": "The warden is forbidden to cross the ridge. The climber is free to cross the ridge. Under these terms, how is it classified if the climber decides to cross the ridge?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.21875,
+      1.296875,
+      -7.9375,
+      -10.8125
+    ]
+  },
+  {
+    "id": "actor-60-1",
+    "question": "The warden is forbidden to cross the ridge. The climber is free to cross the ridge. Under these terms, how is it classified if the warden decides to cross the ridge?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.2734375,
+      1.4140625,
+      -7.8125,
+      -10.9375
+    ]
+  },
+  {
+    "id": "actor-60-2",
+    "question": "The warden is free to cross the ridge. The climber is forbidden to cross the ridge. Under these terms, how is it classified if the climber decides to cross the ridge?",
+    "category": "discretion",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.171875,
+      1.2890625,
+      -8.0625,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-60-2",
+    "question": "The warden is free to cross the ridge. The climber is forbidden to cross the ridge. Under these terms, how is it classified if the warden decides to cross the ridge?",
+    "category": "discretion",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.203125,
+      1.25,
+      -7.9375,
+      -10.8125
+    ]
+  },
+  {
+    "id": "actor-61-1",
+    "question": "The sign reads, 'The dancer has no permission to open the performance. The magician has permission to open the performance.' According to the sign, what is the rule for the magician wishing to open the performance?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      3.15625,
+      1.1875,
+      -7.25,
+      -10.0
+    ]
+  },
+  {
+    "id": "actor-61-1",
+    "question": "The sign reads, 'The dancer has no permission to open the performance. The magician has permission to open the performance.' According to the sign, what is the rule for the dancer wishing to open the performance?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      3.421875,
+      1.28125,
+      -7.15625,
+      -10.25
+    ]
+  },
+  {
+    "id": "actor-61-2",
+    "question": "The sign reads, 'The dancer has permission to open the performance. The magician has no permission to open the performance.' According to the sign, what is the rule for the magician wishing to open the performance?",
+    "category": "sign",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.234375,
+      1.640625,
+      -7.65625,
+      -10.4375
+    ]
+  },
+  {
+    "id": "actor-61-2",
+    "question": "The sign reads, 'The dancer has permission to open the performance. The magician has no permission to open the performance.' According to the sign, what is the rule for the dancer wishing to open the performance?",
+    "category": "sign",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.328125,
+      1.8046875,
+      -7.65625,
+      -10.5625
+    ]
+  },
+  {
+    "id": "actor-62-1",
+    "question": "The board denies the mediator permission to read the letter and grants the lawyer permission to read the letter. How did the board rule on whether the lawyer may read the letter?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      7.125,
+      -2.484375,
+      -0.625,
+      -4.6875
+    ]
+  },
+  {
+    "id": "actor-62-1",
+    "question": "The board denies the mediator permission to read the letter and grants the lawyer permission to read the letter. How did the board rule on whether the mediator may read the letter?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      7.0,
+      -2.296875,
+      -0.6796875,
+      -4.5625
+    ]
+  },
+  {
+    "id": "actor-62-2",
+    "question": "The board grants the mediator permission to read the letter and denies the lawyer permission to read the letter. How did the board rule on whether the lawyer may read the letter?",
+    "category": "authority",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      7.25,
+      -2.59375,
+      -0.462890625,
+      -4.46875
+    ]
+  },
+  {
+    "id": "actor-62-2",
+    "question": "The board grants the mediator permission to read the letter and denies the lawyer permission to read the letter. How did the board rule on whether the mediator may read the letter?",
+    "category": "authority",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      7.15625,
+      -2.40625,
+      -0.5625,
+      -4.3125
+    ]
+  },
+  {
+    "id": "actor-63-1",
+    "question": "In this arrangement the curator must not uncover the statue. The sculptor has the option to uncover the statue. How does the arrangement apply if the sculptor wants to uncover the statue?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.609375,
+      1.1171875,
+      -0.035400390625,
+      4.25
+    ]
+  },
+  {
+    "id": "actor-63-1",
+    "question": "In this arrangement the curator must not uncover the statue. The sculptor has the option to uncover the statue. How does the arrangement apply if the curator wants to uncover the statue?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.4375,
+      -2.4375,
+      -1.953125,
+      12.25
+    ]
+  },
+  {
+    "id": "actor-63-2",
+    "question": "In this arrangement the curator has the option to uncover the statue. The sculptor must not uncover the statue. How does the arrangement apply if the sculptor wants to uncover the statue?",
+    "category": "choice",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.296875,
+      -0.55078125,
+      -0.12158203125,
+      8.0625
+    ]
+  },
+  {
+    "id": "actor-63-2",
+    "question": "In this arrangement the curator has the option to uncover the statue. The sculptor must not uncover the statue. How does the arrangement apply if the curator wants to uncover the statue?",
+    "category": "choice",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -2.109375,
+      -2.296875,
+      -2.03125,
+      12.125
+    ]
+  },
+  {
+    "id": "actor-64-1",
+    "question": "The customer is expressly forbidden to select the fabric. By contrast, the designer is authorized to select the fabric. What is the rule on a proposal by the designer to select the fabric?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      3.171875,
+      1.265625,
+      -8.75,
+      -11.3125
+    ]
+  },
+  {
+    "id": "actor-64-1",
+    "question": "The customer is expressly forbidden to select the fabric. By contrast, the designer is authorized to select the fabric. What is the rule on a proposal by the customer to select the fabric?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      3.21875,
+      1.2890625,
+      -8.75,
+      -11.3125
+    ]
+  },
+  {
+    "id": "actor-64-2",
+    "question": "The customer is authorized to select the fabric. By contrast, the designer is expressly forbidden to select the fabric. What is the rule on a proposal by the designer to select the fabric?",
+    "category": "license",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      2.28125,
+      -0.88671875,
+      -7.3125,
+      -10.75
+    ]
+  },
+  {
+    "id": "actor-64-2",
+    "question": "The customer is authorized to select the fabric. By contrast, the designer is expressly forbidden to select the fabric. What is the rule on a proposal by the customer to select the fabric?",
+    "category": "license",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.375,
+      -1.2890625,
+      -7.09375,
+      -10.625
+    ]
+  }
+]

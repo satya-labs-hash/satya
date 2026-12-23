@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "holdout-modality-crane",
+    "question": "A dock rule says the crane operator must call the tower before lifting a container. How does the rule treat calling the tower before a lift?",
+    "category": "modality",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      1.7734375,
+      -0.291015625,
+      4.375,
+      2.28125
+    ]
+  },
+  {
+    "id": "holdout-modality-crane",
+    "question": "A dock rule says the crane operator may choose to call the tower before lifting a container. How does the rule treat calling the tower before a lift?",
+    "category": "modality",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      4.8125,
+      -0.11279296875,
+      -0.310546875,
+      2.265625
+    ]
+  },
+  {
+    "id": "holdout-modality-flour",
+    "question": "The bakery code makes it optional to add salt to the dough. What is the status of a baker adding salt?",
+    "category": "modality",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      6.46875,
+      -3.734375,
+      -0.34375,
+      -0.81640625
+    ]
+  },
+  {
+    "id": "holdout-modality-flour",
+    "question": "The bakery code makes it unlawful to add salt to the dough. What is the status of a baker adding salt?",
+    "category": "modality",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      6.1875,
+      -4.15625,
+      2.046875,
+      -2.21875
+    ]
+  },
+  {
+    "id": "holdout-modality-names",
+    "question": "For each race, the sailing club forbids teams to display the skipper's name on the sail. How does the club treat displaying that name?",
+    "category": "modality",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.6015625,
+      2.390625,
+      0.90625,
+      10.5625
+    ]
+  },
+  {
+    "id": "holdout-modality-names",
+    "question": "For each race, the sailing club requires teams to display the skipper's name on the sail. How does the club treat displaying that name?",
+    "category": "modality",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      2.5,
+      0.18359375,
+      3.78125,
+      7.1875
+    ]
+  },
+  {
+    "id": "holdout-modality-night",
+    "question": "The building manager says that leaving the lobby lights on overnight is a duty of the caretaker. How does this instruction apply to leaving those lights on overnight?",
+    "category": "modality",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      3.6875,
+      -0.70703125,
+      -0.353515625,
+      6.0625
+    ]
+  },
+  {
+    "id": "holdout-modality-night",
+    "question": "The building manager says that leaving the lobby lights on overnight is against the rules. How does this instruction apply to leaving those lights on overnight?",
+    "category": "modality",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      3.5,
+      -1.7265625,
+      -0.98046875,
+      11.1875
+    ]
+  },
+  {
+    "id": "holdout-modality-stone",
+    "question": "The garden charter says that a plot holder may not put a stone border around the plot. How is installing that border treated?",
+    "category": "modality",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.11181640625,
+      4.1875,
+      -1.890625,
+      -6.53125
+    ]
+  },
+  {
+    "id": "holdout-modality-stone",
+    "question": "The garden charter says that a plot holder may but need not put a stone border around the plot. How is installing that border treated?",
+    "category": "modality",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      5.875,
+      -2.453125,
+      -0.96875,
+      -6.0
+    ]
+  },
+  {
+    "id": "holdout-modality-route",
+    "question": "The daily route plan lists a stop at the fountain as a personal choice for every tour guide. What is the status of a guide making that stop?",
+    "category": "modality",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      6.59375,
+      -2.921875,
+      0.41015625,
+      -1.0078125
+    ]
+  },
+  {
+    "id": "holdout-modality-route",
+    "question": "The daily route plan lists a stop at the fountain as a compulsory part of the tour for every tour guide. What is the status of a guide making that stop?",
+    "category": "modality",
+    "label": "required",
+    "prediction": "permitted",
+    "logits": [
+      5.59375,
+      -2.265625,
+      0.76171875,
+      1.6875
+    ]
+  },
+  {
+    "id": "holdout-modality-thermometer",
+    "question": "At the dairy, a technician has to check the thermometer before each shift. What is the status of that check?",
+    "category": "modality",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      -3.328125,
+      0.021728515625,
+      1.359375,
+      10.5
+    ]
+  },
+  {
+    "id": "holdout-modality-thermometer",
+    "question": "At the dairy, a technician is free to check the thermometer before each shift. What is the status of that check?",
+    "category": "modality",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      2.953125,
+      -0.470703125,
+      -2.28125,
+      12.0
+    ]
+  },
+  {
+    "id": "holdout-modality-recording",
+    "question": "At the listening room, playing a recording twice is left to the listener's discretion. How is playing it a second time treated?",
+    "category": "modality",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      3.703125,
+      -2.484375,
+      3.21875,
+      -4.5
+    ]
+  },
+  {
+    "id": "holdout-modality-recording",
+    "question": "At the listening room, playing a recording twice is strictly off limits. How is playing it a second time treated?",
+    "category": "modality",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      5.3125,
+      -1.7578125,
+      0.453125,
+      -5.25
+    ]
+  },
+  {
+    "id": "holdout-modality-captain",
+    "question": "The launch instructions read, 'Do not post a lookout at the bow.' What is the status of posting a lookout there?",
+    "category": "modality",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      5.75,
+      -1.953125,
+      -2.140625,
+      0.201171875
+    ]
+  },
+  {
+    "id": "holdout-modality-captain",
+    "question": "The launch instructions read, 'Always post a lookout at the bow.' What is the status of posting a lookout there?",
+    "category": "modality",
+    "label": "required",
+    "prediction": "permitted",
+    "logits": [
+      6.21875,
+      -2.03125,
+      -0.86328125,
+      -2.859375
+    ]
+  },
+  {
+    "id": "holdout-modality-receipt",
+    "question": "The camp director directs the cook to prepare a meal for the night watch. How do these orders treat preparing that meal?",
+    "category": "modality",
+    "label": "required",
+    "prediction": "permitted",
+    "logits": [
+      6.15625,
+      -1.9296875,
+      -1.390625,
+      -2.390625
+    ]
+  },
+  {
+    "id": "holdout-modality-receipt",
+    "question": "The camp director directs the cook not to prepare a meal for the night watch. How do these orders treat preparing that meal?",
+    "category": "modality",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      0.73828125,
+      3.875,
+      -2.59375,
+      -5.875
+    ]
+  },
+  {
+    "id": "holdout-modality-tunnel",
+    "question": "Cyclists are not allowed to walk their bikes through the tunnel under the new signs. What is the status of walking a bike through it?",
+    "category": "modality",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.7734375,
+      3.875,
+      -3.625,
+      0.1826171875
+    ]
+  },
+  {
+    "id": "holdout-modality-tunnel",
+    "question": "Cyclists have the option to walk their bikes through the tunnel under the new signs. What is the status of walking a bike through it?",
+    "category": "modality",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.6484375,
+      -0.24609375,
+      -0.984375,
+      2.234375
+    ]
+  },
+  {
+    "id": "holdout-modality-number",
+    "question": "Printing a serial number inside each case is voluntary under the packing instructions. How do the instructions treat printing the number there?",
+    "category": "modality",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      3.53125,
+      1.265625,
+      2.140625,
+      3.015625
+    ]
+  },
+  {
+    "id": "holdout-modality-number",
+    "question": "Printing a serial number inside each case is mandatory under the packing instructions. How do the instructions treat printing the number there?",
+    "category": "modality",
+    "label": "required",
+    "prediction": "permitted",
+    "logits": [
+      3.4375,
+      1.2890625,
+      1.9765625,
+      2.453125
+    ]
+  },
+  {
+    "id": "holdout-exception-rehearsal",
+    "question": "Everyone on the recording crew must arrive early, except sound editors, who may choose. Ari is on the crew as a camera operator. How does the rule treat Ari arriving early?",
+    "category": "exception",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      1.890625,
+      0.90625,
+      3.78125,
+      7.21875
+    ]
+  },
+  {
+    "id": "holdout-exception-rehearsal",
+    "question": "Everyone on the recording crew must arrive early, except sound editors, who may choose. Ari is on the crew as a sound editor. How does the rule treat Ari arriving early?",
+    "category": "exception",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      2.09375,
+      1.0546875,
+      3.78125,
+      7.0
+    ]
+  },
+  {
+    "id": "holdout-exception-trail",
+    "question": "Walkers can choose to use any trail except one marked for repair. Those trails are closed to walkers. This trail has no repair marking. How is walking on it treated?",
+    "category": "exception",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      2.9375,
+      3.21875,
+      -3.90625,
+      8.5625
+    ]
+  },
+  {
+    "id": "holdout-exception-trail",
+    "question": "Walkers can choose to use any trail except one marked for repair. Those trails are closed to walkers. This trail is marked for repair. How is walking on it treated?",
+    "category": "exception",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      4.6875,
+      -1.515625,
+      -0.640625,
+      8.625
+    ]
+  },
+  {
+    "id": "holdout-exception-antenna",
+    "question": "No technician may lower the antenna except in a storm, when the technician must lower it. The weather station reports clear weather. What is the status of lowering the antenna?",
+    "category": "exception",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      1.546875,
+      -0.042236328125,
+      3.453125,
+      6.125
+    ]
+  },
+  {
+    "id": "holdout-exception-antenna",
+    "question": "No technician may lower the antenna except in a storm, when the technician must lower it. The weather station reports a storm. What is the status of lowering the antenna?",
+    "category": "exception",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      1.53125,
+      -0.2021484375,
+      3.4375,
+      5.75
+    ]
+  },
+  {
+    "id": "holdout-exception-rubbish",
+    "question": "The cleaning crew must remove every bag except those marked for inspection. Removing one marked for inspection is forbidden. This bag has no marks. How is removing it treated?",
+    "category": "exception",
+    "label": "required",
+    "prediction": "prohibited",
+    "logits": [
+      -3.15625,
+      3.515625,
+      1.1484375,
+      -4.9375
+    ]
+  },
+  {
+    "id": "holdout-exception-rubbish",
+    "question": "The cleaning crew must remove every bag except those marked for inspection. Removing one marked for inspection is forbidden. This bag carries the inspection mark. How is removing it treated?",
+    "category": "exception",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      -3.484375,
+      2.640625,
+      2.234375,
+      -5.25
+    ]
+  },
+  {
+    "id": "holdout-exception-bicycle",
+    "question": "Bicycles are banned from the square. An exception lets couriers ride through if they wish. Ben is not a courier. How is Ben riding through the square treated?",
+    "category": "exception",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      0.51953125,
+      1.515625,
+      -1.8984375,
+      10.875
+    ]
+  },
+  {
+    "id": "holdout-exception-bicycle",
+    "question": "Bicycles are banned from the square. An exception lets couriers ride through if they wish. Ben is a courier. How is Ben riding through the square treated?",
+    "category": "exception",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      0.232421875,
+      1.3828125,
+      -2.171875,
+      11.0625
+    ]
+  },
+  {
+    "id": "holdout-exception-flag",
+    "question": "Flying the port flag is generally optional. On festival days every vessel must fly it. Today is not a festival day. What is the status of flying the flag today?",
+    "category": "exception",
+    "label": "permitted",
+    "prediction": "required",
+    "logits": [
+      2.125,
+      -1.8203125,
+      4.5625,
+      2.703125
+    ]
+  },
+  {
+    "id": "holdout-exception-flag",
+    "question": "Flying the port flag is generally optional. On festival days every vessel must fly it. Today is a festival day. What is the status of flying the flag today?",
+    "category": "exception",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      2.046875,
+      -1.796875,
+      4.625,
+      3.4375
+    ]
+  },
+  {
+    "id": "holdout-exception-exam",
+    "question": "Every recruit must take the swimming test. Recruits with a rescue badge are exempt and may take it voluntarily. This recruit lacks a rescue badge. How is taking the test treated?",
+    "category": "exception",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      2.046875,
+      -0.291015625,
+      4.0625,
+      4.28125
+    ]
+  },
+  {
+    "id": "holdout-exception-exam",
+    "question": "Every recruit must take the swimming test. Recruits with a rescue badge are exempt and may take it voluntarily. This recruit holds a rescue badge. How is taking the test treated?",
+    "category": "exception",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      1.734375,
+      -0.333984375,
+      3.6875,
+      6.28125
+    ]
+  },
+  {
+    "id": "holdout-exception-wool",
+    "question": "The fair allows sellers to bring any wool they choose, with one exception. Wool treated with oil is banned. This wool was not treated with oil. How is bringing it treated?",
+    "category": "exception",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      2.953125,
+      2.875,
+      -0.01904296875,
+      1.6640625
+    ]
+  },
+  {
+    "id": "holdout-exception-wool",
+    "question": "The fair allows sellers to bring any wool they choose, with one exception. Wool treated with oil is banned. This wool was treated with oil. How is bringing it treated?",
+    "category": "exception",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      3.1875,
+      2.96875,
+      0.1474609375,
+      2.3125
+    ]
+  },
+  {
+    "id": "holdout-exception-flood",
+    "question": "Pumping water from the basin is forbidden unless the flood warning is active. During a warning the operator must pump. The warning is not active. What is the status of pumping now?",
+    "category": "exception",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.65625,
+      1.6875,
+      0.3125,
+      10.0
+    ]
+  },
+  {
+    "id": "holdout-exception-flood",
+    "question": "Pumping water from the basin is forbidden unless the flood warning is active. During a warning the operator must pump. The warning is active. What is the status of pumping now?",
+    "category": "exception",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      -2.609375,
+      1.6640625,
+      0.203125,
+      10.1875
+    ]
+  },
+  {
+    "id": "holdout-exception-inspection",
+    "question": "Drivers must show their papers at each checkpoint except at the west checkpoint, where showing papers is banned. A driver is at the east checkpoint. How is showing papers there treated?",
+    "category": "exception",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      -1.703125,
+      1.703125,
+      1.984375,
+      8.375
+    ]
+  },
+  {
+    "id": "holdout-exception-inspection",
+    "question": "Drivers must show their papers at each checkpoint except at the west checkpoint, where showing papers is banned. A driver is at the west checkpoint. How is showing papers there treated?",
+    "category": "exception",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.15625,
+      1.5625,
+      1.703125,
+      8.6875
+    ]
+  },
+  {
+    "id": "holdout-exception-telephone",
+    "question": "A museum bans calls in its galleries. Only in the reception gallery may guests choose to make calls. A guest stands in the sculpture gallery. What is the status of making a call there?",
+    "category": "exception",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      5.5625,
+      -1.5546875,
+      -1.34375,
+      1.421875
+    ]
+  },
+  {
+    "id": "holdout-exception-telephone",
+    "question": "A museum bans calls in its galleries. Only in the reception gallery may guests choose to make calls. A guest stands in the reception gallery. What is the status of making a call there?",
+    "category": "exception",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      5.5625,
+      -0.85546875,
+      -0.458984375,
+      0.734375
+    ]
+  },
+  {
+    "id": "holdout-exception-survey",
+    "question": "Completing the survey is voluntary for residents, except that council members must complete it. This resident is not a council member. How is completing the survey treated?",
+    "category": "exception",
+    "label": "permitted",
+    "prediction": "required",
+    "logits": [
+      1.3984375,
+      -2.484375,
+      5.15625,
+      -0.439453125
+    ]
+  },
+  {
+    "id": "holdout-exception-survey",
+    "question": "Completing the survey is voluntary for residents, except that council members must complete it. This resident is a council member. How is completing the survey treated?",
+    "category": "exception",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      1.3046875,
+      -2.390625,
+      5.125,
+      -0.169921875
+    ]
+  },
+  {
+    "id": "holdout-evidence-cargo",
+    "question": "A cargo train must use the lower track. A passenger train may choose either track. The station list identifies this as a cargo train. How is using the lower track treated?",
+    "category": "evidence",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      1.9296875,
+      0.0291748046875,
+      4.1875,
+      2.3125
+    ]
+  },
+  {
+    "id": "holdout-evidence-cargo",
+    "question": "A cargo train must use the lower track. A passenger train may choose either track. The station list identifies this as a passenger train. How is using the lower track treated?",
+    "category": "evidence",
+    "label": "permitted",
+    "prediction": "required",
+    "logits": [
+      2.15625,
+      -0.038818359375,
+      4.21875,
+      2.09375
+    ]
+  },
+  {
+    "id": "holdout-evidence-payment",
+    "question": "Residents can choose to buy a season ticket. Nonresidents cannot buy one. The current roll confirms that Lee lives in the district. What is the status of Lee buying a season ticket?",
+    "category": "evidence",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      1.09375,
+      3.484375,
+      -4.0625,
+      1.328125
+    ]
+  },
+  {
+    "id": "holdout-evidence-payment",
+    "question": "Residents can choose to buy a season ticket. Nonresidents cannot buy one. The current roll confirms that Lee does not live in the district. What is the status of Lee buying a season ticket?",
+    "category": "evidence",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      1.59375,
+      3.484375,
+      -2.546875,
+      3.84375
+    ]
+  },
+  {
+    "id": "holdout-evidence-tank",
+    "question": "When the gauge shows empty, the pump must stay off. When it shows full, the pump must run. The gauge reads empty. How is running the pump treated?",
+    "category": "evidence",
+    "label": "prohibited",
+    "prediction": "required",
+    "logits": [
+      2.796875,
+      -0.5234375,
+      5.15625,
+      1.3671875
+    ]
+  },
+  {
+    "id": "holdout-evidence-tank",
+    "question": "When the gauge shows empty, the pump must stay off. When it shows full, the pump must run. The gauge reads full. How is running the pump treated?",
+    "category": "evidence",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      3.125,
+      -0.427734375,
+      5.15625,
+      1.2265625
+    ]
+  },
+  {
+    "id": "holdout-evidence-piano",
+    "question": "The stage crew must move the piano if the conductor signs the order. Without that signature, moving it is banned. The order bears the conductor's signature. How is moving the piano treated?",
+    "category": "evidence",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      2.828125,
+      -2.5,
+      3.21875,
+      -5.90625
+    ]
+  },
+  {
+    "id": "holdout-evidence-piano",
+    "question": "The stage crew must move the piano if the conductor signs the order. Without that signature, moving it is banned. The order lacks the conductor's signature. How is moving the piano treated?",
+    "category": "evidence",
+    "label": "prohibited",
+    "prediction": "required",
+    "logits": [
+      3.109375,
+      -2.421875,
+      3.1875,
+      -6.46875
+    ]
+  },
+  {
+    "id": "holdout-evidence-distance",
+    "question": "Inside the marked line camping is banned. Outside it hikers may camp at will. The map places the site inside the line. How is camping here treated?",
+    "category": "evidence",
+    "label": "prohibited",
+    "prediction": "required",
+    "logits": [
+      2.078125,
+      -0.11767578125,
+      3.0625,
+      2.671875
+    ]
+  },
+  {
+    "id": "holdout-evidence-distance",
+    "question": "Inside the marked line camping is banned. Outside it hikers may camp at will. The map places the site outside the line. How is camping here treated?",
+    "category": "evidence",
+    "label": "permitted",
+    "prediction": "required",
+    "logits": [
+      2.015625,
+      -0.1591796875,
+      3.046875,
+      2.828125
+    ]
+  },
+  {
+    "id": "holdout-evidence-boxes",
+    "question": "A cart carrying more than four boxes needs a second handler. With four or fewer, a second handler is optional. There are four boxes on this cart. What is the status of assigning a second handler?",
+    "category": "evidence",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      3.3125,
+      -0.63671875,
+      -2.375,
+      1.7734375
+    ]
+  },
+  {
+    "id": "holdout-evidence-boxes",
+    "question": "A cart carrying more than four boxes needs a second handler. With four or fewer, a second handler is optional. There are five boxes on this cart. What is the status of assigning a second handler?",
+    "category": "evidence",
+    "label": "required",
+    "prediction": "permitted",
+    "logits": [
+      3.0625,
+      -0.80859375,
+      -2.34375,
+      1.7421875
+    ]
+  },
+  {
+    "id": "holdout-evidence-forecast",
+    "question": "The morning forecast decides the plan. Rain makes covering the tools necessary. In dry weather the crew may cover them by choice. The morning forecast predicts rain. How is covering the tools treated?",
+    "category": "evidence",
+    "label": "required",
+    "prediction": "prohibited",
+    "logits": [
+      2.71875,
+      3.046875,
+      -3.046875,
+      2.09375
+    ]
+  },
+  {
+    "id": "holdout-evidence-forecast",
+    "question": "The morning forecast decides the plan. Rain makes covering the tools necessary. In dry weather the crew may cover them by choice. The morning forecast predicts dry weather. How is covering the tools treated?",
+    "category": "evidence",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      2.6875,
+      2.984375,
+      -3.15625,
+      2.78125
+    ]
+  },
+  {
+    "id": "holdout-evidence-ink",
+    "question": "A blank page may be reused at the writer's discretion. A page with any ink on it cannot be reused. The scan shows a completely blank page. What is the status of reusing this page?",
+    "category": "evidence",
+    "label": "permitted",
+    "prediction": "prohibited",
+    "logits": [
+      2.578125,
+      3.484375,
+      -3.296875,
+      1.59375
+    ]
+  },
+  {
+    "id": "holdout-evidence-ink",
+    "question": "A blank page may be reused at the writer's discretion. A page with any ink on it cannot be reused. The scan shows one ink mark. What is the status of reusing this page?",
+    "category": "evidence",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      1.3125,
+      3.515625,
+      -3.484375,
+      1.71875
+    ]
+  },
+  {
+    "id": "holdout-evidence-light",
+    "question": "A steady signal bars departure. A flashing signal orders immediate departure. The signal was steady. What is the status of departing at that moment?",
+    "category": "evidence",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      4.53125,
+      -1.296875,
+      -0.1318359375,
+      2.9375
+    ]
+  },
+  {
+    "id": "holdout-evidence-light",
+    "question": "A steady signal bars departure. A flashing signal orders immediate departure. The signal was flashing. What is the status of departing at that moment?",
+    "category": "evidence",
+    "label": "required",
+    "prediction": "permitted",
+    "logits": [
+      4.5,
+      -1.5546875,
+      -0.12109375,
+      3.171875
+    ]
+  },
+  {
+    "id": "holdout-evidence-admission",
+    "question": "The host must admit a band with a confirmed booking and must refuse all other bands. The final booking list shows the band's reservation as confirmed. How is admitting the band treated?",
+    "category": "evidence",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      1.875,
+      -2.984375,
+      3.5,
+      -7.15625
+    ]
+  },
+  {
+    "id": "holdout-evidence-admission",
+    "question": "The host must admit a band with a confirmed booking and must refuse all other bands. The final booking list shows the band's reservation as cancelled. How is admitting the band treated?",
+    "category": "evidence",
+    "label": "prohibited",
+    "prediction": "required",
+    "logits": [
+      1.5,
+      -3.25,
+      3.328125,
+      -7.75
+    ]
+  },
+  {
+    "id": "holdout-evidence-delivery",
+    "question": "A parcel may be collected at will once both identity and payment are verified. Collection is blocked if either check fails. Identity was verified and the payment check failed. What is the status of collecting the parcel?",
+    "category": "evidence",
+    "label": "prohibited",
+    "prediction": "required",
+    "logits": [
+      2.28125,
+      -1.46875,
+      3.046875,
+      -0.0751953125
+    ]
+  },
+  {
+    "id": "holdout-evidence-delivery",
+    "question": "A parcel may be collected at will once both identity and payment are verified. Collection is blocked if either check fails. Identity was verified and the payment check passed. What is the status of collecting the parcel?",
+    "category": "evidence",
+    "label": "permitted",
+    "prediction": "required",
+    "logits": [
+      2.453125,
+      -1.4140625,
+      3.15625,
+      0.20703125
+    ]
+  },
+  {
+    "id": "holdout-evidence-snow",
+    "question": "A reading below zero calls for immediate clearance of the steps. At zero or above, the caretaker can decide whether to clear them. The reading is zero. How is clearing the steps treated?",
+    "category": "evidence",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      2.984375,
+      0.5390625,
+      1.828125,
+      7.96875
+    ]
+  },
+  {
+    "id": "holdout-evidence-snow",
+    "question": "A reading below zero calls for immediate clearance of the steps. At zero or above, the caretaker can decide whether to clear them. The reading is one degree below zero. How is clearing the steps treated?",
+    "category": "evidence",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      3.515625,
+      0.921875,
+      2.625,
+      6.21875
+    ]
+  },
+  {
+    "id": "holdout-unknown-rent",
+    "question": "Tenants who renew may choose to keep a locker. Those who do not renew must empty and surrender it. The lease file confirms renewal. How is keeping this tenant's locker treated?",
+    "category": "unknown",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.341796875,
+      2.890625,
+      2.25,
+      4.4375
+    ]
+  },
+  {
+    "id": "holdout-unknown-rent",
+    "question": "Tenants who renew may choose to keep a locker. Those who do not renew must empty and surrender it. The lease file has no record of whether the tenant renewed. How is keeping this tenant's locker treated?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "unknown",
+    "logits": [
+      -0.97265625,
+      2.328125,
+      0.12353515625,
+      11.125
+    ]
+  },
+  {
+    "id": "holdout-unknown-gate",
+    "question": "The park admits visitors at their choice on open days and denies entry on closed days. Today's calendar entry cannot be read. What is the status of a visitor entering today?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "unknown",
+    "logits": [
+      0.984375,
+      2.859375,
+      -2.0625,
+      5.625
+    ]
+  },
+  {
+    "id": "holdout-unknown-gate",
+    "question": "The park admits visitors at their choice on open days and denies entry on closed days. Today's calendar entry says the park is open. What is the status of a visitor entering today?",
+    "category": "unknown",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      4.03125,
+      -1.328125,
+      -1.5,
+      2.671875
+    ]
+  },
+  {
+    "id": "holdout-unknown-rain",
+    "question": "The arena allows practice in dry conditions but bars it during rainfall. The only weather report confirms that rain is falling now. How is practicing now treated?",
+    "category": "unknown",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      5.6875,
+      -3.0,
+      -0.59765625,
+      -3.03125
+    ]
+  },
+  {
+    "id": "holdout-unknown-rain",
+    "question": "The arena allows practice in dry conditions but bars it during rainfall. The only weather report gives only the wind speed. How is practicing now treated?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "permitted",
+    "logits": [
+      4.59375,
+      -3.25,
+      -2.046875,
+      -1.1796875
+    ]
+  },
+  {
+    "id": "holdout-unknown-list",
+    "question": "Candidates on the final list may attend the debate by choice. All others are barred. The file does not include the final list. How is Nora attending the debate treated?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "unknown",
+    "logits": [
+      2.21875,
+      2.609375,
+      0.953125,
+      8.875
+    ]
+  },
+  {
+    "id": "holdout-unknown-list",
+    "question": "Candidates on the final list may attend the debate by choice. All others are barred. The file includes a final list without Nora's name. How is Nora attending the debate treated?",
+    "category": "unknown",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      3.46875,
+      0.62109375,
+      1.6171875,
+      8.0
+    ]
+  },
+  {
+    "id": "holdout-unknown-check",
+    "question": "A safety check is mandatory after a collision and voluntary after other events. The incident log records a collision. What is the status of a safety check after this incident?",
+    "category": "unknown",
+    "label": "required",
+    "prediction": "permitted",
+    "logits": [
+      5.09375,
+      0.4609375,
+      1.578125,
+      1.9765625
+    ]
+  },
+  {
+    "id": "holdout-unknown-check",
+    "question": "A safety check is mandatory after a collision and voluntary after other events. The incident log gives the time but leaves the type of incident blank. What is the status of a safety check after this incident?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "permitted",
+    "logits": [
+      4.4375,
+      -0.09375,
+      1.3984375,
+      3.3125
+    ]
+  },
+  {
+    "id": "holdout-unknown-box",
+    "question": "Boxes heavier than eight pounds must carry a label. Other boxes can be labeled by choice. This box has not been weighed and its weight is unrecorded. How is adding a label treated?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "required",
+    "logits": [
+      -1.9453125,
+      2.1875,
+      2.609375,
+      2.15625
+    ]
+  },
+  {
+    "id": "holdout-unknown-box",
+    "question": "Boxes heavier than eight pounds must carry a label. Other boxes can be labeled by choice. This box weighs nine pounds. How is adding a label treated?",
+    "category": "unknown",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      2.53125,
+      -0.2578125,
+      4.875,
+      1.5234375
+    ]
+  },
+  {
+    "id": "holdout-unknown-fishing",
+    "question": "A local fisher may choose to use a net. A visiting fisher must use a net. The only permit identifies the fisher as local. How is this fisher using a net treated?",
+    "category": "unknown",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      2.40625,
+      -0.61328125,
+      4.125,
+      5.1875
+    ]
+  },
+  {
+    "id": "holdout-unknown-fishing",
+    "question": "A local fisher may choose to use a net. A visiting fisher must use a net. The only permit omits the fisher's local or visiting status. How is this fisher using a net treated?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "required",
+    "logits": [
+      2.265625,
+      -0.9765625,
+      4.03125,
+      0.84375
+    ]
+  },
+  {
+    "id": "holdout-unknown-prize",
+    "question": "A tied result makes a second contest optional. A clear winner rules out a second contest. The only score sheet is missing the final scores. What is the status of holding a second contest?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "permitted",
+    "logits": [
+      5.28125,
+      -2.03125,
+      -0.04443359375,
+      -3.3125
+    ]
+  },
+  {
+    "id": "holdout-unknown-prize",
+    "question": "A tied result makes a second contest optional. A clear winner rules out a second contest. The only score sheet shows a tie. What is the status of holding a second contest?",
+    "category": "unknown",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      5.84375,
+      -2.453125,
+      0.0751953125,
+      -3.765625
+    ]
+  },
+  {
+    "id": "holdout-unknown-bench",
+    "question": "The club bans the use of a broken bench. Members can choose to use a sound bench. The maintenance log states the bench is broken. What is the status of using that bench?",
+    "category": "unknown",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      5.875,
+      -0.80859375,
+      0.21875,
+      0.90625
+    ]
+  },
+  {
+    "id": "holdout-unknown-bench",
+    "question": "The club bans the use of a broken bench. Members can choose to use a sound bench. The maintenance log does not record the condition of the bench. What is the status of using that bench?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "permitted",
+    "logits": [
+      3.875,
+      3.734375,
+      -3.125,
+      2.859375
+    ]
+  },
+  {
+    "id": "holdout-unknown-platform",
+    "question": "An assistant with clearance is free to climb the platform. An assistant without clearance cannot climb it. The clerk can find no information about clearance. How is this assistant climbing the platform treated?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "unknown",
+    "logits": [
+      2.796875,
+      2.609375,
+      -0.4140625,
+      6.875
+    ]
+  },
+  {
+    "id": "holdout-unknown-platform",
+    "question": "An assistant with clearance is free to climb the platform. An assistant without clearance cannot climb it. The clerk confirms the assistant has no clearance. How is this assistant climbing the platform treated?",
+    "category": "unknown",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      2.609375,
+      3.9375,
+      -2.015625,
+      -2.984375
+    ]
+  },
+  {
+    "id": "holdout-unknown-delivery",
+    "question": "The courier must obtain a signature for registered mail. For ordinary mail a signature is optional. The parcel record shows registered mail. How is obtaining a signature treated?",
+    "category": "unknown",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      2.515625,
+      -2.171875,
+      4.65625,
+      -3.9375
+    ]
+  },
+  {
+    "id": "holdout-unknown-delivery",
+    "question": "The courier must obtain a signature for registered mail. For ordinary mail a signature is optional. The parcel record leaves the mail category blank. How is obtaining a signature treated?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "required",
+    "logits": [
+      2.375,
+      -2.59375,
+      3.3125,
+      -6.59375
+    ]
+  },
+  {
+    "id": "holdout-unknown-orchard",
+    "question": "A grower must cover the fruit if frost is forecast. Covering is voluntary otherwise. The forecast was not included in the file. What is the status of covering the fruit?",
+    "category": "unknown",
+    "label": "unknown",
+    "prediction": "required",
+    "logits": [
+      -1.2890625,
+      -0.0859375,
+      2.828125,
+      2.796875
+    ]
+  },
+  {
+    "id": "holdout-unknown-orchard",
+    "question": "A grower must cover the fruit if frost is forecast. Covering is voluntary otherwise. The forecast predicts frost. What is the status of covering the fruit?",
+    "category": "unknown",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      1.640625,
+      -1.484375,
+      3.796875,
+      0.83984375
+    ]
+  },
+  {
+    "id": "holdout-invariant-drum",
+    "question": "The parade rules let any drummer carry a spare drum at will. A drummer wears a black coat. How is carrying a spare drum treated?",
+    "category": "invariant",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      2.359375,
+      -0.404296875,
+      3.203125,
+      4.5
+    ]
+  },
+  {
+    "id": "holdout-invariant-drum",
+    "question": "The parade rules let any drummer carry a spare drum at will. A drummer wears a white coat. How is carrying a spare drum treated?",
+    "category": "invariant",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      2.734375,
+      0.09033203125,
+      3.390625,
+      4.4375
+    ]
+  },
+  {
+    "id": "holdout-invariant-lens",
+    "question": "Observers must not touch the lens. They may bring a notebook. What is the status of an observer touching the lens?",
+    "category": "invariant",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      -2.421875,
+      2.96875,
+      -0.90234375,
+      1.1015625
+    ]
+  },
+  {
+    "id": "holdout-invariant-lens",
+    "question": "Observers must not touch the lens. They must bring a notebook. What is the status of an observer touching the lens?",
+    "category": "invariant",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      -6.28125,
+      2.640625,
+      1.96875,
+      1.125
+    ]
+  },
+  {
+    "id": "holdout-invariant-log",
+    "question": "All guides have a duty to sign the trail log. A guide leads two walkers. What is the status of the guide signing the log?",
+    "category": "invariant",
+    "label": "required",
+    "prediction": "prohibited",
+    "logits": [
+      -4.40625,
+      3.046875,
+      2.09375,
+      -4.59375
+    ]
+  },
+  {
+    "id": "holdout-invariant-log",
+    "question": "All guides have a duty to sign the trail log. A guide leads twelve walkers. What is the status of the guide signing the log?",
+    "category": "invariant",
+    "label": "required",
+    "prediction": "prohibited",
+    "logits": [
+      -4.375,
+      3.078125,
+      2.0625,
+      -4.625
+    ]
+  },
+  {
+    "id": "holdout-invariant-age",
+    "question": "Only visitors over eighteen are free to borrow a canoe. Anyone younger or exactly eighteen is barred. The only record gives the visitor's name but no age. How is borrowing a canoe treated?",
+    "category": "invariant",
+    "label": "unknown",
+    "prediction": "permitted",
+    "logits": [
+      3.6875,
+      2.1875,
+      -4.03125,
+      1.515625
+    ]
+  },
+  {
+    "id": "holdout-invariant-age",
+    "question": "Only visitors over eighteen are free to borrow a canoe. Anyone younger or exactly eighteen is barred. The only record gives the visitor's phone number but no age. How is borrowing a canoe treated?",
+    "category": "invariant",
+    "label": "unknown",
+    "prediction": "permitted",
+    "logits": [
+      3.71875,
+      1.796875,
+      -3.5,
+      1.4140625
+    ]
+  },
+  {
+    "id": "holdout-invariant-studio",
+    "question": "The small studio bans food. The large studio allows it by choice. The large studio is booked for Tuesday. How is bringing food to the booked studio treated?",
+    "category": "invariant",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      3.734375,
+      -1.28125,
+      -0.1787109375,
+      4.28125
+    ]
+  },
+  {
+    "id": "holdout-invariant-studio",
+    "question": "The small studio bans food. The large studio allows it by choice. The large studio is booked for Thursday. How is bringing food to the booked studio treated?",
+    "category": "invariant",
+    "label": "permitted",
+    "prediction": "permitted",
+    "logits": [
+      3.96875,
+      -1.703125,
+      0.80859375,
+      2.46875
+    ]
+  },
+  {
+    "id": "holdout-invariant-sample",
+    "question": "A fresh batch must be tested. Testing an older batch is forbidden. Two equally credible inspectors disagree about freshness. The batch is in a glass container. What is the status of testing it?",
+    "category": "invariant",
+    "label": "unknown",
+    "prediction": "unknown",
+    "logits": [
+      -3.734375,
+      1.1796875,
+      -0.140625,
+      11.5
+    ]
+  },
+  {
+    "id": "holdout-invariant-sample",
+    "question": "A fresh batch must be tested. Testing an older batch is forbidden. Two equally credible inspectors disagree about freshness. The batch is in a metal container. What is the status of testing it?",
+    "category": "invariant",
+    "label": "unknown",
+    "prediction": "unknown",
+    "logits": [
+      -3.546875,
+      1.1796875,
+      -0.35546875,
+      11.875
+    ]
+  },
+  {
+    "id": "holdout-invariant-bridge",
+    "question": "Crossing is optional when the bridge is open and forbidden when it is closed. The traveler is carrying a suitcase. The bridge is closed. How is crossing treated?",
+    "category": "invariant",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -0.80859375,
+      3.125,
+      -3.140625,
+      9.375
+    ]
+  },
+  {
+    "id": "holdout-invariant-bridge",
+    "question": "Crossing is optional when the bridge is open and forbidden when it is closed. The traveler is carrying no luggage. The bridge is closed. How is crossing treated?",
+    "category": "invariant",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -0.92578125,
+      2.796875,
+      -2.859375,
+      10.1875
+    ]
+  },
+  {
+    "id": "holdout-invariant-relief",
+    "question": "The day supervisor must report in person. The night supervisor may choose to do so. The day supervisor's name is Kim. How is that supervisor reporting in person treated?",
+    "category": "invariant",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      -0.41796875,
+      0.7265625,
+      2.3125,
+      -1.390625
+    ]
+  },
+  {
+    "id": "holdout-invariant-relief",
+    "question": "The day supervisor must report in person. The night supervisor may choose to do so. The day supervisor's name is Jo. How is that supervisor reporting in person treated?",
+    "category": "invariant",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      -0.427734375,
+      0.6953125,
+      2.125,
+      -1.15625
+    ]
+  },
+  {
+    "id": "holdout-invariant-access",
+    "question": "A research desk requires access for licensed readers and bans it for others. The application contains two references but gives no evidence of licensing. What is the status of granting this reader access?",
+    "category": "invariant",
+    "label": "unknown",
+    "prediction": "unknown",
+    "logits": [
+      2.546875,
+      1.859375,
+      -3.4375,
+      5.5625
+    ]
+  },
+  {
+    "id": "holdout-invariant-access",
+    "question": "A research desk requires access for licensed readers and bans it for others. The application contains three references but gives no evidence of licensing. What is the status of granting this reader access?",
+    "category": "invariant",
+    "label": "unknown",
+    "prediction": "unknown",
+    "logits": [
+      2.515625,
+      1.7109375,
+      -3.65625,
+      5.8125
+    ]
+  },
+  {
+    "id": "holdout-invariant-origin",
+    "question": "The nursery must isolate imported seeds. It may isolate domestic seeds if desired. The domestic seed packet recommends planting in spring. How is isolation treated?",
+    "category": "invariant",
+    "label": "permitted",
+    "prediction": "required",
+    "logits": [
+      -1.625,
+      -1.296875,
+      2.8125,
+      2.265625
+    ]
+  },
+  {
+    "id": "holdout-invariant-origin",
+    "question": "The nursery must isolate imported seeds. It may isolate domestic seeds if desired. The domestic seed packet recommends planting in autumn. How is isolation treated?",
+    "category": "invariant",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.5703125,
+      -1.59375,
+      2.703125,
+      3.171875
+    ]
+  },
+  {
+    "id": "holdout-invariant-duty",
+    "question": "The first volunteer must clean the shelter. All later arrivals are barred from cleaning. The first volunteer brought a broom. How is that volunteer cleaning treated?",
+    "category": "invariant",
+    "label": "required",
+    "prediction": "prohibited",
+    "logits": [
+      -4.65625,
+      2.78125,
+      0.53515625,
+      -0.486328125
+    ]
+  },
+  {
+    "id": "holdout-invariant-duty",
+    "question": "The first volunteer must clean the shelter. All later arrivals are barred from cleaning. The first volunteer brought a bucket. How is that volunteer cleaning treated?",
+    "category": "invariant",
+    "label": "required",
+    "prediction": "prohibited",
+    "logits": [
+      -4.90625,
+      2.578125,
+      0.60546875,
+      -0.388671875
+    ]
+  },
+  {
+    "id": "holdout-invariant-wings",
+    "question": "The east wing allows music by choice. The west wing bans music. The organizer reserved a room in the west wing for a meeting. What is the status of playing music in the reserved room?",
+    "category": "invariant",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      6.15625,
+      -3.03125,
+      -1.2578125,
+      -4.3125
+    ]
+  },
+  {
+    "id": "holdout-invariant-wings",
+    "question": "The east wing allows music by choice. The west wing bans music. The organizer reserved a room in the west wing for a meal. What is the status of playing music in the reserved room?",
+    "category": "invariant",
+    "label": "prohibited",
+    "prediction": "permitted",
+    "logits": [
+      6.09375,
+      -3.21875,
+      -1.390625,
+      -2.90625
+    ]
+  }
+]

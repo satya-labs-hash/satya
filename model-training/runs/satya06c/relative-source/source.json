@@ -1,0 +1,185 @@
+{
+  "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc05@119-149.zip",
+  "sha256": "3e742d0400b7f80429955a804face5bfb03ff1c01b66d6c89a5aef4e29ebeeea",
+  "publisher": "OLRC",
+  "release": "119-149",
+  "title": 5,
+  "previous_manifests": {
+    "satya05/extra-source": "a1831119a437dacdf5e88be777a8bf030b24b7240e545b64160a3928be8e1581",
+    "satya05/balanced-source": "881f5205a5325063bba3bbe53f63abcb5f6ae6fed54dec6939f827a40e9011d2",
+    "satya06/holdlaw-source": "740b613677549c47e6fb8445a35b101489943f191099fe3a554212057f8bf0e3",
+    "satya06b/freshlaw-source": "1714527f161b2ed301c8fdd027a0745f446ee80f758751c406d0d4c7910436fd"
+  },
+  "cases_sha256": "6bcf296cd62dae9b8248807ba396b758a981d9d0db48352cb14df09d254f0a65",
+  "offsets": "Python characters [start,end) in quote",
+  "sections": [
+    {
+      "id": "relative6-01",
+      "locator": "/us/usc/t5/s1506/b",
+      "quote": "After the order becomes final, the Federal agency to which the order is certified shall withhold the amount in accordance with the terms of the order.",
+      "holder": "the Federal agency to which the order is certified",
+      "holder_start": 31,
+      "holder_end": 81
+    },
+    {
+      "id": "relative6-02",
+      "locator": "/us/usc/t5/s3115/d/1",
+      "quote": "The head of an agency making an appointment under subsection (b) shall publicly advertise positions under this section.",
+      "holder": "The head of an agency making an appointment under subsection (b)",
+      "holder_start": 0,
+      "holder_end": 64
+    },
+    {
+      "id": "relative6-03",
+      "locator": "/us/usc/t5/s5514/a/1",
+      "quote": "All Federal agencies to which debts are owed and which have outstanding delinquent debts shall participate in a computer match at least annually of their delinquent debt records with records of Federal employees to identify those employees who are delinquent in repayment of those debts.",
+      "holder": "All Federal agencies to which debts are owed and which have outstanding delinquent debts",
+      "holder_start": 0,
+      "holder_end": 88
+    },
+    {
+      "id": "relative6-04",
+      "locator": "/us/usc/t5/s6364/a/1",
+      "quote": "Each agency that establishes a leave bank shall establish a Leave Bank Board consisting of 3 members, at least one of whom shall represent a labor organization or employee group, to administer the leave bank under the provisions of this subchapter, in consultation with the Office of Personnel Management.",
+      "holder": "Each agency that establishes a leave bank",
+      "holder_start": 0,
+      "holder_end": 41
+    },
+    {
+      "id": "relative6-05",
+      "locator": "/us/usc/t5/s8702/b",
+      "quote": "An employee desiring not to be insured shall give written notice to his employing office on a form prescribed by the Office.",
+      "holder": "An employee desiring not to be insured",
+      "holder_start": 0,
+      "holder_end": 38
+    },
+    {
+      "id": "relative6-06",
+      "locator": "/us/usc/t5/s9004/e",
+      "quote": "Each carrier participating under this chapter shall maintain records that permit it to account for all amounts received under this chapter (including investment earnings on those amounts) separate and apart from all other funds.",
+      "holder": "Each carrier participating under this chapter",
+      "holder_start": 0,
+      "holder_end": 45
+    },
+    {
+      "id": "relative6-07",
+      "locator": "/us/usc/t5/s13105/e",
+      "quote": "Each individual identified in section 13103(c) of this title who is a candidate for nomination or election to the Office of President or Vice President shall file the reports required by this subchapter with the Federal Election Commission.",
+      "holder": "Each individual identified in section 13103(c) of this title who is a candidate for nomination or election to the Office of President or Vice President",
+      "holder_start": 0,
+      "holder_end": 151
+    },
+    {
+      "id": "relative6-08",
+      "locator": "/us/usc/t5/s1215/a/4",
+      "quote": "An employee subject to a final order imposing disciplinary action under this subsection may obtain judicial review of the order by filing a petition therefor with such court, and within such time, as provided for under section 7703(b).",
+      "holder": "An employee subject to a final order imposing disciplinary action under this subsection",
+      "holder_start": 0,
+      "holder_end": 87
+    },
+    {
+      "id": "relative6-09",
+      "locator": "/us/usc/t5/s2303/d/1",
+      "quote": "An employee of the Federal Bureau of Investigation who makes an allegation of a reprisal under regulations promulgated under this section may appeal a final determination or corrective action order by the Bureau under those regulations to the Merit Systems Protection Board pursuant to section 1221.",
+      "holder": "An employee of the Federal Bureau of Investigation who makes an allegation of a reprisal under regulations promulgated under this section",
+      "holder_start": 0,
+      "holder_end": 137
+    },
+    {
+      "id": "relative6-10",
+      "locator": "/us/usc/t5/s3330a/a/1/A",
+      "quote": "A preference eligible who alleges that an agency has violated such individual’s rights under any statute or regulation relating to veterans’ preference may file a complaint with the Secretary of Labor.",
+      "holder": "A preference eligible who alleges that an agency has violated such individual’s rights under any statute or regulation relating to veterans’ preference",
+      "holder_start": 0,
+      "holder_end": 151
+    },
+    {
+      "id": "relative6-11",
+      "locator": "/us/usc/t5/s8417/b/1",
+      "quote": "An employee or Member who has a former spouse may elect, under procedures prescribed by the Office, a reduction in the annuity of the employee or Member under section 8419(a) in order to provide a survivor annuity for such former spouse under section 8445.",
+      "holder": "An employee or Member who has a former spouse",
+      "holder_start": 0,
+      "holder_end": 45
+    },
+    {
+      "id": "relative6-12",
+      "locator": "/us/usc/t5/s8440c/a/1",
+      "quote": "A judge of the United States Court of Federal Claims who is covered by section 178 of title 28 may elect to contribute an amount of such individual’s basic pay to the Thrift Savings Fund.",
+      "holder": "A judge of the United States Court of Federal Claims who is covered by section 178 of title 28",
+      "holder_start": 0,
+      "holder_end": 94
+    },
+    {
+      "id": "relative6-13",
+      "locator": "/us/usc/t5/s8465/a",
+      "quote": "An individual entitled to an annuity payable from the Fund may decline to accept all or any part of the amount of the annuity by a waiver signed and filed with the Office.",
+      "holder": "An individual entitled to an annuity payable from the Fund",
+      "holder_start": 0,
+      "holder_end": 58
+    },
+    {
+      "id": "relative6-14",
+      "locator": "/us/usc/t5/s13104/f/6/C/i",
+      "quote": "The court in which such action is brought may assess against such individual a civil penalty in any amount not to exceed $10,000.",
+      "holder": "The court in which such action is brought",
+      "holder_start": 0,
+      "holder_end": 41
+    },
+    {
+      "id": "relative6-15",
+      "locator": "/us/usc/t5/s501",
+      "quote": "An individual, firm, or corporation practicing before an agency of the United States may not use the name of a Member of either House of Congress or of an individual in the service of the United States in advertising the business.",
+      "holder": "An individual, firm, or corporation practicing before an agency of the United States",
+      "holder_start": 0,
+      "holder_end": 84
+    },
+    {
+      "id": "relative6-16",
+      "locator": "/us/usc/t5/s2904",
+      "quote": "An employee of an Executive agency who is authorized to administer the oath of office required by section 3331 of this title, or any other oath required by law in connection with employment in the executive branch, may not charge or receive a fee or pay for administering the oath.",
+      "holder": "An employee of an Executive agency who is authorized to administer the oath of office required by section 3331 of this title, or any other oath required by law in connection with employment in the executive branch",
+      "holder_start": 0,
+      "holder_end": 213
+    },
+    {
+      "id": "relative6-17",
+      "locator": "/us/usc/t5/s3303",
+      "quote": "An individual concerned in examining an applicant for or appointing him in the competitive service may not receive or consider a recommendation of the applicant by a Senator or Representative, except as to the character or residence of the applicant.",
+      "holder": "An individual concerned in examining an applicant for or appointing him in the competitive service",
+      "holder_start": 0,
+      "holder_end": 98
+    },
+    {
+      "id": "relative6-18",
+      "locator": "/us/usc/t5/s3502/f/3",
+      "quote": "An employee with critical knowledge and skills (as defined by the Secretary concerned) may not participate in a voluntary separation under paragraph (1)(A) if the Secretary concerned determines that such participation would impair the performance of the mission of the Department of Defense or the military department concerned.",
+      "holder": "An employee with critical knowledge and skills (as defined by the Secretary concerned)",
+      "holder_start": 0,
+      "holder_end": 86
+    },
+    {
+      "id": "relative6-19",
+      "locator": "/us/usc/t5/s5536",
+      "quote": "An employee or a member of a uniformed service whose pay or allowance is fixed by statute or regulation may not receive additional pay or allowance for the disbursement of public money or for any other service or duty, unless specifically authorized by law and the appropriation therefor specifically states that it is for the additional pay or allowance.",
+      "holder": "An employee or a member of a uniformed service whose pay or allowance is fixed by statute or regulation",
+      "holder_start": 0,
+      "holder_end": 103
+    },
+    {
+      "id": "relative6-20",
+      "locator": "/us/usc/t5/s5537/b",
+      "quote": "An official of a court of the United States or the District of Columbia may not receive witness fees for attendance before a court, commissioner, or magistrate judge where he is officiating.",
+      "holder": "An official of a court of the United States or the District of Columbia",
+      "holder_start": 0,
+      "holder_end": 71
+    },
+    {
+      "id": "relative6-21",
+      "locator": "/us/usc/t5/s7323/b/1",
+      "quote": "An employee of the Federal Election Commission (except one appointed by the President, by and with the advice and consent of the Senate), may not request or receive from, or give to, an employee, a Member of Congress, or an officer of a uniformed service a political contribution.",
+      "holder": "An employee of the Federal Election Commission (except one appointed by the President, by and with the advice and consent of the Senate)",
+      "holder_start": 0,
+      "holder_end": 136
+    }
+  ]
+}

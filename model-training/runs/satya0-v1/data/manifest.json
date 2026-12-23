@@ -1,0 +1,83 @@
+{
+  "release": "119-149",
+  "archives": {
+    "xml_usc09@119-149.zip": {
+      "sha256": "435febf26c7d0fc5f35b2022d748ed20d00b7012ab951bebc9318cbd65c6557d",
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc09@119-149.zip"
+    },
+    "xml_usc11@119-149.zip": {
+      "sha256": "4ef7c1c22abdfa854ce4804f75d1167c4d58845bcada9cb532f9995e4e508d52",
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc11@119-149.zip"
+    },
+    "xml_usc15@119-149.zip": {
+      "sha256": "ae57e034c8085d2afc65a847f8128b04b7638b84dea2366fa02eaa29fcba4ea2",
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc15@119-149.zip"
+    },
+    "xml_usc17@119-149.zip": {
+      "sha256": "f21bfbc35252107f009d46c4d050463acbc39fe4ebaae9e479c837c54926fe3d",
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc17@119-149.zip"
+    },
+    "xml_usc28@119-149.zip": {
+      "sha256": "c0a72b66f818e7c450fb25bc3b0df01778f6bc726629869820717ff64cfb5f57",
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc28@119-149.zip"
+    },
+    "xml_usc35@119-149.zip": {
+      "sha256": "47402581510cecf90462f380def5381a9e75e47b6236694c7d5ef2f41794c189",
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc35@119-149.zip"
+    }
+  },
+  "excluded": {
+    "short": 6,
+    "previous_holdout": 8,
+    "duplicate": 3
+  },
+  "tokenizer": {
+    "fit": "train",
+    "size": 8192,
+    "sha256": "4690e47cbf8d540fc8990001886c8f612455d3f49b2377762627812087dd0476"
+  },
+  "splits": {
+    "train": {
+      "chapters": 221,
+      "sections": 3491,
+      "tokens": 2282180,
+      "title_sections": {
+        "9": 18,
+        "11": 227,
+        "15": 2305,
+        "17": 140,
+        "28": 677,
+        "35": 124
+      },
+      "sha256": "4ccf4a5b42cb3760ac0e335196afe180bc66012eeffb211fcd253cd4c6234258"
+    },
+    "valid": {
+      "chapters": 19,
+      "sections": 183,
+      "tokens": 89253,
+      "title_sections": {
+        "9": 8,
+        "11": 37,
+        "15": 76,
+        "17": 5,
+        "28": 36,
+        "35": 21
+      },
+      "sha256": "afdf5dde50f3a9009cd000d3b15b467db952cea43dc64889c02137e39b4487ea"
+    },
+    "test": {
+      "chapters": 19,
+      "sections": 210,
+      "tokens": 105526,
+      "title_sections": {
+        "9": 7,
+        "11": 12,
+        "15": 111,
+        "17": 5,
+        "28": 52,
+        "35": 23
+      },
+      "sha256": "3f9ed2ffeb39de7326a1bd4eb3c903db9286681a4c251a4337f4ed60621d01fa"
+    }
+  }
+}

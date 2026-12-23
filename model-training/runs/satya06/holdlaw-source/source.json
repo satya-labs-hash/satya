@@ -1,0 +1,327 @@
+{
+  "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc05@119-149.zip",
+  "sha256": "3e742d0400b7f80429955a804face5bfb03ff1c01b66d6c89a5aef4e29ebeeea",
+  "publisher": "OLRC",
+  "release": "119-149",
+  "title": 5,
+  "previous_manifests": {
+    "extra-source": "a1831119a437dacdf5e88be777a8bf030b24b7240e545b64160a3928be8e1581",
+    "balanced-source": "881f5205a5325063bba3bbe53f63abcb5f6ae6fed54dec6939f827a40e9011d2"
+  },
+  "cases_sha256": "ca51bdf0a8223498e6bea2c937e225efe512657904eb38da6f8424deb477e60f",
+  "offsets": "Python characters [start,end) in quote",
+  "sections": [
+    {
+      "id": "holdlaw6-01",
+      "locator": "/us/usc/t5/s306/d",
+      "quote": "The agency shall consult with the appropriate committees of Congress at least once every 2 years.",
+      "holder": "The agency",
+      "holder_start": 0,
+      "holder_end": 10
+    },
+    {
+      "id": "holdlaw6-02",
+      "locator": "/us/usc/t5/s313/a",
+      "quote": "The head of each agency shall designate a senior employee of the agency as the Evaluation Officer of the agency.",
+      "holder": "The head of each agency",
+      "holder_start": 0,
+      "holder_end": 23
+    },
+    {
+      "id": "holdlaw6-03",
+      "locator": "/us/usc/t5/s315/f",
+      "quote": "The Advisory Committee shall submit to the Director and make publicly available an annual report on the activities and findings of the Advisory Committee.",
+      "holder": "The Advisory Committee",
+      "holder_start": 0,
+      "holder_end": 22
+    },
+    {
+      "id": "holdlaw6-04",
+      "locator": "/us/usc/t5/s421/b",
+      "quote": "Within 30 days after receipt of any such notice, the Inspector General of the Department of Energy shall submit to the appropriate committees of Congress a statement concerning such exercise.",
+      "holder": "the Inspector General of the Department of Energy",
+      "holder_start": 49,
+      "holder_end": 98
+    },
+    {
+      "id": "holdlaw6-05",
+      "locator": "/us/usc/t5/s903/b",
+      "quote": "The President shall also submit such further background or other information as the Congress may require for its consideration of the plan.",
+      "holder": "The President",
+      "holder_start": 0,
+      "holder_end": 13
+    },
+    {
+      "id": "holdlaw6-06",
+      "locator": "/us/usc/t5/s1006/b/3",
+      "quote": "Upon completion of the review, the Administrator shall make recommendations to the President and to either the agency head or Congress with respect to action the Administrator believes should be taken.",
+      "holder": "the Administrator",
+      "holder_start": 31,
+      "holder_end": 48
+    },
+    {
+      "id": "holdlaw6-07",
+      "locator": "/us/usc/t5/s1102/d",
+      "quote": "Each Associate Director shall be appointed by the Director.",
+      "holder": "the Director",
+      "holder_start": 46,
+      "holder_end": 58
+    },
+    {
+      "id": "holdlaw6-08",
+      "locator": "/us/usc/t5/s1507/b",
+      "quote": "Testimony shall be reduced to writing by the individual taking the deposition, or under his direction, and shall be subscribed by the deponent.",
+      "holder": "the deponent",
+      "holder_start": 130,
+      "holder_end": 142
+    },
+    {
+      "id": "holdlaw6-09",
+      "locator": "/us/usc/t5/s3171/c",
+      "quote": "The Program shall be administered by a Director, appointed by the Administrator under authorities of the General Services Administration.",
+      "holder": "a Director",
+      "holder_start": 37,
+      "holder_end": 47
+    },
+    {
+      "id": "holdlaw6-10",
+      "locator": "/us/usc/t5/s8423/c",
+      "quote": "The Board of Actuaries shall review the computations of the Office and may make any adjustment with respect to any such amount which the Board determines appropriate.",
+      "holder": "The Board of Actuaries",
+      "holder_start": 0,
+      "holder_end": 22
+    },
+    {
+      "id": "holdlaw6-11",
+      "locator": "/us/usc/t5/s8469/d",
+      "quote": "Any amount erroneously withheld from an annuity and paid to a State by the Office shall be repaid by the State in accordance with regulations issued by the Office.",
+      "holder": "the State",
+      "holder_start": 101,
+      "holder_end": 110
+    },
+    {
+      "id": "holdlaw6-12",
+      "locator": "/us/usc/t5/s9008/b",
+      "quote": "The Office shall provide for periodic coordinated enrollment, promotion, and education efforts in consultation with the carriers.",
+      "holder": "The Office",
+      "holder_start": 0,
+      "holder_end": 10
+    },
+    {
+      "id": "holdlaw6-13",
+      "locator": "/us/usc/t5/s13121/b",
+      "quote": "There shall be at the head of the Office of Government Ethics a Director (hereinafter referred to as the “Director”), who shall be appointed by the President, by and with the advice and consent of the Senate.",
+      "holder": "the President",
+      "holder_start": 144,
+      "holder_end": 157
+    },
+    {
+      "id": "holdlaw6-14",
+      "locator": "/us/usc/t5/s411/a",
+      "quote": "The Chairperson of the Federal Deposit Insurance Corporation may delegate the authority specified in the 2d sentence of section 403(a) of this title to the Vice Chairperson of the Board of Directors of the Federal Deposit Insurance Corporation, but may not delegate such authority to any other officer or employee of the Corporation.",
+      "holder": "The Chairperson of the Federal Deposit Insurance Corporation",
+      "holder_start": 0,
+      "holder_end": 60
+    },
+    {
+      "id": "holdlaw6-15",
+      "locator": "/us/usc/t5/s424/d/7/E/iii/II",
+      "quote": "Subject to any other provision of law that would otherwise prohibit disclosure of such information, the Integrity Committee may provide any report authored by the Integrity Committee to any Member of Congress.",
+      "holder": "the Integrity Committee",
+      "holder_start": 100,
+      "holder_end": 123
+    },
+    {
+      "id": "holdlaw6-16",
+      "locator": "/us/usc/t5/s1005/a",
+      "quote": "The President may delegate responsibility for evaluating and taking action, where appropriate, with respect to all public recommendations made to the President by Presidential advisory committees.",
+      "holder": "The President",
+      "holder_start": 0,
+      "holder_end": 13
+    },
+    {
+      "id": "holdlaw6-17",
+      "locator": "/us/usc/t5/s3330f/f/6",
+      "quote": "The Director may designate 1 or more agencies to participate in the development, establishment, operation, and support of the covered website.",
+      "holder": "The Director",
+      "holder_start": 0,
+      "holder_end": 12
+    },
+    {
+      "id": "holdlaw6-18",
+      "locator": "/us/usc/t5/s3375/b",
+      "quote": "The head of the Federal agency concerned may waive in whole or in part a right of recovery under this subsection with respect to a State or local government employee on assignment with the agency.",
+      "holder": "The head of the Federal agency concerned",
+      "holder_start": 0,
+      "holder_end": 40
+    },
+    {
+      "id": "holdlaw6-19",
+      "locator": "/us/usc/t5/s3383/c",
+      "quote": "The board may approve or rescind the determination of the Secretary.",
+      "holder": "The board",
+      "holder_start": 0,
+      "holder_end": 9
+    },
+    {
+      "id": "holdlaw6-20",
+      "locator": "/us/usc/t5/s9501/c",
+      "quote": "Such written agreement may be imposed by the Federal Services Impasses Panel under section 7119.",
+      "holder": "the Federal Services Impasses Panel",
+      "holder_start": 41,
+      "holder_end": 76
+    },
+    {
+      "id": "holdlaw6-21",
+      "locator": "/us/usc/t5/s4115",
+      "quote": "The Office, on request, may make the information available to an agency and to Congress.",
+      "holder": "The Office",
+      "holder_start": 0,
+      "holder_end": 10
+    },
+    {
+      "id": "holdlaw6-22",
+      "locator": "/us/usc/t5/s7104/f/1",
+      "quote": "The General Counsel may be removed at any time by the President.",
+      "holder": "the President",
+      "holder_start": 50,
+      "holder_end": 63
+    },
+    {
+      "id": "holdlaw6-23",
+      "locator": "/us/usc/t5/s7105/d",
+      "quote": "The Authority may delegate to officers and employees appointed under this subsection authority to perform such duties and make such expenditures as may be necessary.",
+      "holder": "The Authority",
+      "holder_start": 0,
+      "holder_end": 13
+    },
+    {
+      "id": "holdlaw6-24",
+      "locator": "/us/usc/t5/s7312",
+      "quote": "The Office, on written request of the head of the agency or the individual so removed, may determine whether the individual is eligible for employment in an agency other than the agency from which removed.",
+      "holder": "The Office",
+      "holder_start": 0,
+      "holder_end": 10
+    },
+    {
+      "id": "holdlaw6-25",
+      "locator": "/us/usc/t5/s8347/f",
+      "quote": "The Board may recommend to the Office and to Congress such changes as in the Board’s judgment are necessary to protect the public interest and maintain the System on a sound financial basis.",
+      "holder": "The Board",
+      "holder_start": 0,
+      "holder_end": 9
+    },
+    {
+      "id": "holdlaw6-26",
+      "locator": "/us/usc/t5/s9809/g/1",
+      "quote": "The repayment period may be extended by the Administrator when determined to be necessary, as established by regulation.",
+      "holder": "the Administrator",
+      "holder_start": 40,
+      "holder_end": 57
+    },
+    {
+      "id": "holdlaw6-27",
+      "locator": "/us/usc/t5/s407/b",
+      "quote": "The Inspector General shall not, after receipt of a complaint or information from an employee, disclose the identity of the employee without the consent of the employee, unless the Inspector General determines the disclosure is unavoidable during the course of the investigation.",
+      "holder": "The Inspector General",
+      "holder_start": 0,
+      "holder_end": 21
+    },
+    {
+      "id": "holdlaw6-28",
+      "locator": "/us/usc/t5/s410/a",
+      "quote": "The Chairman of the Commission may delegate the authority specified in the 2d sentence of section 403(a) of this title to another member of the Nuclear Regulatory Commission, but shall not delegate such authority to any other officer or employee of the Commission.",
+      "holder": "The Chairman of the Commission",
+      "holder_start": 0,
+      "holder_end": 30
+    },
+    {
+      "id": "holdlaw6-29",
+      "locator": "/us/usc/t5/s412/a/4",
+      "quote": "The Secretary of the Treasury may not exercise any power under paragraph (1) or (2) with respect to the Treasury Inspector General for Tax Administration.",
+      "holder": "The Secretary of the Treasury",
+      "holder_start": 0,
+      "holder_end": 29
+    },
+    {
+      "id": "holdlaw6-30",
+      "locator": "/us/usc/t5/s415/d/1",
+      "quote": "Except as provided in paragraph (2), the head of the designated Federal entity shall not prevent or prohibit the Inspector General from initiating, carrying out, or completing any audit or investigation, or from issuing any subpoena during the course of any audit or investigation.",
+      "holder": "the head of the designated Federal entity",
+      "holder_start": 37,
+      "holder_end": 78
+    },
+    {
+      "id": "holdlaw6-31",
+      "locator": "/us/usc/t5/s570",
+      "quote": "A rule which is the product of negotiated rulemaking and is subject to judicial review shall not be accorded any greater deference by a court than a rule which is the product of other rulemaking procedures.",
+      "holder": "a court",
+      "holder_start": 134,
+      "holder_end": 141
+    },
+    {
+      "id": "holdlaw6-32",
+      "locator": "/us/usc/t5/s1211/b",
+      "quote": "The Special Counsel may not hold another office or position in the Government of the United States, except as otherwise provided by law or at the direction of the President.",
+      "holder": "The Special Counsel",
+      "holder_start": 0,
+      "holder_end": 19
+    },
+    {
+      "id": "holdlaw6-33",
+      "locator": "/us/usc/t5/s3330d/c/2",
+      "quote": "A spouse of a disabled or deceased member of the Armed Forces may not receive more than 1 permanent appointment under this section.",
+      "holder": "A spouse of a disabled or deceased member of the Armed Forces",
+      "holder_start": 0,
+      "holder_end": 61
+    },
+    {
+      "id": "holdlaw6-34",
+      "locator": "/us/usc/t5/s3704/d",
+      "quote": "A private sector organization may not charge the Federal Government, as direct or indirect costs under a Federal contract, the costs of pay or benefits paid by the organization to an employee assigned to an agency under this chapter for the period of the assignment.",
+      "holder": "A private sector organization",
+      "holder_start": 0,
+      "holder_end": 29
+    },
+    {
+      "id": "holdlaw6-35",
+      "locator": "/us/usc/t5/s5317",
+      "quote": "The President may not take action under this section with respect to a position the pay for which is fixed at a specific rate by this subchapter or by statute enacted after August 14, 1964.",
+      "holder": "The President",
+      "holder_start": 0,
+      "holder_end": 13
+    },
+    {
+      "id": "holdlaw6-36",
+      "locator": "/us/usc/t5/s7123/d",
+      "quote": "A court shall not grant any temporary relief under this section if it would interfere with the ability of the agency to carry out its essential functions or if the Authority fails to establish probable cause that an unfair labor practice is being committed.",
+      "holder": "A court",
+      "holder_start": 0,
+      "holder_end": 7
+    },
+    {
+      "id": "holdlaw6-37",
+      "locator": "/us/usc/t5/s9807/c/1",
+      "quote": "The Administrator may not delegate this authority.",
+      "holder": "The Administrator",
+      "holder_start": 0,
+      "holder_end": 17
+    },
+    {
+      "id": "holdlaw6-38",
+      "locator": "/us/usc/t5/s8903c/e/1",
+      "quote": "Except as provided under paragraph (3), a Postal Service Medicare covered annuitant may not enroll in a Program plan unless the annuitant is entitled to benefits under Medicare part A and enrolled in Medicare part B.",
+      "holder": "a Postal Service Medicare covered annuitant",
+      "holder_start": 40,
+      "holder_end": 83
+    },
+    {
+      "id": "holdlaw6-39",
+      "locator": "/us/usc/t5/s6329b/d/3",
+      "quote": "An agency may not further extend a period of investigative leave of an employee under paragraph (1) on or after the date that is 30 calendar days after the completion of the investigation of the employee by an investigative entity.",
+      "holder": "An agency",
+      "holder_start": 0,
+      "holder_end": 9
+    }
+  ]
+}

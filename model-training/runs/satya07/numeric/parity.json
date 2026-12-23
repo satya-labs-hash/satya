@@ -1,0 +1,88 @@
+{
+  "reference_sha": "31c41387fc75949092cfa85945ef3e0e6125f760191753904cdaf2ea5bda8372",
+  "historic_sha": "6a1eec7446337804f595e15a589d891fd26cb45c07fd3e7bc93043311b74d543",
+  "stable_sha": "5ca4dac0a6a4b4dce608aae590c612369c47e7c38d471ea76eea8c02ca143608",
+  "probe_sha": "50b82e1b07013b7ae2a1fb2f80a66606064f47eb49bbb2745465506c3f01e601",
+  "geometry_sha": "53ffe457d60d9e4e6690215b86feeade4253446564560cfa4d3eba82d7711620",
+  "runtime": "Device(gpu, 0)",
+  "input_count": 627,
+  "clauses": 121,
+  "routes": {
+    "single_or_no_predicate": 405,
+    "binding": 53,
+    "additional_facts": 157,
+    "conditional_facts": 8,
+    "priority_or_condition": 4
+  },
+  "widths": [
+    {
+      "order": "original",
+      "width": 1,
+      "n": 627,
+      "raw_mismatched": 0,
+      "seconds": 2.121553208096884
+    },
+    {
+      "order": "reversed",
+      "width": 2,
+      "n": 627,
+      "raw_mismatched": 0,
+      "seconds": 1.9631492920452729
+    },
+    {
+      "order": "permuted",
+      "width": 7,
+      "n": 627,
+      "raw_mismatched": 0,
+      "seconds": 1.7148525839438662
+    },
+    {
+      "order": "original",
+      "width": 16,
+      "n": 627,
+      "raw_mismatched": 0,
+      "seconds": 1.6404794169357046
+    },
+    {
+      "order": "permuted",
+      "width": 32,
+      "n": 627,
+      "raw_mismatched": 0,
+      "seconds": 1.615441708941944
+    },
+    {
+      "order": "original",
+      "width": 128,
+      "n": 627,
+      "raw_mismatched": 0,
+      "seconds": 1.694859999930486
+    },
+    {
+      "order": "duplicates",
+      "width": 639,
+      "n": 639,
+      "raw_mismatched": 0,
+      "seconds": 1.6127180830808356
+    }
+  ],
+  "checks": 4401,
+  "seconds": {
+    "stable": [
+      1.57612845802214,
+      1.5786128749605268,
+      1.5607318329857662,
+      1.5602831250289455
+    ],
+    "legacy_batch": [
+      0.8216705420054495,
+      0.8149501249426976,
+      0.8348280829377472,
+      0.8189148330129683
+    ]
+  },
+  "median_seconds": {
+    "stable": 1.568430145503953,
+    "legacy_batch": 0.8202926875092089
+  },
+  "stable_over_legacy": 1.9120372147488458
+}

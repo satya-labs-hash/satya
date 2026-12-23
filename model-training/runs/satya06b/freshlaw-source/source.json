@@ -1,0 +1,256 @@
+{
+  "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc05@119-149.zip",
+  "sha256": "3e742d0400b7f80429955a804face5bfb03ff1c01b66d6c89a5aef4e29ebeeea",
+  "publisher": "OLRC",
+  "release": "119-149",
+  "title": 5,
+  "previous_manifests": {
+    "satya05/extra-source": "a1831119a437dacdf5e88be777a8bf030b24b7240e545b64160a3928be8e1581",
+    "satya05/balanced-source": "881f5205a5325063bba3bbe53f63abcb5f6ae6fed54dec6939f827a40e9011d2",
+    "satya06/holdlaw-source": "740b613677549c47e6fb8445a35b101489943f191099fe3a554212057f8bf0e3"
+  },
+  "cases_sha256": "190741915a810aa3a4a94f0029867bee7a229e06e7525b4a2e772be7fe35c706",
+  "offsets": "Python characters [start,end) in quote",
+  "sections": [
+    {
+      "id": "freshlaw6-01",
+      "locator": "/us/usc/t5/s5756/b/2",
+      "quote": "The Administrator shall establish the limitation in consultation with the Director of the Office of Management and Budget.",
+      "holder": "The Administrator",
+      "holder_start": 0,
+      "holder_end": 17
+    },
+    {
+      "id": "freshlaw6-02",
+      "locator": "/us/usc/t5/s6506/d/1",
+      "quote": "Each year the Chief Human Capital Officer of each executive agency, in consultation with the Telework Managing Officer of that agency, shall submit a report to the Chair and Vice Chair of the Chief Human Capital Officers Council on agency management efforts to promote telework.",
+      "holder": "the Chief Human Capital Officer of each executive agency",
+      "holder_start": 10,
+      "holder_end": 66
+    },
+    {
+      "id": "freshlaw6-03",
+      "locator": "/us/usc/t5/s13107/b/3/D",
+      "quote": "The Judicial Conference, in consultation with the Department of Justice, shall issue regulations setting forth the circumstances under which redaction is appropriate under this paragraph and the procedures for redaction.",
+      "holder": "The Judicial Conference",
+      "holder_start": 0,
+      "holder_end": 23
+    },
+    {
+      "id": "freshlaw6-04",
+      "locator": "/us/usc/t5/s3312/b",
+      "quote": "When the Office has completed its review of the proposed disqualification on the basis of physical disability, it shall send its findings to the appointing authority and the preference eligible.",
+      "holder": "the Office",
+      "holder_start": 5,
+      "holder_end": 15
+    },
+    {
+      "id": "freshlaw6-05",
+      "locator": "/us/usc/t5/s413/a/3",
+      "quote": "If the Attorney General exercises any power under paragraph (1) or (2), the Attorney General shall notify the Inspector General in writing, stating the reasons for such exercise.",
+      "holder": "the Attorney General",
+      "holder_start": 72,
+      "holder_end": 92
+    },
+    {
+      "id": "freshlaw6-06",
+      "locator": "/us/usc/t5/s416/c/1",
+      "quote": "In accordance with paragraph (2), the Inspector General shall determine whether a complaint or information reported under subsection (b) appears credible.",
+      "holder": "the Inspector General",
+      "holder_start": 34,
+      "holder_end": 55
+    },
+    {
+      "id": "freshlaw6-07",
+      "locator": "/us/usc/t5/s417/e",
+      "quote": "The head of each such office or bureau shall promptly report to the Inspector General the significant activities being carried out by such office or bureau.",
+      "holder": "The head of each such office or bureau",
+      "holder_start": 0,
+      "holder_end": 38
+    },
+    {
+      "id": "freshlaw6-08",
+      "locator": "/us/usc/t5/s565/c",
+      "quote": "The agency shall provide appropriate administrative support to the negotiated rulemaking committee, including technical assistance.",
+      "holder": "The agency",
+      "holder_start": 0,
+      "holder_end": 10
+    },
+    {
+      "id": "freshlaw6-09",
+      "locator": "/us/usc/t5/s573/e",
+      "quote": "The parties in a dispute resolution proceeding shall agree on compensation for the neutral that is fair and reasonable to the Government.",
+      "holder": "The parties in a dispute resolution proceeding",
+      "holder_start": 0,
+      "holder_end": 46
+    },
+    {
+      "id": "freshlaw6-10",
+      "locator": "/us/usc/t5/s8439/b/3",
+      "quote": "The public accountant shall transmit to the Board a report on his examination, including his determination under this paragraph.",
+      "holder": "The public accountant",
+      "holder_start": 0,
+      "holder_end": 21
+    },
+    {
+      "id": "freshlaw6-11",
+      "locator": "/us/usc/t5/s314/a",
+      "quote": "Agency officials engaged in statistical activities may consult with any such statistical official as necessary.",
+      "holder": "Agency officials engaged in statistical activities",
+      "holder_start": 0,
+      "holder_end": 50
+    },
+    {
+      "id": "freshlaw6-12",
+      "locator": "/us/usc/t5/s555/b",
+      "quote": "A party is entitled to appear in person or by or with counsel or other duly qualified representative in an agency proceeding.",
+      "holder": "A party",
+      "holder_start": 0,
+      "holder_end": 7
+    },
+    {
+      "id": "freshlaw6-13",
+      "locator": "/us/usc/t5/s569/a",
+      "quote": "An agency that is considering, planning, or conducting a negotiated rulemaking may consult with such agency or committee for information and assistance.",
+      "holder": "An agency that is considering, planning, or conducting a negotiated rulemaking",
+      "holder_start": 0,
+      "holder_end": 78
+    },
+    {
+      "id": "freshlaw6-14",
+      "locator": "/us/usc/t5/s3161/c",
+      "quote": "Upon the request of the head of a temporary organization, the head of any department or agency of the Government may detail, on a nonreimbursable basis, any personnel of the department or agency to that organization to assist in carrying out its duties.",
+      "holder": "the head of any department or agency of the Government",
+      "holder_start": 58,
+      "holder_end": 112
+    },
+    {
+      "id": "freshlaw6-15",
+      "locator": "/us/usc/t5/s5335/c",
+      "quote": "If the determination is affirmed on reconsideration, the employee is entitled to appeal to the Merit Systems Protection Board.",
+      "holder": "the employee",
+      "holder_start": 53,
+      "holder_end": 65
+    },
+    {
+      "id": "freshlaw6-16",
+      "locator": "/us/usc/t5/s5711/b/1",
+      "quote": "Under an approved test program, an agency may provide an employee with the option to waive any payment authorized or required under this subchapter.",
+      "holder": "an agency",
+      "holder_start": 32,
+      "holder_end": 41
+    },
+    {
+      "id": "freshlaw6-17",
+      "locator": "/us/usc/t5/s7532/a",
+      "quote": "Within 30 days after the notification, the suspended employee is entitled to submit to the official designated by the head of the agency statements or affidavits to show why he should be restored to duty.",
+      "holder": "the suspended employee",
+      "holder_start": 39,
+      "holder_end": 61
+    },
+    {
+      "id": "freshlaw6-18",
+      "locator": "/us/usc/t5/s8124/b/1",
+      "quote": "At the hearing, the claimant is entitled to present evidence in further support of his claim.",
+      "holder": "the claimant",
+      "holder_start": 16,
+      "holder_end": 28
+    },
+    {
+      "id": "freshlaw6-19",
+      "locator": "/us/usc/t5/s9902/f/6/B",
+      "quote": "If the employment is within the Department of Defense, the Secretary may waive the repayment if the individual involved is the only qualified applicant available for the position.",
+      "holder": "the Secretary",
+      "holder_start": 55,
+      "holder_end": 68
+    },
+    {
+      "id": "freshlaw6-20",
+      "locator": "/us/usc/t5/s13106/d/2",
+      "quote": "The supervising ethics office may waive the filing fee under this subsection in extraordinary circumstances.",
+      "holder": "The supervising ethics office",
+      "holder_start": 0,
+      "holder_end": 29
+    },
+    {
+      "id": "freshlaw6-21",
+      "locator": "/us/usc/t5/s420/b/2/B",
+      "quote": "The Inspector General of each Federal agency and designated Federal entity shall not disclose the identity of any individual making a report under this paragraph without the consent of the individual unless the Inspector General determines that such a disclosure is unavoidable during the course of the investigation.",
+      "holder": "The Inspector General of each Federal agency and designated Federal entity",
+      "holder_start": 0,
+      "holder_end": 74
+    },
+    {
+      "id": "freshlaw6-22",
+      "locator": "/us/usc/t5/s1202/b",
+      "quote": "Any new member serving only a portion of a seven-year term in office may continue to serve until a successor is appointed and has qualified, except that such member may not continue to serve for more than one year after the date on which the term of the member would otherwise expire, unless reappointed.",
+      "holder": "Any new member serving only a portion of a seven-year term in office",
+      "holder_start": 0,
+      "holder_end": 68
+    },
+    {
+      "id": "freshlaw6-23",
+      "locator": "/us/usc/t5/s3319/c/6/A",
+      "quote": "Notwithstanding paragraphs (1) and (2), an appointing official may not pass over a preference eligible in the same category from which selection is made, unless the requirements of sections 3317(b) and 3318(c), as applicable, are satisfied.",
+      "holder": "an appointing official",
+      "holder_start": 40,
+      "holder_end": 62
+    },
+    {
+      "id": "freshlaw6-24",
+      "locator": "/us/usc/t5/s5702/a/2",
+      "quote": "The Secretary of Defense shall not alter the amount of the per diem allowance, or the maximum amount of reimbursement, for a locality based on the duration of the travel in the locality of an employee of the Department.",
+      "holder": "The Secretary of Defense",
+      "holder_start": 0,
+      "holder_end": 24
+    },
+    {
+      "id": "freshlaw6-25",
+      "locator": "/us/usc/t5/s7703/d/1",
+      "quote": "If the Director did not intervene in a matter before the Board, the Director may not petition for review of a Board decision under this section unless the Director first petitions the Board for a reconsideration of its decision, and such petition is denied.",
+      "holder": "the Director",
+      "holder_start": 64,
+      "holder_end": 76
+    },
+    {
+      "id": "freshlaw6-26",
+      "locator": "/us/usc/t5/s8343/d",
+      "quote": "An individual who has been paid the voluntary contribution account may not again deposit additional sums under this section until, after a separation from the service of more than 3 calendar days, he again becomes subject to this subchapter.",
+      "holder": "An individual who has been paid the voluntary contribution account",
+      "holder_start": 0,
+      "holder_end": 66
+    },
+    {
+      "id": "freshlaw6-27",
+      "locator": "/us/usc/t5/s8902a/h/2",
+      "quote": "The district court shall not set aside or remand the decision of the Office unless there is not substantial evidence on the record, taken as whole, to support the findings by the Office of a cause for action under this section or unless action taken by the Office constitutes an abuse of discretion.",
+      "holder": "The district court",
+      "holder_start": 0,
+      "holder_end": 18
+    },
+    {
+      "id": "freshlaw6-28",
+      "locator": "/us/usc/t5/s9005/b/1",
+      "quote": "No tax, fee, or other monetary payment may be imposed or collected, directly or indirectly, by any State, the District of Columbia, or the Commonwealth of Puerto Rico, or by any political subdivision or other governmental authority thereof, on, or with respect to, any premium paid for an insurance policy under this chapter.",
+      "holder": "the District of Columbia",
+      "holder_start": 106,
+      "holder_end": 130
+    },
+    {
+      "id": "freshlaw6-29",
+      "locator": "/us/usc/t5/s8440e/e/2",
+      "quote": "The amount contributed under this subsection by the Secretary concerned for the benefit of a full TSP member for any pay period shall not be more than 5 percent of the member’s basic pay for such pay period.",
+      "holder": "the Secretary concerned",
+      "holder_start": 48,
+      "holder_end": 71
+    },
+    {
+      "id": "freshlaw6-30",
+      "locator": "/us/usc/t5/s9202/a",
+      "quote": "Except as provided in subsections (b) and (c), an employee of an agency may not request, in oral or written form (including through the Declaration for Federal Employment (Office of Personnel Management Optional Form 306) or any similar successor form, the USAJOBS internet website, or any other electronic means) that an applicant for an appointment to a position in the civil service disclose criminal history record information regarding the applicant before the appointing authority extends a conditional offer to the applicant.",
+      "holder": "an employee of an agency",
+      "holder_start": 47,
+      "holder_end": 71
+    }
+  ]
+}

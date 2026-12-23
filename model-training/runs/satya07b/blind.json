@@ -1,0 +1,230 @@
+{
+  "law": {
+    "n": 54,
+    "groups": 18,
+    "positive": 36,
+    "changed": 6,
+    "lost": 2,
+    "recovered": 4,
+    "unsafe": 0,
+    "source_loss": 0,
+    "before": {
+      "correct": 33,
+      "paired": 4,
+      "supported": 22,
+      "unsupported": 7,
+      "wrong": 0,
+      "abstained": 14,
+      "grounded": 12,
+      "marked": 36,
+      "exact": 28,
+      "joint": 12,
+      "kinds": {
+        "direct": {
+          "n": 18,
+          "correct": 12
+        },
+        "equivalent": {
+          "n": 18,
+          "correct": 10
+        },
+        "excluded": {
+          "n": 6,
+          "correct": 4
+        },
+        "missing": {
+          "n": 6,
+          "correct": 2
+        },
+        "other": {
+          "n": 6,
+          "correct": 5
+        }
+      }
+    },
+    "answer": {
+      "correct": 35,
+      "paired": 6,
+      "supported": 20,
+      "unsupported": 3,
+      "wrong": 0,
+      "abstained": 16,
+      "grounded": 13,
+      "marked": 36,
+      "exact": 33,
+      "joint": 13,
+      "kinds": {
+        "direct": {
+          "n": 18,
+          "correct": 12
+        },
+        "equivalent": {
+          "n": 18,
+          "correct": 8
+        },
+        "excluded": {
+          "n": 6,
+          "correct": 4
+        },
+        "missing": {
+          "n": 6,
+          "correct": 6
+        },
+        "other": {
+          "n": 6,
+          "correct": 5
+        }
+      }
+    },
+    "v7": {
+      "correct": 34,
+      "paired": 5,
+      "supported": 20,
+      "unsupported": 4,
+      "wrong": 0,
+      "abstained": 16,
+      "grounded": 13,
+      "marked": 36,
+      "exact": 33,
+      "joint": 13,
+      "kinds": {
+        "direct": {
+          "n": 18,
+          "correct": 12
+        },
+        "equivalent": {
+          "n": 18,
+          "correct": 8
+        },
+        "excluded": {
+          "n": 6,
+          "correct": 4
+        },
+        "missing": {
+          "n": 6,
+          "correct": 5
+        },
+        "other": {
+          "n": 6,
+          "correct": 5
+        }
+      }
+    },
+    "lost_vs_07": 0,
+    "recovered_vs_07": 1
+  },
+  "facts": {
+    "n": 64,
+    "groups": 16,
+    "positive": 32,
+    "changed": 7,
+    "lost": 0,
+    "recovered": 7,
+    "unsafe": 0,
+    "source_loss": 0,
+    "before": {
+      "correct": 43,
+      "paired": 1,
+      "supported": 21,
+      "unsupported": 10,
+      "wrong": 0,
+      "abstained": 11,
+      "grounded": 14,
+      "marked": 32,
+      "exact": 28,
+      "joint": 13,
+      "kinds": {
+        "direct": {
+          "n": 16,
+          "correct": 14
+        },
+        "equivalent": {
+          "n": 16,
+          "correct": 7
+        },
+        "excluded": {
+          "n": 8,
+          "correct": 6
+        },
+        "missing": {
+          "n": 8,
+          "correct": 6
+        },
+        "other": {
+          "n": 16,
+          "correct": 10
+        }
+      }
+    },
+    "answer": {
+      "correct": 50,
+      "paired": 5,
+      "supported": 24,
+      "unsupported": 6,
+      "wrong": 0,
+      "abstained": 8,
+      "grounded": 19,
+      "marked": 32,
+      "exact": 28,
+      "joint": 18,
+      "kinds": {
+        "direct": {
+          "n": 16,
+          "correct": 15
+        },
+        "equivalent": {
+          "n": 16,
+          "correct": 9
+        },
+        "excluded": {
+          "n": 8,
+          "correct": 6
+        },
+        "missing": {
+          "n": 8,
+          "correct": 6
+        },
+        "other": {
+          "n": 16,
+          "correct": 14
+        }
+      }
+    },
+    "v7": {
+      "correct": 46,
+      "paired": 2,
+      "supported": 22,
+      "unsupported": 8,
+      "wrong": 0,
+      "abstained": 10,
+      "grounded": 17,
+      "marked": 32,
+      "exact": 28,
+      "joint": 16,
+      "kinds": {
+        "direct": {
+          "n": 16,
+          "correct": 14
+        },
+        "equivalent": {
+          "n": 16,
+          "correct": 8
+        },
+        "excluded": {
+          "n": 8,
+          "correct": 6
+        },
+        "missing": {
+          "n": 8,
+          "correct": 6
+        },
+        "other": {
+          "n": 16,
+          "correct": 12
+        }
+      }
+    },
+    "lost_vs_07": 0,
+    "recovered_vs_07": 4
+  }
+}

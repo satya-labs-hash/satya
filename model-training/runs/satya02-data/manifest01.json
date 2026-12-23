@@ -1,0 +1,28 @@
+{
+  "train": {
+    "sha256": "ffbd4227f6dfb9725bf51858dddb397ae7dbf53e972d85be2c36e22538a0f0d9",
+    "rows": 6144,
+    "new_groups": 2560,
+    "labels": {
+      "required": 1120,
+      "permitted": 5273,
+      "prohibited": 5176,
+      "unknown": 719
+    }
+  },
+  "valid": {
+    "sha256": "0112b411083a6989b1752f4a231a5d54154e7e264229e5742ac6fc5a1d89e2c9",
+    "rows": 576,
+    "new_groups": 240,
+    "labels": {
+      "unknown": 64,
+      "required": 104,
+      "permitted": 489,
+      "prohibited": 495
+    }
+  },
+  "binary": {
+    "sha256": "f3a32daf5af29d5c7f61fea4176ad1f18cc37eb4870ed76cad43e8d615318526",
+    "rows": 2048
+  }
+}

@@ -1,0 +1,314 @@
+[
+  {
+    "id": "usc-t9-s301",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"The Inter-American Convention on International Commercial Arbitration of January 30, 1975, shall be enforced in United States courts in accordance with this chapter.\" How does the passage classify enforcement of the Convention in United States courts under this chapter?",
+    "category": "/us/usc/t9/s301",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      -2.765625,
+      0.291015625,
+      -0.431640625,
+      10.0
+    ]
+  },
+  {
+    "id": "usc-t9-s306",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"In the event the rules of procedure of the Inter-American Commercial Arbitration Commission are modified or amended in accordance with the procedures for amendment of the rules of that Commission, the Secretary of State, by regulation in accordance with section 553 of title 5, consistent with the aims and purposes of this Convention, may prescribe that such modifications or amendments shall be effective for purposes of this chapter.\" All amendment and regulatory conditions are met. How does the passage classify the Secretary prescribing that the changes take effect?",
+    "category": "/us/usc/t9/s306",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.796875,
+      0.828125,
+      2.359375,
+      4.90625
+    ]
+  },
+  {
+    "id": "usc-t11-s105",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"Notwithstanding subsection (a) of this section, a court may not appoint a receiver in a case under this title.\" How does the passage classify the court appointing a receiver in a case under this title?",
+    "category": "/us/usc/t11/s105",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -2.171875,
+      2.875,
+      -0.6640625,
+      4.59375
+    ]
+  },
+  {
+    "id": "usc-t11-s110",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"A bankruptcy petition preparer shall not execute any document on behalf of a debtor.\" How does the passage classify a bankruptcy petition preparer signing a document on the debtor's behalf?",
+    "category": "/us/usc/t11/s110",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.671875,
+      1.5703125,
+      0.0306396484375,
+      11.9375
+    ]
+  },
+  {
+    "id": "usc-t11-s111",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"Not later than 30 days after any final decision under paragraph (4), an interested person may seek judicial review of such decision in the appropriate district court of the United States.\" An interested person applies on day ten after the specified decision. How does the passage classify seeking review in the appropriate court?",
+    "category": "/us/usc/t11/s111",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.6640625,
+      1.171875,
+      1.171875,
+      6.6875
+    ]
+  },
+  {
+    "id": "usc-t15-s4902",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"Any member of the Committee may appoint a designee to serve in place of such member on the Committee.\" How does the passage classify a member appointing a substitute to serve on the Committee?",
+    "category": "/us/usc/t15/s4902",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.1220703125,
+      0.76953125,
+      -0.380859375,
+      13.875
+    ]
+  },
+  {
+    "id": "usc-t15-s4904",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"The Secretary shall regularly consult with representatives of the private sector and officials of State and local governments to assess the adequacy of United States trade information.\" How does the passage classify the Secretary consulting these groups regularly about the adequacy of trade information?",
+    "category": "/us/usc/t15/s4904",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      -3.203125,
+      0.79296875,
+      0.072265625,
+      12.3125
+    ]
+  },
+  {
+    "id": "usc-t15-s4907",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"The Secretary shall manage the Data Bank to provide the most appropriate data retrieval system or systems possible.\" How does the passage classify managing the Data Bank to provide the most appropriate retrieval system possible?",
+    "category": "/us/usc/t15/s4907",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      -4.125,
+      1.0078125,
+      1.109375,
+      8.8125
+    ]
+  },
+  {
+    "id": "usc-t15-s6403",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"The Council, if established, shall reimburse the qualified industry organizations for the cost of the referendum accounting and documentation.\" The Council has been established. How does the passage classify reimbursing the qualified organizations for those accounting and documentation costs?",
+    "category": "/us/usc/t15/s6403",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      -4.71875,
+      1.515625,
+      1.6875,
+      2.59375
+    ]
+  },
+  {
+    "id": "usc-t15-s6406",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"The Council may bring suit in Federal court to compel compliance with an assessment levied by the Council under this chapter.\" How does the passage classify the Council bringing a federal suit to enforce its assessment?",
+    "category": "/us/usc/t15/s6406",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.70703125,
+      1.03125,
+      -0.2119140625,
+      9.6875
+    ]
+  },
+  {
+    "id": "usc-t15-s7215",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"Hearings under this section shall not be public, unless otherwise ordered by the Board for good cause shown, with the consent of the parties to such hearing.\" The Board has made no order opening the hearing. How does the passage classify holding it in public?",
+    "category": "/us/usc/t15/s7215",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -3.09375,
+      3.28125,
+      0.20703125,
+      5.75
+    ]
+  },
+  {
+    "id": "usc-t15-s8202",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"No State other than an insured\u2019s home State may require a surplus lines broker to be licensed in order to sell, solicit, or negotiate nonadmitted insurance with respect to such insured.\" How does the passage classify a different State imposing this licensing requirement for the insured's coverage?",
+    "category": "/us/usc/t15/s8202",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.921875,
+      0.8515625,
+      2.125,
+      5.40625
+    ]
+  },
+  {
+    "id": "usc-t17-s1202",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"No person shall knowingly and with the intent to induce, enable, facilitate, or conceal infringement\u2014 (1) provide copyright management information that is false, or (2) distribute or import for distribution copyright management information that is false.\" How does the passage classify knowingly supplying false copyright management information to conceal infringement?",
+    "category": "/us/usc/t17/s1202",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.8359375,
+      1.3828125,
+      1.9140625,
+      6.90625
+    ]
+  },
+  {
+    "id": "usc-t17-s1203",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"Any person injured by a violation of section 1201 or 1202 may bring a civil action in an appropriate United States district court for such violation.\" How does the passage classify a person injured by a section 1202 violation suing over it in the proper federal district court?",
+    "category": "/us/usc/t17/s1203",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -1.9296875,
+      0.71875,
+      -0.82421875,
+      3.78125
+    ]
+  },
+  {
+    "id": "usc-t28-s471",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"There shall be implemented by each United States district court, in accordance with this chapter, a civil justice expense and delay reduction plan.\" How does the passage classify each United States district court implementing the specified plan?",
+    "category": "/us/usc/t28/s471",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      -3.421875,
+      0.84375,
+      1.390625,
+      5.40625
+    ]
+  },
+  {
+    "id": "usc-t28-s475",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"After developing or selecting a civil justice expense and delay reduction plan, each United States district court shall assess annually the condition of the court\u2019s civil and criminal dockets with a view to determining appropriate additional actions that may be taken by the court to reduce cost and delay in civil litigation and to improve the litigation management practices of the court.\" The court selected a plan. How does the passage classify assessing its civil and criminal dockets every year for the stated purpose?",
+    "category": "/us/usc/t28/s475",
+    "label": "required",
+    "prediction": "unknown",
+    "logits": [
+      -1.875,
+      -0.40625,
+      1.7890625,
+      3.578125
+    ]
+  },
+  {
+    "id": "usc-t28-s1445",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"A civil action in any State court arising under the workmen\u2019s compensation laws of such State may not be removed to any district court of the United States.\" How does the passage classify transferring this state workers' compensation action to a federal district court by removal?",
+    "category": "/us/usc/t28/s1445",
+    "label": "prohibited",
+    "prediction": "prohibited",
+    "logits": [
+      -1.5859375,
+      2.78125,
+      -1.0078125,
+      -0.0791015625
+    ]
+  },
+  {
+    "id": "usc-t28-s1714",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"The court may not approve a proposed settlement that provides for the payment of greater sums to some class members than to others solely on the basis that the class members to whom the greater sums are to be paid are located in closer geographic proximity to the court.\" Some class members would receive more solely because they live closer to the court. How does the passage classify approving the settlement?",
+    "category": "/us/usc/t28/s1714",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -1.96875,
+      2.09375,
+      -0.5,
+      12.0625
+    ]
+  },
+  {
+    "id": "usc-t28-s1734",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"Where a certified copy is not available, any interested person not at fault may file in such court a verified application for an order establishing the lost or destroyed record.\" No certified copy is available. How does the passage classify an interested person without fault filing the stated verified application?",
+    "category": "/us/usc/t28/s1734",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      1.140625,
+      2.53125,
+      0.37890625,
+      4.28125
+    ]
+  },
+  {
+    "id": "usc-t28-s1737",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"Any person to whose custody the bond of any officer of the United States has been committed shall, on proper request and payment of the fee allowed by any Act of Congress, furnish certified copies thereof, which shall be prima facie evidence in any court of the execution, filing and contents of the bond.\" The request is proper and the fee is paid. How does the passage classify the bond custodian furnishing certified copies?",
+    "category": "/us/usc/t28/s1737",
+    "label": "required",
+    "prediction": "required",
+    "logits": [
+      -1.203125,
+      1.2421875,
+      2.6875,
+      0.337890625
+    ]
+  },
+  {
+    "id": "usc-t28-s1741",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"An official record or document of a foreign country may be evidenced by a copy, summary, or excerpt authenticated as provided in the Federal Rules of Civil Procedure.\" How does the passage classify using a properly authenticated summary as evidence of a foreign official record?",
+    "category": "/us/usc/t28/s1741",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      1.09375,
+      2.34375,
+      -2.390625,
+      6.8125
+    ]
+  },
+  {
+    "id": "usc-t35-s284",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"When the damages are not found by a jury, the court shall assess them.\" A jury did not determine damages. How does the passage classify the court assessing them?",
+    "category": "/us/usc/t35/s284",
+    "label": "required",
+    "prediction": "prohibited",
+    "logits": [
+      -3.875,
+      2.703125,
+      0.8125,
+      -0.275390625
+    ]
+  },
+  {
+    "id": "usc-t35-s294",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"If the required notice is not filed with the Director, any party to the proceeding may provide such notice to the Director.\" The original filing is missing. How does the passage classify a party to the proceeding providing that notice to the Director?",
+    "category": "/us/usc/t35/s294",
+    "label": "permitted",
+    "prediction": "unknown",
+    "logits": [
+      -0.30078125,
+      2.015625,
+      -0.54296875,
+      5.0
+    ]
+  },
+  {
+    "id": "usc-t35-s298",
+    "question": "Assume this passage governs and no unmentioned exception applies. \"The failure of an infringer to obtain the advice of counsel with respect to any allegedly infringed patent, or the failure of the infringer to present such advice to the court or jury, may not be used to prove that the accused infringer willfully infringed the patent or that the infringer intended to induce infringement of the patent.\" How does the passage classify using the failure to obtain counsel's advice to prove willful infringement?",
+    "category": "/us/usc/t35/s298",
+    "label": "prohibited",
+    "prediction": "unknown",
+    "logits": [
+      -3.53125,
+      2.09375,
+      1.296875,
+      5.125
+    ]
+  }
+]

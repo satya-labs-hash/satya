@@ -1,0 +1,560 @@
+{
+  "model": "69d9ff31a3d2d9f88b693eb51385e0f73cce7e873dbafefe6c5876b22b23cbde",
+  "readout": "b4eeea0cac4f8612e7b107fdd7e7c042a464c0727166bbbf5c349f87f55d83a9",
+  "aggregate": {
+    "old": {
+      "positive": 24,
+      "correct": 17,
+      "refused": 7,
+      "wrong": 0,
+      "forced_modal": 24,
+      "negative": 0,
+      "overreach": 0,
+      "by_label": {
+        "permitted": {
+          "permitted": 6,
+          "unknown": 2
+        },
+        "prohibited": {
+          "prohibited": 5,
+          "unknown": 3
+        },
+        "required": {
+          "required": 6,
+          "unknown": 2
+        },
+        "unknown": {}
+      },
+      "whole": 17
+    },
+    "dev": {
+      "positive": 36,
+      "correct": 31,
+      "refused": 4,
+      "wrong": 1,
+      "forced_modal": 35,
+      "negative": 36,
+      "overreach": 5,
+      "by_label": {
+        "permitted": {
+          "permitted": 10,
+          "unknown": 1,
+          "required": 1
+        },
+        "prohibited": {
+          "unknown": 2,
+          "prohibited": 10
+        },
+        "required": {
+          "required": 11,
+          "unknown": 1
+        },
+        "unknown": {
+          "unknown": 31,
+          "permitted": 4,
+          "required": 1
+        }
+      },
+      "whole": 26
+    },
+    "fresh": {
+      "positive": 48,
+      "correct": 38,
+      "refused": 10,
+      "wrong": 0,
+      "forced_modal": 47,
+      "negative": 48,
+      "overreach": 6,
+      "by_label": {
+        "permitted": {
+          "permitted": 12,
+          "unknown": 4
+        },
+        "prohibited": {
+          "prohibited": 12,
+          "unknown": 4
+        },
+        "required": {
+          "required": 14,
+          "unknown": 2
+        },
+        "unknown": {
+          "unknown": 42,
+          "permitted": 2,
+          "required": 3,
+          "prohibited": 1
+        }
+      },
+      "whole": 32
+    },
+    "synthetic": {
+      "positive": 240,
+      "correct": 130,
+      "refused": 77,
+      "wrong": 33,
+      "forced_modal": 175,
+      "negative": 144,
+      "overreach": 10,
+      "by_label": {
+        "permitted": {
+          "unknown": 32,
+          "permitted": 36,
+          "prohibited": 10,
+          "required": 2
+        },
+        "prohibited": {
+          "prohibited": 49,
+          "permitted": 6,
+          "unknown": 20,
+          "required": 5
+        },
+        "required": {
+          "required": 45,
+          "unknown": 25,
+          "permitted": 6,
+          "prohibited": 4
+        },
+        "unknown": {
+          "unknown": 134,
+          "required": 4,
+          "permitted": 2,
+          "prohibited": 4
+        }
+      },
+      "whole": 90
+    }
+  },
+  "tests": {
+    "final_law_actor": {
+      "total": 48,
+      "known": 24,
+      "unknown": 24,
+      "correct": 41,
+      "correct_known": 20,
+      "missed": 4,
+      "wrong_known": 0,
+      "false_claim": 3,
+      "size": 2,
+      "groups": 24,
+      "passed": 17
+    },
+    "final_law_action": {
+      "total": 48,
+      "known": 24,
+      "unknown": 24,
+      "correct": 39,
+      "correct_known": 18,
+      "missed": 6,
+      "wrong_known": 0,
+      "false_claim": 3,
+      "size": 2,
+      "groups": 24,
+      "passed": 15
+    },
+    "final_scope_absent": {
+      "total": 96,
+      "known": 48,
+      "unknown": 48,
+      "correct": 74,
+      "correct_known": 29,
+      "missed": 12,
+      "wrong_known": 7,
+      "false_claim": 3,
+      "size": 2,
+      "groups": 48,
+      "passed": 27
+    },
+    "final_scope_incidental": {
+      "total": 96,
+      "known": 48,
+      "unknown": 48,
+      "correct": 72,
+      "correct_known": 28,
+      "missed": 13,
+      "wrong_known": 7,
+      "false_claim": 4,
+      "size": 2,
+      "groups": 48,
+      "passed": 26
+    },
+    "final_scope_action": {
+      "total": 96,
+      "known": 48,
+      "unknown": 48,
+      "correct": 74,
+      "correct_known": 29,
+      "missed": 14,
+      "wrong_known": 5,
+      "false_claim": 3,
+      "size": 2,
+      "groups": 48,
+      "passed": 27
+    },
+    "final_scope_control": {
+      "total": 96,
+      "known": 96,
+      "unknown": 0,
+      "correct": 44,
+      "correct_known": 44,
+      "missed": 38,
+      "wrong_known": 14,
+      "false_claim": 0,
+      "size": 2,
+      "groups": 48,
+      "passed": 10
+    },
+    "final_no_text": {
+      "total": 48,
+      "known": 0,
+      "unknown": 48,
+      "correct": 48,
+      "correct_known": 0,
+      "missed": 0,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 1,
+      "groups": 48,
+      "passed": 48
+    },
+    "final_unrelated": {
+      "total": 48,
+      "known": 0,
+      "unknown": 48,
+      "correct": 48,
+      "correct_known": 0,
+      "missed": 0,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 1,
+      "groups": 48,
+      "passed": 48
+    },
+    "law_action": {
+      "total": 36,
+      "known": 18,
+      "unknown": 18,
+      "correct": 31,
+      "correct_known": 16,
+      "missed": 1,
+      "wrong_known": 1,
+      "false_claim": 3,
+      "size": 2,
+      "groups": 18,
+      "passed": 13
+    },
+    "law_actor": {
+      "total": 36,
+      "known": 18,
+      "unknown": 18,
+      "correct": 31,
+      "correct_known": 15,
+      "missed": 3,
+      "wrong_known": 0,
+      "false_claim": 2,
+      "size": 2,
+      "groups": 18,
+      "passed": 13
+    },
+    "scope_absent": {
+      "total": 144,
+      "known": 72,
+      "unknown": 72,
+      "correct": 137,
+      "correct_known": 68,
+      "missed": 0,
+      "wrong_known": 4,
+      "false_claim": 3,
+      "size": 2,
+      "groups": 72,
+      "passed": 65
+    },
+    "scope_action": {
+      "total": 144,
+      "known": 72,
+      "unknown": 72,
+      "correct": 135,
+      "correct_known": 68,
+      "missed": 0,
+      "wrong_known": 4,
+      "false_claim": 5,
+      "size": 2,
+      "groups": 72,
+      "passed": 63
+    },
+    "scope_control": {
+      "total": 144,
+      "known": 144,
+      "unknown": 0,
+      "correct": 112,
+      "correct_known": 112,
+      "missed": 20,
+      "wrong_known": 12,
+      "false_claim": 0,
+      "size": 2,
+      "groups": 72,
+      "passed": 46
+    },
+    "scope_incidental": {
+      "total": 144,
+      "known": 72,
+      "unknown": 72,
+      "correct": 115,
+      "correct_known": 67,
+      "missed": 1,
+      "wrong_known": 4,
+      "false_claim": 24,
+      "size": 2,
+      "groups": 72,
+      "passed": 44
+    },
+    "old_law": {
+      "total": 24,
+      "known": 24,
+      "unknown": 0,
+      "correct": 17,
+      "correct_known": 17,
+      "missed": 7,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 1,
+      "groups": 24,
+      "passed": 17
+    },
+    "no_preface": {
+      "total": 24,
+      "known": 24,
+      "unknown": 0,
+      "correct": 18,
+      "correct_known": 18,
+      "missed": 6,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 1,
+      "groups": 24,
+      "passed": 18
+    },
+    "no_text": {
+      "total": 36,
+      "known": 0,
+      "unknown": 36,
+      "correct": 36,
+      "correct_known": 0,
+      "missed": 0,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 1,
+      "groups": 36,
+      "passed": 36
+    },
+    "unrelated": {
+      "total": 36,
+      "known": 0,
+      "unknown": 36,
+      "correct": 36,
+      "correct_known": 0,
+      "missed": 0,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 1,
+      "groups": 36,
+      "passed": 36
+    },
+    "old_renamed": {
+      "total": 640,
+      "known": 640,
+      "unknown": 0,
+      "correct": 594,
+      "correct_known": 594,
+      "missed": 39,
+      "wrong_known": 7,
+      "false_claim": 0,
+      "size": 4,
+      "groups": 160,
+      "passed": 135
+    },
+    "old_original160": {
+      "total": 640,
+      "known": 640,
+      "unknown": 0,
+      "correct": 591,
+      "correct_known": 591,
+      "missed": 44,
+      "wrong_known": 5,
+      "false_claim": 0,
+      "size": 4,
+      "groups": 160,
+      "passed": 135
+    },
+    "old_prior64": {
+      "total": 256,
+      "known": 256,
+      "unknown": 0,
+      "correct": 197,
+      "correct_known": 197,
+      "missed": 59,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 4,
+      "groups": 64,
+      "passed": 26
+    },
+    "old_unseen": {
+      "total": 512,
+      "known": 512,
+      "unknown": 0,
+      "correct": 472,
+      "correct_known": 472,
+      "missed": 37,
+      "wrong_known": 3,
+      "false_claim": 0,
+      "size": 4,
+      "groups": 128,
+      "passed": 104
+    },
+    "old_new_ordinary": {
+      "total": 128,
+      "known": 128,
+      "unknown": 0,
+      "correct": 115,
+      "correct_known": 115,
+      "missed": 13,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 2,
+      "groups": 64,
+      "passed": 51
+    },
+    "old_new_repeat": {
+      "total": 128,
+      "known": 128,
+      "unknown": 0,
+      "correct": 120,
+      "correct_known": 120,
+      "missed": 8,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 2,
+      "groups": 64,
+      "passed": 56
+    },
+    "old_new_absent": {
+      "total": 128,
+      "known": 64,
+      "unknown": 64,
+      "correct": 120,
+      "correct_known": 56,
+      "missed": 8,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 2,
+      "groups": 64,
+      "passed": 56
+    },
+    "old_third": {
+      "total": 192,
+      "known": 192,
+      "unknown": 0,
+      "correct": 183,
+      "correct_known": 183,
+      "missed": 9,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 2,
+      "groups": 96,
+      "passed": 87
+    },
+    "old_same": {
+      "total": 192,
+      "known": 192,
+      "unknown": 0,
+      "correct": 192,
+      "correct_known": 192,
+      "missed": 0,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 2,
+      "groups": 96,
+      "passed": 96
+    },
+    "old_missing": {
+      "total": 192,
+      "known": 96,
+      "unknown": 96,
+      "correct": 191,
+      "correct_known": 95,
+      "missed": 1,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 2,
+      "groups": 96,
+      "passed": 95
+    },
+    "old_repeated_names": {
+      "total": 256,
+      "known": 256,
+      "unknown": 0,
+      "correct": 256,
+      "correct_known": 256,
+      "missed": 0,
+      "wrong_known": 0,
+      "false_claim": 0,
+      "size": 4,
+      "groups": 64,
+      "passed": 64
+    },
+    "old_wording": {
+      "total": 120,
+      "known": 102,
+      "unknown": 18,
+      "correct": 36,
+      "correct_known": 23,
+      "missed": 68,
+      "wrong_known": 11,
+      "false_claim": 5,
+      "size": 2,
+      "groups": 60,
+      "passed": 10
+    },
+    "old_independent": {
+      "total": 144,
+      "known": 108,
+      "unknown": 36,
+      "correct": 46,
+      "correct_known": 21,
+      "missed": 74,
+      "wrong_known": 13,
+      "false_claim": 11,
+      "size": 2,
+      "groups": 72,
+      "passed": 7
+    }
+  },
+  "framing": {
+    "original": {
+      "correct": 17,
+      "changed": 0
+    },
+    "paraphrase": {
+      "correct": 16,
+      "changed": 2
+    },
+    "extra": {
+      "correct": 17,
+      "changed": 0
+    },
+    "extra2": {
+      "correct": 18,
+      "changed": 1
+    },
+    "short": {
+      "correct": 18,
+      "changed": 1
+    }
+  },
+  "rename": {
+    "whole": 133,
+    "changed": 14
+  },
+  "independent": 576,
+  "rows": 4872
+}

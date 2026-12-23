@@ -1,0 +1,38 @@
+{
+  "eleven": 11,
+  "individual": 627,
+  "matched": {
+    "0.5b": {
+      "pairs_correct": 2,
+      "unsupported": 17,
+      "refused": 3,
+      "correct": 22
+    },
+    "0.6": {
+      "pairs_correct": 6,
+      "unsupported": 12,
+      "refused": 4,
+      "correct": 26
+    },
+    "0.6b": {
+      "pairs_correct": 6,
+      "unsupported": 11,
+      "refused": 5,
+      "correct": 26
+    },
+    "0.6c": {
+      "pairs_correct": 7,
+      "unsupported": 10,
+      "refused": 5,
+      "correct": 27
+    }
+  },
+  "exact_subject_answer_and_reference": 4,
+  "lost_vs_05b": [
+    "relative6-12",
+    "relative6-14"
+  ],
+  "abstain_to_wrong": [],
+  "batch_answer_drift": 1,
+  "passes_retention": false
+}

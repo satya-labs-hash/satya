@@ -1,0 +1,53 @@
+{
+  "tasks": {
+    "identity": {
+      "params": 2690,
+      "training": 23029,
+      "development": 3031,
+      "correct": 3031,
+      "confusion": [
+        [
+          1542,
+          0
+        ],
+        [
+          0,
+          1489
+        ]
+      ]
+    },
+    "qualification": {
+      "params": 2595,
+      "training": 5455,
+      "development": 852,
+      "correct": 852,
+      "confusion": [
+        [
+          368,
+          0,
+          0
+        ],
+        [
+          0,
+          200,
+          0
+        ],
+        [
+          0,
+          0,
+          284
+        ]
+      ]
+    }
+  },
+  "files": {
+    "relations.npz": "758ed710e7e466567817d568ecd44288a4aa2820aa40ebd3814f4c3164f3720e",
+    "train.jsonl": "8ef39056417e0131b6fc283184aacc15713070625637e25c1c3888d7b271f2aa",
+    "dev.jsonl": "c7dd86e5f0e465e357b7f0820a1b18aaf7adf9b9403b9698ac9b05fc8faedacb"
+  },
+  "code": {
+    "train07.py": "a9abcb618f602b4fb41848d8c5764c1070dc2c14f379a79058ad041c43be8dc8",
+    "scope07.py": "aa54d6986511bab55cc1bf68f52a7a5e80bd22e4f78c3ae5a62fbc9d8de6576c",
+    "train04.py": "86bb088ae3d78ce2757b4cc3ed89bd39129862307aded80aa0b60717969f61db"
+  }
+}

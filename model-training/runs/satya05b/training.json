@@ -1,0 +1,31 @@
+{
+  "train": {
+    "n": 692,
+    "sections": 346,
+    "counts": {
+      "duty": 150,
+      "limit": 141,
+      "permission": 142,
+      "ban": 124,
+      "right": 63,
+      "waiver": 72
+    }
+  },
+  "valid": {
+    "n": 147,
+    "sections": 70,
+    "counts": {
+      "permission": 28,
+      "duty": 20,
+      "ban": 46,
+      "limit": 29,
+      "waiver": 9,
+      "right": 15
+    }
+  },
+  "epoch": 25,
+  "parameters": 1972,
+  "source": "16e35ce62464278da2894065bc598fceca79e28dc7c77f3dc4c52a7cf26fd545",
+  "data": "6ee322b6d7b16834ffd3b4209045406d5b52138fec0c4b6f72763cb27f8e6178",
+  "weights": "53a75a08c72ed0ac47e58b262caed8e3e48fd15dc3f4b96cb4bb143e449b3a94"
+}
