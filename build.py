@@ -9,6 +9,7 @@ PUBLIC_FILES = (
     "index.html", "home.css", "home.js", "workbench.html", "app.js",
     "demo.js", "style.css", "satya-mark.png", "product-requirements.html",
     "genlayer-research.html", "amendment-review.html", "amendment-review.js",
+    "research.html",
 )
 LEGACY_INTERNAL_EXPORTS = ("裁决器产品PRD.md", "GenLayer产品调研.md")
 

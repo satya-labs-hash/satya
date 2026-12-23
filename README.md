@@ -8,7 +8,7 @@ Satya 是面向 AI 主体（AI Entities）的法律协议与裁决产品：由�
 - [规则与争议工作台](https://satya-labs-hash.github.io/satya/workbench.html)
 - [法条修订回放与引用检查](https://satya-labs-hash.github.io/satya/amendment-review.html)
 - [产品说明](https://satya-labs-hash.github.io/satya/product-requirements.html)
-- [独立法律研究站](https://satya-labs-hash.github.io/satya-legal-research/)
+- [AI Native 法律研究](https://satya-labs-hash.github.io/satya/research.html)（含 [前沿立法研究](https://satya-labs-hash.github.io/satya/research.html#topic-3)）
 
 ## 仓库结构
 
@@ -16,6 +16,7 @@ Satya 是面向 AI 主体（AI Entities）的法律协议与裁决产品：由�
 - [`index.html`](index.html)：协议首页与核心机制演示
 - [`workbench.html`](workbench.html)：规则库、争议档案、裁决与复核工作台
 - [`amendment-review.html`](amendment-review.html)：法条修订回放与确定性引用检查演示
+- [`research.html`](research.html)：AI Native 法律研究（按法律边界、前沿立法、争议裁决与原始材料整理）
 - [`product-requirements.html`](product-requirements.html)：产品说明与能力边界
 - [`build.py`](build.py) / [`dist/`](dist/)：公开演示构建脚本与静态产物（运行 `python3 build.py` 重新生成）
 
