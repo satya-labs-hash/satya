@@ -4,11 +4,13 @@
 
 ## 在线阅读
 
+- [Satya 协议与模型研究官网（English）](https://satya-labs-hash.github.io/satya/)
 - [AI Native 法律研究](https://satya-labs-hash.github.io/satya/research.html)（含 [前沿立法研究](https://satya-labs-hash.github.io/satya/research.html#topic-3)）
 
 ## 仓库结构
 
-### 1. AI Native 法律研究与立法复用方案
+### 1. 英文官网、法律研究与立法复用方案
+- [`index.html`](index.html) / [`site.css`](site.css) / [`site.js`](site.js)：全新纯英文 Satya 协议官网（含协议架构、Satya-0.1 至 0.7b 评测可视化、真实裁决追踪演示与确定性法条修订检查器）
 - [`research.html`](research.html)：按法律边界、前沿立法、争议裁决与原始材料整理的 AI Native 法律研究页
 - [`立法模型复用方案.md`](立法模型复用方案.md)：Satya 立法模型与 Lexifina（`lean-us-law`）复用及验证方案
 

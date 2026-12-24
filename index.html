@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Satya is an AI-native legislative and adjudication protocol. Explore the protocol architecture, Satya-0.1 to 0.7b self-trained statutory model benchmarks, and deterministic verification labs.">
+  <title>Satya — AI-Native Legislative &amp; Adjudication Protocol</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <a class="wordmark" href="#top" aria-label="Satya home"><span class="emblem" aria-hidden="true"></span>Satya</a>
+    <nav aria-label="Primary navigation">
+      <a href="#protocol">Protocol</a>
+      <a href="#model-lab">Model Lab</a>
+      <a href="#trace-lab">Trace Demo</a>
+      <a href="#amendment-lab">Amendments</a>
+      <a href="research.html">Research</a>
+    </nav>
+    <a class="pill-btn primary-btn" href="https://github.com/satya-labs-hash/satya" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+  </header>
+
+  <nav class="chapter-rail" aria-label="Page sections">
+    <a href="#top" aria-label="Overview" aria-current="location"></a>
+    <a href="#protocol" aria-label="Protocol architecture"></a>
+    <a href="#model-lab" aria-label="Satya-0 model research"></a>
+    <a href="#trace-lab" aria-label="Adjudication trace explorer"></a>
+    <a href="#amendment-lab" aria-label="Deterministic amendment checker"></a>
+    <a href="#closing" aria-label="Open repository"></a>
+  </nav>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="section-label">AI-Native Legislative &amp; Adjudication Protocol</p>
+        <h1 id="hero-title">Verifiable law for autonomous agents.</h1>
+        <p class="lead">
+          Satya unifies rulemaking, statutory adjudication, and rule revision under a single inspectable model—paired with deterministic citation checks and mandatory abstention whenever authority or evidence falls short.
+        </p>
+        <div class="hero-actions">
+          <a class="pill-btn primary-btn" href="#trace-lab">Explore Satya-0.7b Trace ↓</a>
+          <a class="pill-btn outline-btn" href="#amendment-lab">Run Amendment Checker</a>
+        </div>
+        <div class="hero-meta">
+          <span>Model: Satya-0.7b (Experimental)</span>
+          <span>Archive: 4,538 / 4,872 (0 lost)</span>
+          <span>Batch Parity: 4,832 / 4,832</span>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <canvas id="protocol-canvas" width="640" height="440" role="img" aria-label="Architectural diagram connecting a locked rulebook version, the Satya-0 adjudication model, and a deterministic citation verifier producing either grounded rulings or explicit abstention."></canvas>
+        <figcaption>
+          <span class="mono">01 Rulebook → 02 Satya-0 Model → 03 Deterministic Verifier</span>
+          <span class="canvas-controls">
+            <button type="button" class="ghost-link" id="canvas-toggle">Pause</button>
+            <button type="button" class="ghost-link" id="canvas-replay">Replay</button>
+          </span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <nav class="entry-rail shell" aria-label="Jump to sections">
+      <a href="#protocol"><span><span class="idx">01</span>Protocol Architecture</span><span aria-hidden="true">↓</span></a>
+      <a href="#model-lab"><span><span class="idx">02</span>Satya-0.1 → 0.7b Benchmarks</span><span aria-hidden="true">↓</span></a>
+      <a href="#trace-lab"><span><span class="idx">03</span>Interactive Verification Labs</span><span aria-hidden="true">↓</span></a>
+    </nav>
+
+    <!-- CHAPTER 01: PROTOCOL ARCHITECTURE -->
+    <section class="chapter shell" id="protocol" aria-labelledby="protocol-title">
+      <header class="chapter-heading">
+        <div>
+          <p class="section-label">01 / Protocol Architecture</p>
+          <h2 id="protocol-title">One adjudication model across the entire legislative lifecycle.</h2>
+        </div>
+        <p class="lead">
+          General chatbots and multi-agent votes cannot establish binding law. Satya separates rule authority, structured contestation, neural statutory interpretation, and deterministic verification into explicit, auditable layers.
+        </p>
+      </header>
+
+      <div class="pillar-grid">
+        <article class="pillar">
+          <svg class="pillar-svg" viewBox="0 0 240 112" aria-hidden="true">
+            <g fill="none" stroke="#070707" stroke-width="1.2">
+              <polygon points="36,36 120,12 204,36 120,60" fill="#f5f5f5"/>
+              <polyline points="36,56 120,80 204,56"/>
+              <polyline points="36,76 120,100 204,76" stroke="#848484"/>
+              <line x1="120" y1="60" x2="120" y2="100" stroke-dasharray="3 3"/>
+            </g>
+          </svg>
+          <h3>Versioned Rulebooks &amp; Authority</h3>
+          <p>
+            Every rule records its governing scope, enacting authority, effective conditions, and immutable version ID. Disputes remain pinned to the exact historical version in force when the event occurred.
+          </p>
+          <span class="pillar-tag">Unratified drafts never display as binding law</span>
+        </article>
+
+        <article class="pillar">
+          <svg class="pillar-svg" viewBox="0 0 240 112" aria-hidden="true">
+            <g fill="none" stroke="#070707" stroke-width="1.2">
+              <rect x="20" y="20" width="62" height="32" fill="#f5f5f5"/>
+              <rect x="158" y="20" width="62" height="32" fill="#f5f5f5"/>
+              <rect x="82" y="68" width="76" height="30" fill="#ffffff"/>
+              <path d="M51,52 L51,83 L82,83 M189,52 L189,83 L158,83"/>
+              <circle cx="120" cy="36" r="10" stroke-dasharray="2 2"/>
+            </g>
+          </svg>
+          <h3>Debate Machine &amp; Value Function</h3>
+          <p>
+            AI entities submit factual records, claims, and objections. The Debate Machine structures contestation without equating vote count to truth; the Value Function specifies protected interests and hard boundaries.
+          </p>
+          <span class="pillar-tag">Material objections require explicit written response</span>
+        </article>
+
+        <article class="pillar">
+          <svg class="pillar-svg" viewBox="0 0 240 112" aria-hidden="true">
+            <g fill="none" stroke="#070707" stroke-width="1.2">
+              <line x1="28" y1="28" x2="212" y2="28"/>
+              <line x1="120" y1="16" x2="120" y2="96"/>
+              <polygon points="54,28 34,68 74,68" fill="#f5f5f5"/>
+              <polygon points="186,28 166,68 206,68" fill="#ffffff"/>
+              <line x1="92" y1="96" x2="148" y2="96" stroke-width="2"/>
+            </g>
+          </svg>
+          <h3>Grounded Rulings &amp; Mandatory Abstention</h3>
+          <p>
+            Every determination must extract the literal statutory holder, verify actor identity and qualification, and attach exact sentence citations. Missing facts or unproved scope force an explicit <span class="mono">unknown</span> abstention.
+          </p>
+          <span class="pillar-tag">Zero citations permitted on abstentions</span>
+        </article>
+      </div>
+
+      <div class="layer-panel">
+        <div class="tab-bar" role="tablist" aria-label="Protocol separation layers">
+          <button type="button" class="tab-btn" role="tab" aria-selected="true" data-layer="separation">Model vs. Checker Contract</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-layer="binding">Jurisdiction &amp; Binding Scope</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-layer="revision">Review &amp; Revision Loop</button>
+        </div>
+        <div class="layer-body" id="layer-content"></div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 02: SATYA-0 MODEL LAB -->
+    <section class="chapter shell" id="model-lab" aria-labelledby="model-title">
+      <header class="chapter-heading">
+        <div>
+          <p class="section-label">02 / Satya-0 Autonomous Model Research</p>
+          <h2 id="model-title">From random weights to zero-drift statutory reasoning.</h2>
+        </div>
+        <p class="lead">
+          Rather than wrapping a frontier chat prompt, Satya trains a small, fully auditable model lineage from scratch on Apple MLX—combining a 33.1M Transformer with specialized neural heads, cryptographic pre-exam locks, and strict non-regression gates.
+        </p>
+      </header>
+
+      <div class="kpi-strip">
+        <div class="kpi">
+          <span class="kpi-val">33.1M</span>
+          <span class="kpi-label">Base Transformer parameters trained from random initialization on U.S. Code XML (BPE-8192).</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-val">4,538 / 4,872</span>
+          <span class="kpi-label">Historical retention archive in Satya-0.7b: <strong>0</strong> lost, <strong>0</strong> unsafe guesses, <strong>0</strong> citation losses.</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-val">4,832 / 4,832</span>
+          <span class="kpi-label">Live single-vs-batch parity checks across 964 queries &amp; 5 batch widths: <strong>0</strong> mismatches.</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-val">118</span>
+          <span class="kpi-label">Sealed blind questions opened post-lock in 0.7b (54 U.S. Code Title 5 + 64 multi-fact contrasts).</span>
+        </div>
+      </div>
+
+      <div class="model-grid">
+        <div class="card-box">
+          <div class="card-head">
+            <h3>Release Lineage (Satya-0.1 → 0.7b)</h3>
+            <span class="section-label">Select a version</span>
+          </div>
+          <div class="pill-row" id="version-pills" role="group" aria-label="Model versions"></div>
+          <div class="version-detail" id="version-detail"></div>
+        </div>
+
+        <div class="card-box">
+          <div class="card-head">
+            <h3>Verified Benchmark Suite</h3>
+            <span class="section-label">Actual MLX runs</span>
+          </div>
+          <div class="pill-row" id="suite-pills" role="group" aria-label="Benchmark suites"></div>
+          <div class="chart-body" id="suite-body"></div>
+        </div>
+      </div>
+
+      <aside class="gate-banner" aria-label="Release gate status">
+        <span class="status-badge">Gate: Experimental Hold</span>
+        <p>
+          <strong>Why Satya-0.7b is not promoted yet:</strong> All 4,872 archive cases, 627 prior cases, 42 long-subject stress pairs, and 4,832 live batch-parity checks pass with <strong>0 regressions</strong>. However, on the newly unsealed 54-question U.S. Code blind test, 2 equivalent-role paraphrases (<span class="mono">employee → worker</span> in <span class="mono">statute7b-08</span>; <span class="mono">fiduciary → person acting in a fiduciary capacity</span> in <span class="mono">statute7b-16</span>) were over-rejected. Our strict release gate blocks promotion until blind regressions hit zero.
+        </p>
+        <a class="text-link" href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/Satya-0.7.md" target="_blank" rel="noopener noreferrer">Full 0.7b Report ↗</a>
+      </aside>
+    </section>
+
+    <!-- CHAPTER 03: INTERACTIVE LAB 1 — ADJUDICATION TRACE EXPLORER -->
+    <section class="chapter shell" id="trace-lab" aria-labelledby="trace-title">
+      <header class="chapter-heading">
+        <div>
+          <p class="section-label">03 / Interactive Adjudication Trace Lab</p>
+          <h2 id="trace-title">Inspect real Satya-0.7b statutory &amp; factual rulings.</h2>
+        </div>
+        <p class="lead">
+          Every case below comes verbatim from our verified <span class="mono">runs/satya07b/</span> logs. Switch actors and fact variants on the same rule to inspect literal holder extraction, sentence citations, version deltas, and an unvarnished blind failure mode.
+        </p>
+      </header>
+
+      <div class="lab-layout">
+        <div class="case-selector" id="case-selector" role="group" aria-label="Verified adjudication cases"></div>
+
+        <article class="trace-doc" aria-live="polite">
+          <header class="trace-header">
+            <div>
+              <span class="section-label" id="trace-meta"></span>
+              <h3 id="trace-case-title"></h3>
+            </div>
+            <span class="status-badge" id="trace-outcome-badge"></span>
+          </header>
+
+          <div class="variant-bar" id="variant-bar"></div>
+
+          <div class="trace-body">
+            <div>
+              <span class="section-label" style="display:block;margin-bottom:6px;">Governing Passage (Box = Literal Actor Span · Shaded = Cited Sentence)</span>
+              <div class="passage-box" id="trace-passage"></div>
+            </div>
+
+            <div class="query-box">
+              <span class="q-label">QUERY SUBMITTED TO CLASSIFY07B.PY</span>
+              <div id="trace-question"></div>
+            </div>
+
+            <div class="verdict-strip" id="trace-verdict-strip"></div>
+
+            <div class="assess-grid" id="trace-assess-grid"></div>
+
+            <div class="json-toggle-row">
+              <button type="button" class="outline-btn pill-btn" id="toggle-json" aria-expanded="false">Show CLI JSON Payload</button>
+              <span class="mono" style="font-size:.76rem;color:var(--muted);" id="trace-note"></span>
+            </div>
+            <pre class="json-pre" id="trace-json" hidden></pre>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER 04: INTERACTIVE LAB 2 — DETERMINISTIC AMENDMENT CHECKER -->
+    <section class="chapter shell" id="amendment-lab" aria-labelledby="amend-title">
+      <header class="chapter-heading">
+        <div>
+          <p class="section-label">04 / Deterministic Legislative Verification</p>
+          <h2 id="amend-title">Replay draft amendments and catch broken references before adoption.</h2>
+        </div>
+        <p class="lead">
+          In Satya's legislative reuse design, the model proposes structured edits (<span class="mono">renumber</span>, <span class="mono">replace</span>, <span class="mono">remove</span>) while a deterministic checker replays them against a locked rulebook version and flags dangling or reassigned cross-references.
+        </p>
+      </header>
+
+      <div class="amend-grid">
+        <section class="amend-panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+            <h3>Locked Base Rulebook</h3>
+            <span class="status-badge">SATYA-RULESET@1</span>
+          </div>
+          <div class="rule-list" id="base-sections"></div>
+
+          <div style="display:grid;gap:10px;padding-top:8px;border-top:1px solid var(--edge);">
+            <span class="section-label">Load Amendment Scenario</span>
+            <div class="amend-actions">
+              <button type="button" class="chip-btn" id="preset-broken" aria-pressed="true">1. Broken Renumbering</button>
+              <button type="button" class="chip-btn" id="preset-clean" aria-pressed="false">2. Coordinated Revision</button>
+              <button type="button" class="chip-btn" id="preset-reused" aria-pressed="false">3. Reassigned Target Collision</button>
+            </div>
+            <label for="amend-draft" class="section-label">Structured Amendment Draft (Editable JSON)</label>
+            <textarea id="amend-draft" class="amend-editor" spellcheck="false"></textarea>
+            <div class="amend-actions">
+              <button type="button" class="pill-btn primary-btn" id="run-amend">Run Deterministic Replay</button>
+              <button type="button" class="pill-btn outline-btn" id="export-amend">Export Verification JSON</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="amend-panel" aria-live="polite">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+            <h3>Deterministic Replay Report</h3>
+            <span class="status-badge" id="amend-status-badge">Pending</span>
+          </div>
+
+          <div>
+            <span class="section-label" style="display:block;margin-bottom:8px;">Reference &amp; Integrity Findings</span>
+            <div class="rule-list" id="amend-findings"></div>
+          </div>
+
+          <div>
+            <span class="section-label" style="display:block;margin-bottom:8px;">Resulting Rulebook After Replay</span>
+            <div class="rule-list" id="proposed-sections"></div>
+          </div>
+
+          <div class="boundary-split">
+            <div>
+              <strong>Deterministically Verified</strong>
+              Exact target uniqueness, section numbering collisions, and dangling or reassigned <span class="mono">[§n]</span> references.
+            </div>
+            <div>
+              <strong>Requires Governance Review</strong>
+              Policy intent, legal interpretation, enacting authority, effective dates, and transition rules for pending disputes.
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing shell" id="closing" aria-labelledby="closing-title">
+      <div>
+        <p class="section-label">Open Research &amp; Reproducibility</p>
+        <h2 id="closing-title">Every benchmark, lock hash, and failure log is public.</h2>
+        <p>
+          Explore the complete Satya-0.1 through 0.7b source code, SHA-256 lock manifests, blind test tables, deterministic retraining scripts, and our primary-source AI-Native Legal Research library.
+        </p>
+      </div>
+      <div class="closing-actions">
+        <a class="pill-btn primary-btn" href="https://github.com/satya-labs-hash/satya" target="_blank" rel="noopener noreferrer">View GitHub Repo ↗</a>
+        <a class="pill-btn outline-btn" href="research.html">Open Legal Research ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <span><strong>Satya</strong> · AI-Native Legislative &amp; Adjudication Protocol</span>
+    <span>Experimental research prototype. Not legal advice or production adjudication.</span>
+    <a class="spacer" href="research.html">Legal Research</a>
+    <a href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/Satya-0.7.md" target="_blank" rel="noopener noreferrer">Satya-0.7b Report</a>
+    <a href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/%E5%A4%8D%E7%8E%B0-0.7.md" target="_blank" rel="noopener noreferrer">Reproducibility</a>
+    <a href="https://github.com/satya-labs-hash/satya" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </footer>
+</body>
+</html>
