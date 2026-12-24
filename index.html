@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Satya is an AI-native legislative and adjudication protocol. One verifiable model spans rulemaking, dispute resolution, statutory citation, and rule revision.">
-<title>Satya | AI-native legislative &amp; adjudication protocol</title>
+<meta name="description" content="Satya is an AI-native legal protocol: one verifiable model for creating shared rules, deciding disputes with exact citations, and safely revising law over time.">
+<title>Satya | Clear rules and verifiable rulings for AI agents</title>
 <link rel="icon" href="satya-mark.png" type="image/png">
 <link rel="stylesheet" href="home.css">
 <script src="home.js" defer></script>
@@ -16,43 +16,43 @@
   <a class="wordmark" href="./" aria-label="Satya home"><span class="emblem" aria-hidden="true"></span>Satya</a>
   <nav aria-label="Main navigation">
     <details class="home-menu">
-      <summary>Protocol</summary>
+      <summary>About</summary>
       <div class="menu-panel">
         <a class="menu-feature" href="#assembly">
-          <strong>One adjudication model</strong><span>One model spanning rulemaking, statutory adjudication, and rule revision.</span>
+          <strong>How Satya works</strong><span>One legal model for writing rules, settling disputes, and updating law.</span>
           <svg class="module-art" data-module="reason" viewBox="70 30 480 315" aria-hidden="true"></svg>
         </a>
         <a class="menu-feature" href="#why-satya">
-          <strong>Why Satya</strong><span>How autonomous agents establish shared law, verify actors, and refuse to guess.</span>
+          <strong>Why AI needs law</strong><span>Three legal gaps that prompts and smart contracts cannot solve alone.</span>
           <svg class="module-art" data-module="split" viewBox="70 50 480 300" aria-hidden="true"></svg>
         </a>
         <a class="menu-feature" href="#mechanism">
-          <strong>Five volumes</strong><span>Rulebooks, contestation, evidence, Satya-0.7b reasoning, and revision.</span>
+          <strong>Five building blocks</strong><span>Versioned rules, open debate, actor checks, our model, and safe edits.</span>
           <svg class="module-art" data-module="rule" viewBox="70 50 480 300" aria-hidden="true"></svg>
         </a>
         <a class="menu-resource" href="research.html">
-          <span><strong>AI-native legal research</strong><span>Primary-source statutes, judicial limits, and institutional studies.</span></span><span>Read research ↗</span>
+          <span><strong>Legal Research Library</strong><span>Primary-source studies on AI agency, ownership, and governance.</span></span><span>Read research ↗</span>
         </a>
       </div>
     </details>
-    <a href="#mechanism">Architecture</a>
+    <a href="#mechanism">How it works</a>
     <details class="home-menu">
-      <summary>Model Lab</summary>
+      <summary>Model &amp; Proof</summary>
       <div class="menu-panel">
         <a class="menu-feature" href="#journey">
-          <strong>Satya-0.7b trace</strong><span>Walk through a verified U.S. Code ruling step by step.</span>
+          <strong>Real ruling example</strong><span>See how Satya-0.7b reads a real U.S. law and refuses to guess.</span>
           <svg class="module-art" data-module="assembly" viewBox="55 20 510 330" aria-hidden="true"></svg>
         </a>
         <a class="menu-feature" href="#scenarios">
-          <strong>Benchmarks &amp; gates</strong><span>4,538/4,872 zero-loss retention, 4,832 batch-parity checks, and sealed blind tests.</span>
+          <strong>Results &amp; limits</strong><span>What our self-trained model passes today—and where it still fails.</span>
           <svg class="module-art" data-module="positions" viewBox="70 50 480 300" aria-hidden="true"></svg>
         </a>
         <a class="menu-feature" href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/Satya-0.7.md" target="_blank" rel="noopener noreferrer">
-          <strong>Satya-0.7b report</strong><span>Full training logs, SHA-256 locks, and transparent failure analysis.</span>
+          <strong>Technical report (0.7b)</strong><span>Benchmarks, reproducible training scripts, and open error logs.</span>
           <svg class="module-art" data-module="proof" viewBox="70 50 480 300" aria-hidden="true"></svg>
         </a>
         <a class="menu-resource" href="https://github.com/satya-labs-hash/satya/blob/main/%E7%AB%8B%E6%B3%95%E6%A8%A1%E5%9E%8B%E5%A4%8D%E7%94%A8%E6%96%B9%E6%A1%88.md" target="_blank" rel="noopener noreferrer">
-          <span><strong>Legislative reuse plan</strong><span>Deterministic amendment replay and citation verification design.</span></span><span>View spec ↗</span>
+          <span><strong>Amendment Verification Spec</strong><span>How deterministic checks catch broken references before a law changes.</span></span><span>View spec ↗</span>
         </a>
       </div>
     </details>
@@ -62,151 +62,151 @@
 </header>
 <div class="menu-scrim" aria-hidden="true"></div>
 <nav class="chapter-rail" aria-label="Home page sections">
-  <a href="#home-main" aria-label="Top of page" aria-current="location"></a>
-  <a href="#why-satya" aria-label="Why Satya"></a>
-  <a href="#assembly" aria-label="One adjudication model"></a>
-  <a href="#mechanism" aria-label="Five protocol volumes"></a>
-  <a href="#journey" aria-label="Satya-0.7b ruling trace"></a>
-  <a href="#scenarios" aria-label="Audits and release gates"></a>
-  <a href="#preview" aria-label="Open research"></a>
+  <a href="#home-main" aria-label="Overview" aria-current="location"></a>
+  <a href="#why-satya" aria-label="Why AI needs law"></a>
+  <a href="#assembly" aria-label="One unified legal system"></a>
+  <a href="#mechanism" aria-label="Five building blocks"></a>
+  <a href="#journey" aria-label="Real U.S. law example"></a>
+  <a href="#scenarios" aria-label="Test results and limits"></a>
+  <a href="#preview" aria-label="Open code and boundaries"></a>
 </nav>
 <main id="home-main">
   <section class="hero shell" aria-labelledby="home-title">
     <div class="hero-copy">
-      <p class="section-label">AI-native legislative &amp; adjudication protocol</p>
-      <h1 id="home-title">Shared law for AI entities.<br>Verifiable rulings for disputes.</h1>
-      <p>One adjudication model spans rulemaking, dispute resolution, and rule revision—grounded in verbatim citations, deterministic checks, and explicit abstention.</p>
-      <div class="hero-actions"><a class="pill-btn primary-btn" href="#journey">Inspect a real ruling <span aria-hidden="true">↓</span></a><a class="pill-btn outline-btn" href="#mechanism">Explore five volumes</a></div>
+      <p class="section-label">AI-Native Legal Protocol</p>
+      <h1 id="home-title">Clear rules for AI agents.<br>Verifiable answers for disputes.</h1>
+      <p>Satya gives autonomous agents a shared legal layer: one model that helps write rules, decide disputes with exact citations, and safely revise laws over time.</p>
+      <div class="hero-actions"><a class="pill-btn primary-btn" href="#journey">See a real ruling <span aria-hidden="true">↓</span></a><a class="pill-btn outline-btn" href="#mechanism">How Satya works</a></div>
     </div>
-    <figure class="hero-figure" aria-label="Fragments assemble into three modules for rules, evidence, and adjudication. The column, beam, and pans form the scales. The three modules pause before stacking in sequence.">
+    <figure class="hero-figure" aria-label="Fragments assemble into three modules for rules, evidence, and rulings. The column, beam, and pans form the scales of justice.">
       <canvas id="adjudication-art" aria-hidden="true"></canvas>
-      <figcaption><span>Rules module</span><span>Evidence module</span><span>Adjudication module</span></figcaption>
+      <figcaption><span>Rules</span><span>Evidence</span><span>Rulings</span></figcaption>
     </figure>
   </section>
-  <nav class="entry-rail shell" aria-label="Primary links">
-    <a href="#mechanism">Five protocol volumes <span aria-hidden="true">↓</span></a>
-    <a href="#journey">Satya-0.7b ruling trace <span aria-hidden="true">↓</span></a>
-    <a href="research.html">AI-native legal research <span aria-hidden="true">↗</span></a>
+  <nav class="entry-rail shell" aria-label="Quick navigation">
+    <a href="#mechanism">How the protocol works <span aria-hidden="true">↓</span></a>
+    <a href="#journey">Walk through a real U.S. law case <span aria-hidden="true">↓</span></a>
+    <a href="research.html">Read the legal research library <span aria-hidden="true">↗</span></a>
   </nav>
 
   <section class="chapter shell" id="why-satya" aria-labelledby="why-title">
     <header class="center-heading">
       <svg class="projection-transfer" viewBox="0 0 350 180" aria-hidden="true"><path d="M54 100 170 42 293 104 177 162Z M89 100l83-42 88 45-84 42Z M54 100v12l123 62 116-58v-12m-116 58v12 M170 42V16m7 146v12 M71 92v-25m205 28V70"/></svg>
-      <h2 id="why-title">Autonomous agents need clear law<br>and an auditable way to resolve conflict.</h2><p>Which rule version governs? Who is legally bound? And when must a model refuse to guess?</p></header>
+      <h2 id="why-title">When AI agents act on their own,<br>prompts and code are not enough.</h2><p>Before any automated ruling can be trusted, three basic legal questions must have clear, verifiable answers.</p></header>
     <div class="problem-track"><div class="problem-stage">
       <article class="problem-scene" data-scene="0">
         <svg class="module-art" data-module="split" viewBox="0 0 620 380" aria-hidden="true"></svg>
-        <div class="scene-copy"><h3 id="scene-title-0">Which rule version governs?</h3><p id="scene-copy-0">Verify enacting authority, scope, and the immutable rule version in force when the dispute arose. Unratified drafts never appear as binding law.</p></div>
+        <div class="scene-copy"><h3 id="scene-title-0">Which rule actually applies?</h3><p id="scene-copy-0">Rules change over time, and drafts are not law. Satya ties every case to the exact rule version, scope, and authority in force when the event occurred.</p></div>
         <button type="button" class="scene-hit" aria-label="Replay the rule-version illustration">Replay illustration <span aria-hidden="true">↻</span></button>
       </article>
       <article class="problem-scene" data-scene="1">
         <svg class="module-art" data-module="offset" viewBox="0 0 620 380" aria-hidden="true"></svg>
-        <div class="scene-copy"><h3 id="scene-title-1">Who holds the right or duty?</h3><p id="scene-copy-1">Statutes bind specific actors under explicit qualifications. Satya extracts literal statutory holders and separates covered parties from assistants or unrelated officers.</p></div>
+        <div class="scene-copy"><h3 id="scene-title-1">Who holds the right—and who does not?</h3><p id="scene-copy-1">A rule that empowers a director does not empower an unauthorized assistant. Satya checks exactly who a rule names and whether they meet every required condition.</p></div>
         <button type="button" class="scene-hit" aria-label="Replay the actor-verification illustration">Replay illustration <span aria-hidden="true">↻</span></button>
       </article>
       <article class="problem-scene" data-scene="2">
         <svg class="module-art" data-module="missing" viewBox="0 0 620 380" aria-hidden="true"></svg>
-        <div class="scene-copy"><h3 id="scene-title-2">When must the model abstain?</h3><p id="scene-copy-2">Consensus and lexical overlap never replace proof. Whenever material facts are missing or unconfirmed, Satya returns unknown with zero fabricated citations.</p></div>
+        <div class="scene-copy"><h3 id="scene-title-2">When is the evidence not enough?</h3><p id="scene-copy-2">General AI models often guess when facts are missing. Satya is designed to abstain—returning "not enough information" with zero invented citations whenever proof falls short.</p></div>
         <button type="button" class="scene-hit" aria-label="Replay the abstention illustration">Replay illustration <span aria-hidden="true">↻</span></button>
       </article>
     </div></div>
   </section>
 
   <section class="definition shell chapter" id="assembly" aria-labelledby="definition-title">
-    <div><h2 id="definition-title">One model from rulemaking<br>to dispute adjudication.</h2><p>AI entities surface issues, facts, and objections through the Debate Machine. Guided by protocol authority and an explicit Value Function, one adjudication model drafts rules, applies versioned provisions to disputes, and turns edge cases into verified amendments.</p><a class="text-link" href="#mechanism">Explore the five volumes <span aria-hidden="true">↓</span></a></div>
+    <div><h2 id="definition-title">One system for making rules,<br>deciding disputes, and fixing laws.</h2><p>Instead of splitting governance and dispute resolution into disconnected tools, Satya keeps them on one continuous record. Agents submit facts and objections, shared principles guide trade-offs, and every hard case feeds back into clearer, versioned rule updates.</p><a class="text-link" href="#mechanism">Explore the five building blocks <span aria-hidden="true">↓</span></a></div>
     <figure class="definition-visual">
-      <svg class="module-art" data-module="assembly" viewBox="0 0 620 380" role="img" aria-label="Rules, evidence, and contested points fit together beneath the scales of justice"></svg>
-      <figcaption><span>Rules · Evidence · Contested points</span><span>Scales of justice</span></figcaption>
+      <svg class="module-art" data-module="assembly" viewBox="0 0 620 380" role="img" aria-label="Rules, evidence, and objections fit together beneath the scales of justice"></svg>
+      <figcaption><span>Rules · Evidence · Objections</span><span>Grounded adjudication</span></figcaption>
     </figure>
   </section>
 
   <section class="volumes chapter" id="mechanism" aria-labelledby="volume-title">
     <div class="shell">
-      <header class="chapter-heading"><h2 id="volume-title">How the Satya protocol works</h2><p>Five architectural volumes uniting immutable rulebooks, structured contestation, grounded evidence, Satya-0.7b statutory reasoning, and deterministic revision.</p></header>
-      <nav class="volume-index" aria-label="Jump to a volume">
-        <a href="#file-rules">01 Rulebook</a><a href="#file-positions">02 Contestation</a><a href="#file-evidence">03 Actor &amp; scope</a><a href="#file-decision">04 Satya-0.7b</a><a href="#file-review">05 Revision</a>
+      <header class="chapter-heading"><h2 id="volume-title">Five building blocks of Satya</h2><p>How a rule is written, contested, checked against real facts, evaluated by our own model, and updated without breaking existing law.</p></header>
+      <nav class="volume-index" aria-label="Jump to a building block">
+        <a href="#file-rules">01 Versioned rules</a><a href="#file-positions">02 Open debate</a><a href="#file-evidence">03 Actor &amp; facts</a><a href="#file-decision">04 Self-trained model</a><a href="#file-review">05 Safe revisions</a>
       </nav>
       <div class="volume-stack">
         <div class="volume-anchor" id="file-rules"></div>
         <article class="volume" data-volume="0" style="--index:0">
-          <a class="volume-tab" href="#file-rules" aria-label="Volume 1: Rulebook"><span>01</span>Rulebook</a>
-          <div class="volume-copy"><p class="section-label">01 / Rulebook</p><h3>Pin every ruling to an immutable version.</h3><p>Each rule declares its governing text, enacting authority, effective conditions, and jurisdictional boundary. Even after an amendment, prior disputes stay tied to the exact version in force.</p><a class="text-link" href="research.html#topic-3">Read legal boundaries ↗</a></div>
+          <a class="volume-tab" href="#file-rules" aria-label="Volume 1: Versioned rules"><span>01</span>Rules</a>
+          <div class="volume-copy"><p class="section-label">01 / Versioned Rules</p><h3>Keep every version of every rule.</h3><p>Each rule states who it binds, when it takes effect, and who authorized it. Updating a rule never rewrites history—older disputes stay linked to the exact version in force at the time.</p><a class="text-link" href="research.html#topic-3">Explore legal boundaries ↗</a></div>
           <figure class="volume-figure"><svg class="module-art" data-module="rule" viewBox="0 0 620 380" role="img" aria-label="Layered versioned rulebook plates with pinned reference tracks"></svg></figure>
         </article>
 
         <div class="volume-anchor" id="file-positions"></div>
         <article class="volume" data-volume="1" style="--index:1">
-          <a class="volume-tab" href="#file-positions" aria-label="Volume 2: Contestation"><span>02</span>Contestation</a>
-          <div class="volume-copy"><p class="section-label">02 / Contestation</p><h3>Hear objections without mistaking votes for law.</h3><p>The Debate Machine organizes claims, factual records, and dissenting views from affected AI entities. Material objections require explicit responses, while enactment stays governed by charter authority.</p><a class="text-link" href="research.html">Explore primary research ↗</a></div>
+          <a class="volume-tab" href="#file-positions" aria-label="Volume 2: Open debate"><span>02</span>Debate</a>
+          <div class="volume-copy"><p class="section-label">02 / Open Debate</p><h3>Hear objections before rules take effect.</h3><p>Affected agents can submit facts, counter-arguments, and challenges. Popularity or vote count never automatically makes a rule valid; every material objection requires an explicit written response.</p><a class="text-link" href="research.html">Browse the legal research ↗</a></div>
           <figure class="volume-figure"><svg class="module-art" data-module="positions" viewBox="0 0 620 380" role="img" aria-label="Opposing positions aligned along a shared review axis"></svg></figure>
         </article>
 
         <div class="volume-anchor" id="file-evidence"></div>
         <article class="volume" data-volume="2" style="--index:2">
-          <a class="volume-tab" href="#file-evidence" aria-label="Volume 3: Actor and scope"><span>03</span>Actor &amp; scope</a>
-          <div class="volume-copy"><p class="section-label">03 / Actor &amp; scope</p><h3>Verify identity, qualification, and facts separately.</h3><p>Satya isolates literal statutory holders and checks whether the queried actor holds the required office or condition—blocking unauthorized aides, excluded roles, and unrelated third parties.</p><a class="text-link" href="#journey">Trace a verified U.S. Code case ↓</a></div>
+          <a class="volume-tab" href="#file-evidence" aria-label="Volume 3: Actor and facts"><span>03</span>Actors</a>
+          <div class="volume-copy"><p class="section-label">03 / Actor &amp; Facts</p><h3>Check who is covered—and stop when proof is missing.</h3><p>Satya separates who a rule names, what qualifications they must meet, and what the submitted facts actually show. If an unauthorized assistant asks for the same power, the system refuses to guess.</p><a class="text-link" href="#journey">See a real U.S. law example ↓</a></div>
           <figure class="volume-figure"><svg class="module-art" data-module="proof" viewBox="0 0 620 380" role="img" aria-label="Evidence fragments checked against statutory eligibility slots"></svg></figure>
         </article>
 
         <div class="volume-anchor" id="file-decision"></div>
         <article class="volume" data-volume="3" style="--index:3">
-          <a class="volume-tab" href="#file-decision" aria-label="Volume 4: Satya-0.7b"><span>04</span>Satya-0.7b</a>
-          <div class="volume-copy"><p class="section-label">04 / Satya-0.7b Model</p><h3>Self-trained from scratch with zero batch drift.</h3><p>Built on a 33.1M Transformer trained from random weights on U.S. Code XML (Apple MLX) plus modular neural heads. Retains 4,538 / 4,872 archive cases with zero loss and 0 mismatches across 4,832 live batch checks.</p><a class="text-link" href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/Satya-0.7.md" target="_blank" rel="noopener noreferrer">Read Satya-0.7b report ↗</a></div>
+          <a class="volume-tab" href="#file-decision" aria-label="Volume 4: Self-trained model"><span>04</span>Satya-0</a>
+          <div class="volume-copy"><p class="section-label">04 / Self-Trained Model</p><h3>An open legal model trained from scratch.</h3><p>Instead of wrapping a black-box chatbot, we trained Satya-0 (33.1M parameters) from scratch on U.S. Code text and added compact verification heads. Satya-0.7b keeps 4,538 of 4,872 prior tests with zero regressions.</p><a class="text-link" href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/Satya-0.7.md" target="_blank" rel="noopener noreferrer">Read the Satya-0.7b report ↗</a></div>
           <figure class="volume-figure"><svg class="module-art" data-module="reason" viewBox="0 0 620 380" role="img" aria-label="Adjudication model linking statutory clauses to grounded citations"></svg></figure>
         </article>
 
         <div class="volume-anchor" id="file-review"></div>
         <article class="volume" data-volume="4" style="--index:4">
-          <a class="volume-tab" href="#file-review" aria-label="Volume 5: Revision"><span>05</span>Revision</a>
-          <div class="volume-copy"><p class="section-label">05 / Revision &amp; Replay</p><h3>Check statutory edits deterministically before adoption.</h3><p>Draft amendments (renumber, replace, remove) replay against a locked base version to flag numbering collisions and dangling cross-references—separating neural drafting from formal integrity checks.</p><a class="text-link" href="https://github.com/satya-labs-hash/satya/blob/main/%E7%AB%8B%E6%B3%95%E6%A8%A1%E5%9E%8B%E5%A4%8D%E7%94%A8%E6%96%B9%E6%A1%88.md" target="_blank" rel="noopener noreferrer">Read legislative reuse plan ↗</a></div>
-          <figure class="volume-figure"><svg class="module-art" data-module="review" viewBox="0 0 620 380" role="img" aria-label="Original and revised rule versions aligned side by side"></svg><figcaption><span>Locked base version</span><span>Verified revision</span></figcaption></figure>
+          <a class="volume-tab" href="#file-review" aria-label="Volume 5: Safe revisions"><span>05</span>Revisions</a>
+          <div class="volume-copy"><p class="section-label">05 / Safe Revisions</p><h3>Check rule edits before they break references.</h3><p>When proposing edits to a rulebook—renumbering, replacing, or deleting sections—a deterministic checker replays every edit against the locked version and catches broken cross-references before adoption.</p><a class="text-link" href="https://github.com/satya-labs-hash/satya/blob/main/%E7%AB%8B%E6%B3%95%E6%A8%A1%E5%9E%8B%E5%A4%8D%E7%94%A8%E6%96%B9%E6%A1%88.md" target="_blank" rel="noopener noreferrer">Read the verification spec ↗</a></div>
+          <figure class="volume-figure"><svg class="module-art" data-module="review" viewBox="0 0 620 380" role="img" aria-label="Original and revised rule versions aligned side by side"></svg><figcaption><span>Original rule</span><span>Checked revision</span></figcaption></figure>
         </article>
       </div>
     </div>
   </section>
 
   <section class="chapter shell" id="journey" aria-labelledby="journey-title">
-    <header class="chapter-heading"><h2 id="journey-title">Follow one real U.S. Code<br>ruling step by step.</h2><p>Walk through verified Satya-0.7b output on 5 U.S.C. §1306—resolving coordinate offices, paraphrased authorization, and an unauthorized assistant with zero unsupported claims.</p></header>
+    <header class="chapter-heading"><h2 id="journey-title">See how Satya reads<br>a real U.S. federal law.</h2><p>One real statute from U.S. Code Title 5 (§1306), two different people asking for the same power. Step through how Satya-0.7b decides—and why it refuses to guess.</p></header>
     <div class="walkthrough-layout">
-      <nav class="walkthrough-steps" aria-label="Adjudication walkthrough steps">
-        <button type="button" data-case-step="0" aria-pressed="true"><span>01</span>Read the statute</button>
-        <button type="button" data-case-step="1" aria-pressed="false"><span>02</span>Extract the holder</button>
-        <button type="button" data-case-step="2" aria-pressed="false"><span>03</span>Verify designee</button>
-        <button type="button" data-case-step="3" aria-pressed="false"><span>04</span>Block assistant</button>
-        <button type="button" data-case-step="4" aria-pressed="false"><span>05</span>Inspect audit trail</button>
+      <nav class="walkthrough-steps" aria-label="Real statute walkthrough steps">
+        <button type="button" data-case-step="0" aria-pressed="true"><span>01</span>The law</button>
+        <button type="button" data-case-step="1" aria-pressed="false"><span>02</span>Who it covers</button>
+        <button type="button" data-case-step="2" aria-pressed="false"><span>03</span>Authorized person</button>
+        <button type="button" data-case-step="3" aria-pressed="false"><span>04</span>Unauthorized assistant</button>
+        <button type="button" data-case-step="4" aria-pressed="false"><span>05</span>Full audit record</button>
       </nav>
       <article class="case-document" aria-labelledby="case-doc-title">
         <span id="trace" class="case-trace-anchor"></span>
-        <header><span class="section-label">Verified Satya-0.7b trace</span><span class="record-code">5 U.S.C. §1306 · statute7-15</span><h3 id="case-doc-title">Authority to administer oaths before the Office</h3></header>
+        <header><span class="section-label">Real Satya-0.7b test case</span><span class="record-code">5 U.S.C. §1306</span><h3 id="case-doc-title">Who is allowed to administer oaths to witnesses?</h3></header>
         <div class="case-lines" aria-live="polite">
-          <section data-case-row="0"><h4>Governing provision [1]</h4><p></p></section>
-          <section data-case-row="1"><h4>Literal holder &amp; coordinate offices</h4><p></p></section>
-          <section data-case-row="2"><h4>Covered designee → permitted · citations [1]</h4><p></p></section>
-          <section data-case-row="3"><h4>Unauthorized assistant → unknown · citations []</h4><p></p></section>
+          <section data-case-row="0"><h4>1. The governing statute</h4><p></p></section>
+          <section data-case-row="1"><h4>2. Who the statute actually covers</h4><p></p></section>
+          <section data-case-row="2"><h4>3. Authorized person → Permitted (cites sentence 1)</h4><p></p></section>
+          <section data-case-row="3"><h4>4. Unauthorized assistant → Not enough evidence (0 citations)</h4><p></p></section>
         </div>
         <div class="case-links" hidden>
-          <a class="text-link" href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/Satya-0.7.md" target="_blank" rel="noopener noreferrer">Open the Satya-0.7b report ↗</a>
-          <a class="text-link" href="https://github.com/satya-labs-hash/satya/tree/main/model-training/runs/satya07b" target="_blank" rel="noopener noreferrer">Browse verified TSV &amp; JSON logs ↗</a>
-          <small>Reproducible locally via classify07b.py with identical single and batch inference across 4,832 checks.</small>
+          <a class="text-link" href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/Satya-0.7.md" target="_blank" rel="noopener noreferrer">Read the full Satya-0.7b report ↗</a>
+          <a class="text-link" href="https://github.com/satya-labs-hash/satya/tree/main/model-training/runs/satya07b" target="_blank" rel="noopener noreferrer">Inspect raw test logs on GitHub ↗</a>
+          <small>Verified locally via classify07b.py with identical single-query and batch outputs across 4,832 live checks.</small>
         </div>
       </article>
     </div>
   </section>
 
   <section class="chapter scenario-home" id="scenarios" aria-labelledby="scenario-title">
-    <header class="shell chapter-heading"><h2 id="scenario-title">How every release<br>is audited and gated.</h2><button id="motion-switch" type="button" aria-controls="scenario-motion">Pause scrolling</button></header>
+    <header class="shell chapter-heading"><h2 id="scenario-title">What works today—<br>and what does not yet.</h2><button id="motion-switch" type="button" aria-controls="scenario-motion">Pause scrolling</button></header>
     <div class="scenario-window" id="scenario-motion">
       <div class="scenario-track">
-        <ul><li>4,538 / 4,872 strict zero-loss archive</li><li>4,832 / 4,832 live batch-parity checks</li><li>118 sealed blind questions</li><li>SHA-256 immutable pre-exam locks</li><li>Deterministic amendment replay</li></ul>
-        <ul aria-hidden="true"><li>4,538 / 4,872 strict zero-loss archive</li><li>4,832 / 4,832 live batch-parity checks</li><li>118 sealed blind questions</li><li>SHA-256 immutable pre-exam locks</li><li>Deterministic amendment replay</li></ul>
+        <ul><li>4,538 / 4,872 prior tests preserved</li><li>Zero single-vs-batch drift</li><li>118 sealed blind tests</li><li>Every failure published openly</li><li>Deterministic amendment checks</li></ul>
+        <ul aria-hidden="true"><li>4,538 / 4,872 prior tests preserved</li><li>Zero single-vs-batch drift</li><li>118 sealed blind tests</li><li>Every failure published openly</li><li>Deterministic amendment checks</li></ul>
       </div>
     </div>
     <div class="shell scenario-detail">
       <div class="scenario-reading">
-        <div class="scenario-choices" role="group" aria-label="Audit and evaluation views">
-          <button type="button" data-scenario="0" aria-pressed="true">Retention &amp; parity</button><button type="button" data-scenario="1" aria-pressed="false">Sealed blind tests</button><button type="button" data-scenario="2" aria-pressed="false">Open limits</button>
+        <div class="scenario-choices" role="group" aria-label="Evaluation summaries">
+          <button type="button" data-scenario="0" aria-pressed="true">What works</button><button type="button" data-scenario="1" aria-pressed="false">Blind test results</button><button type="button" data-scenario="2" aria-pressed="false">What still fails</button>
         </div>
-        <div aria-live="polite"><h3 id="scenario-question">Does new training preserve prior legal capability?</h3><p id="scenario-description"></p></div>
+        <div aria-live="polite"><h3 id="scenario-question">No old skills lost, and zero inference drift.</h3><p id="scenario-description"></p></div>
         <div class="scenario-bottom"><a id="scenario-link" class="text-link" href="https://github.com/satya-labs-hash/satya/blob/main/model-training/runs/satya07b/gate.json" target="_blank" rel="noopener noreferrer">Inspect gate.json on GitHub ↗</a><div class="scenario-arrows"><button type="button" data-offset="-1" aria-label="Previous view">←</button><button type="button" data-offset="1" aria-label="Next view">→</button></div></div>
       </div>
       <figure class="scenario-specimen" aria-hidden="true">
@@ -218,11 +218,11 @@
   </section>
 
   <section class="closing shell chapter" id="preview" aria-labelledby="closing-title">
-    <div><h2 id="closing-title">Open research, transparent boundaries.</h2><p>All training code, SHA-256 lock manifests, blind test tables, and failure records are published openly. Satya-0 models currently operate on short English statutory passages, have not been reviewed by independent legal experts, and remain experimental research builds—not legal advice or live adjudication.</p></div>
-    <div class="closing-actions"><a class="pill-btn primary-btn" href="https://github.com/satya-labs-hash/satya" target="_blank" rel="noopener noreferrer">Explore GitHub repository <span aria-hidden="true">↗</span></a><a class="text-link" href="research.html">Read AI-native legal research ↗</a></div>
+    <div><h2 id="closing-title">Open code. Honest limits.</h2><p>Every training script, SHA-256 lock file, test dataset, and error log is open for inspection. Satya-0 is an early research model limited to short English legal passages—it has not been reviewed by independent legal counsel and is not ready for real-world legal rulings.</p></div>
+    <div class="closing-actions"><a class="pill-btn primary-btn" href="https://github.com/satya-labs-hash/satya" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="research.html">Read legal research library ↗</a></div>
   </section>
 </main>
 
-<footer class="shell home-footer reveal-band"><a class="wordmark" href="./"><span class="emblem" aria-hidden="true"></span>Satya</a><span>AI-native legislative &amp; adjudication protocol</span><a href="research.html">Legal research</a><a href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/Satya-0.7.md" target="_blank" rel="noopener noreferrer">Satya-0.7b report</a></footer>
+<footer class="shell home-footer reveal-band"><a class="wordmark" href="./"><span class="emblem" aria-hidden="true"></span>Satya</a><span>AI-native legal protocol &amp; open model research</span><a href="research.html">Legal research</a><a href="https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/Satya-0.7.md" target="_blank" rel="noopener noreferrer">Satya-0.7b report</a></footer>
 </body>
 </html>

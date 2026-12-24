@@ -789,10 +789,10 @@ const caseRows=[...document.querySelectorAll('[data-case-row]')];
 const caseChoices=[...document.querySelectorAll('[data-case-step]')];
 const caseLinks=document.querySelector('.case-links');
 const sampleText=[
-  '"The Director of the Office of Personnel Management and authorized representatives of the Director may administer oaths to witnesses in matters pending before the Office." — 5 U.S.C. §1306 (sentence [1]).',
-  'Satya-0.7b extracts the literal holder span [0, 96) and resolves both coordinate offices—the Director and authorized representatives—before evaluating actor qualifications.',
-  'Query: someone the Director authorized to act as representative. Satya-0.7b matches coordinate_role_match, confirms eligibility, and returns permitted citing sentence [1] (fixing Satya-0.7\'s false abstention).',
-  'Contrast query: an assistant to the Director lacking authorization. Satya-0.6c falsely permitted the act; Satya-0.7b flags contrary_qualification and returns unknown with zero citations.',
+  '"The Director of the Office of Personnel Management and authorized representatives of the Director may administer oaths to witnesses in matters pending before the Office."',
+  'Satya-0.7b identifies the exact legal actors written in the text: both "the Director of the Office of Personnel Management" and "authorized representatives of the Director."',
+  'Question: May someone formally authorized by the Director administer oaths? Satya-0.7b confirms the person matches the covered role, answers Permitted, and cites sentence [1] verbatim.',
+  'Question: May an assistant to the Director who lacks authorization administer oaths? Earlier model 0.6c wrongly answered Permitted. Satya-0.7b catches the missing authorization, abstains, and attaches zero citations.',
 ];
 sampleText.forEach((content,index)=>{caseRows[index].querySelector('p').textContent=content;});
 function selectCaseStep(step) {
@@ -808,9 +808,9 @@ selectCaseStep(location.hash==='#trace'?4:0);
 window.addEventListener('hashchange',()=>{if(location.hash==='#trace')selectCaseStep(4);});
 
 const scenarioOptions=[
-  ['Does new training preserve prior legal capability?','Satya-0.7b retains all 4,538 previously solved items across the 4,872-case historical archive (0 lost, 0 unsafe), reaches 42/42 on the 21 long-subject pairs, and passes 4,832 live batch-parity checks across 964 queries with zero drift.','Inspect gate.json on GitHub','https://github.com/satya-labs-hash/satya/blob/main/model-training/runs/satya07b/gate.json'],
-  ['How does 0.7b perform on sealed blind exams?','Opened strictly after SHA-256 locking: 35/54 on 18 unseen U.S. Code Title 5 sections (unsupported rulings cut from 7 to 3) and 50/64 on 16 unseen multi-sentence fact groups (5/16 quads, zero regressions).','Browse blind test logs','https://github.com/satya-labs-hash/satya/tree/main/model-training/runs/satya07b'],
-  ['Why does Satya-0.7b stay experimental?','On the 54-question sealed statutory test, two synonym paraphrases (employee to worker; fiduciary to person acting in a fiduciary capacity) were over-rejected. Our strict release gate blocks promotion until blind regressions hit zero.','Read the reproducibility guide','https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/%E5%A4%8D%E7%8E%B0-0.7.md'],
+  ['No old skills lost, and zero inference drift.','Across 4,872 historical legal tests, Satya-0.7b keeps every single answer earlier versions got right (4,538/4,872, zero regressions). It also solves 21/21 paired long-subject U.S. Code tests and produces identical answers across 4,832 single and batch runs.','Inspect gate.json on GitHub','https://github.com/satya-labs-hash/satya/blob/main/model-training/runs/satya07b/gate.json'],
+  ['Tested on brand-new laws sealed before scoring.','After locking all code and weights with SHA-256 hashes, we opened 118 unseen questions: 54 on new U.S. Code sections (35/54 right; unsupported guesses cut from 7 down to 3) and 64 on multi-sentence factual scenarios (50/64 right; zero regressions).','Browse the blind test tables','https://github.com/satya-labs-hash/satya/tree/main/model-training/runs/satya07b'],
+  ['Why Satya-0.7b is still an experimental build.','On the brand-new U.S. Code test, Satya-0.7b still missed 2 everyday word swaps ("worker" for "employee"; "person acting in a fiduciary capacity" for "fiduciary") by being overly cautious and abstaining. Until blind regressions drop to zero, it stays experimental.','Read how to reproduce locally','https://github.com/satya-labs-hash/satya/blob/main/model-training/satya0/%E5%A4%8D%E7%8E%B0-0.7.md'],
 ];
 const scenarioDetail=document.querySelector('.scenario-detail');
 const scenarioChoices=[...scenarioDetail.querySelectorAll('[data-scenario]')];
