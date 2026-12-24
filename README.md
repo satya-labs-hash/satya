@@ -10,7 +10,7 @@
 ## 仓库结构
 
 ### 1. 英文官网、法律研究与立法复用方案
-- [`index.html`](index.html) / [`site.css`](site.css) / [`site.js`](site.js)：全新纯英文 Satya 协议官网（含协议架构、Satya-0.1 至 0.7b 评测可视化、真实裁决追踪演示与确定性法条修订检查器）
+- [`index.html`](index.html) / [`home.css`](home.css) / [`home.js`](home.js)：纯英文 Satya 立法与裁决协议官网（含 3D 等轴测天秤动画、协议五卷架构、Satya-0.7b 真实法条裁决追踪与盲测门控说明）
 - [`research.html`](research.html)：按法律边界、前沿立法、争议裁决与原始材料整理的 AI Native 法律研究页
 - [`立法模型复用方案.md`](立法模型复用方案.md)：Satya 立法模型与 Lexifina（`lean-us-law`）复用及验证方案
 
